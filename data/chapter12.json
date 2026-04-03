@@ -1,0 +1,60 @@
+{
+  "chapter": 12,
+  "chapter_name": "Abidance in the Self",
+  "chapter_name_sanskrit": "आत्मनिष्ठा",
+  "chapter_summary": "Janaka describes his natural abidance in the Self, free from all mental activity and effort.",
+  "total_verses": 1,
+  "verses": [
+    {
+      "chapter": 12,
+      "verse_number": 1,
+      "tags": [
+        "janaka",
+        "beyond duality",
+        "desirelessness",
+        "liberation"
+      ],
+      "sanskrit": "जनक उवाच |\nकव धर्मः कव च कामश्च कव चार्थः कव विवेकिता |\nकव द्वैतं कव च वा ऐक्यं यदा मे गलिता स्पृहा ||१||",
+      "transliteration": "janaka uvāca |\nkva dharmaḥ kva ca kāmaś ca kva cārthaḥ kva vivekatā |\nkva dvaitaṃ kva ca vā aikyaṃ yadā me galitā spṛhā ||1||",
+      "english_translation": "Janaka said: Where is dharma, where is desire, where is wealth, where is discrimination, where is duality, where is unity — now that longing has dissolved in me?",
+      "word_meanings": [
+        {
+          "word": "क्व धर्मः",
+          "meaning": "where is dharma"
+        },
+        {
+          "word": "क्व कामः",
+          "meaning": "where is desire"
+        },
+        {
+          "word": "क्व अर्थः",
+          "meaning": "where is wealth"
+        },
+        {
+          "word": "क्व विवेकिता",
+          "meaning": "where is discrimination"
+        },
+        {
+          "word": "क्व द्वैतम्",
+          "meaning": "where is duality"
+        },
+        {
+          "word": "क्व ऐक्यम्",
+          "meaning": "where is unity"
+        },
+        {
+          "word": "यदा",
+          "meaning": "when"
+        },
+        {
+          "word": "मे",
+          "meaning": "my"
+        },
+        {
+          "word": "गलिता स्पृहा",
+          "meaning": "longing has dissolved"
+        }
+      ]
+    }
+  ]
+}

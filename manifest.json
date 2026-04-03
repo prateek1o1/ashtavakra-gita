@@ -1,0 +1,14 @@
+{
+  "name": "Ashtavakra Gita — Personal Study",
+  "short_name": "Ashtavakra Gita",
+  "description": "All 298 verses of the Ashtavakra Gita with Sanskrit and English translation",
+  "start_url": "/ashtavakra-gita/",
+  "scope": "/ashtavakra-gita/",
+  "display": "standalone",
+  "background_color": "#F7F3EC",
+  "theme_color": "#C8690A",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "192x192", "type": "image/png" }
+  ]
+}

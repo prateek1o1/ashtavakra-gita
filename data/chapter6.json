@@ -1,0 +1,205 @@
+{
+  "chapter": 6,
+  "chapter_name": "Equanimity",
+  "chapter_name_sanskrit": "समता",
+  "chapter_summary": "Ashtavakra points to the natural equanimity of the Self, which is untouched by the pairs of opposites such as pleasure and pain.",
+  "total_verses": 4,
+  "verses": [
+    {
+      "chapter": 6,
+      "verse_number": 1,
+      "tags": [
+        "space",
+        "knowledge",
+        "equanimity",
+        "self"
+      ],
+      "sanskrit": "आकाशवदनन्तोऽहं घटवत्प्राकृतं जगत् |\nइति ज्ञानं तथैतस्य न त्यागो न ग्रहो लयः ||१||",
+      "transliteration": "ākāśavad ananto'haṃ ghaṭavat prākṛtaṃ jagat |\niti jñānaṃ tathaitasya na tyāgo na graho layaḥ ||1||",
+      "english_translation": "I am infinite like space; the world is like a pot. This is knowledge. There is neither renunciation, acceptance, nor dissolution for such a one.",
+      "word_meanings": [
+        {
+          "word": "आकाशवत्",
+          "meaning": "like space"
+        },
+        {
+          "word": "अनन्तः अहम्",
+          "meaning": "I am infinite"
+        },
+        {
+          "word": "घटवत्",
+          "meaning": "like a pot"
+        },
+        {
+          "word": "प्राकृतम्",
+          "meaning": "natural"
+        },
+        {
+          "word": "जगत्",
+          "meaning": "world"
+        },
+        {
+          "word": "ज्ञानम्",
+          "meaning": "knowledge"
+        },
+        {
+          "word": "न त्यागः",
+          "meaning": "no renunciation"
+        },
+        {
+          "word": "न ग्रहः",
+          "meaning": "no acceptance"
+        },
+        {
+          "word": "न लयः",
+          "meaning": "no dissolution"
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_number": 2,
+      "tags": [
+        "ocean",
+        "world",
+        "knowledge",
+        "equanimity"
+      ],
+      "sanskrit": "महोदधिरिवाहं स प्रपञ्चो वीचिसन्निभः |\nइति ज्ञानं तथैतस्य न त्यागो न ग्रहो लयः ||२||",
+      "transliteration": "mahodadhir ivāhaṃ sa prapañco vīcisannibhaḥ |\niti jñānaṃ tathaitasya na tyāgo na graho layaḥ ||2||",
+      "english_translation": "I am like the great ocean; the world is like a wave. This is knowledge. There is neither renunciation, acceptance, nor dissolution for such a one.",
+      "word_meanings": [
+        {
+          "word": "महोदधिः इव",
+          "meaning": "like the great ocean"
+        },
+        {
+          "word": "अहम्",
+          "meaning": "I"
+        },
+        {
+          "word": "प्रपञ्चः",
+          "meaning": "the world"
+        },
+        {
+          "word": "वीचिसन्निभः",
+          "meaning": "like a wave"
+        },
+        {
+          "word": "ज्ञानम्",
+          "meaning": "knowledge"
+        },
+        {
+          "word": "न त्यागः",
+          "meaning": "no renunciation"
+        },
+        {
+          "word": "न ग्रहः",
+          "meaning": "no acceptance"
+        },
+        {
+          "word": "न लयः",
+          "meaning": "no dissolution"
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_number": 3,
+      "tags": [
+        "mother-of-pearl",
+        "illusion",
+        "knowledge",
+        "equanimity"
+      ],
+      "sanskrit": "अहं शुक्तिनिभः शुभ्रः रजतं विश्वकल्पना |\nइति ज्ञानं तथैतस्य न त्यागो न ग्रहो लयः ||३||",
+      "transliteration": "ahaṃ śuktinibhaḥ śubhraḥ rajataṃ viśvakalpanā |\niti jñānaṃ tathaitasya na tyāgo na graho layaḥ ||3||",
+      "english_translation": "I am like the lustrous mother-of-pearl; the universe is the imagination of silver. This is knowledge. There is neither renunciation, acceptance, nor dissolution.",
+      "word_meanings": [
+        {
+          "word": "अहम्",
+          "meaning": "I"
+        },
+        {
+          "word": "शुक्तिनिभः",
+          "meaning": "like mother-of-pearl"
+        },
+        {
+          "word": "शुभ्रः",
+          "meaning": "lustrous"
+        },
+        {
+          "word": "रजतम्",
+          "meaning": "silver"
+        },
+        {
+          "word": "विश्वकल्पना",
+          "meaning": "imagination of the universe"
+        },
+        {
+          "word": "ज्ञानम्",
+          "meaning": "knowledge"
+        },
+        {
+          "word": "न त्यागः",
+          "meaning": "no renunciation"
+        },
+        {
+          "word": "न ग्रहः",
+          "meaning": "no acceptance"
+        },
+        {
+          "word": "न लयः",
+          "meaning": "no dissolution"
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_number": 4,
+      "tags": [
+        "self",
+        "all beings",
+        "knowledge",
+        "equanimity"
+      ],
+      "sanskrit": "अहं वा सर्वभूतेषु सर्वभूतान्यथो मयि |\nइति ज्ञानं तथैतस्य न त्यागो न ग्रहो लयः ||४||",
+      "transliteration": "ahaṃ vā sarvabhūteṣu sarvabhūtāny atho mayi |\niti jñānaṃ tathaitasya na tyāgo na graho layaḥ ||4||",
+      "english_translation": "I am in all beings, and all beings are in me. This is knowledge. There is neither renunciation, acceptance, nor dissolution for such a one.",
+      "word_meanings": [
+        {
+          "word": "अहम्",
+          "meaning": "I"
+        },
+        {
+          "word": "सर्वभूतेषु",
+          "meaning": "in all beings"
+        },
+        {
+          "word": "सर्वभूतानि",
+          "meaning": "all beings"
+        },
+        {
+          "word": "मयि",
+          "meaning": "in me"
+        },
+        {
+          "word": "ज्ञानम्",
+          "meaning": "knowledge"
+        },
+        {
+          "word": "न त्यागः",
+          "meaning": "no renunciation"
+        },
+        {
+          "word": "न ग्रहः",
+          "meaning": "no acceptance"
+        },
+        {
+          "word": "न लयः",
+          "meaning": "no dissolution"
+        }
+      ]
+    }
+  ]
+}

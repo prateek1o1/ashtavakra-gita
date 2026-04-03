@@ -1,0 +1,1116 @@
+{
+  "chapter": 1,
+  "chapter_name": "Self-Knowledge",
+  "chapter_name_sanskrit": "आत्मज्ञान",
+  "chapter_summary": "Janaka asks Ashtavakra how to attain knowledge, liberation, and dispassion. Ashtavakra reveals the nature of the Self as pure consciousness, ever free, and instructs Janaka to simply recognize this truth.",
+  "total_verses": 20,
+  "verses": [
+    {
+      "chapter": 1,
+      "verse_number": 1,
+      "tags": [
+        "janaka",
+        "knowledge",
+        "liberation",
+        "dispassion"
+      ],
+      "sanskrit": "जनक उवाच |\nकथं ज्ञानमवाप्नोति कथं मुक्तिर्भविष्यति |\nवैराग्यं च कथं प्राप्तमेतद्ब्रूहि मम प्रभो ||१||",
+      "transliteration": "janaka uvāca |\nkathaṃ jñānam avāpnoti kathaṃ muktir bhaviṣyati |\nvairāgyaṃ ca kathaṃ prāptam etad brūhi mama prabho ||1||",
+      "english_translation": "Janaka said: O Lord, how is knowledge attained? How will liberation come? And how is dispassion reached? Tell me this.",
+      "word_meanings": [
+        {
+          "word": "जनक उवाच",
+          "meaning": "Janaka said"
+        },
+        {
+          "word": "कथम्",
+          "meaning": "how"
+        },
+        {
+          "word": "ज्ञानम्",
+          "meaning": "knowledge"
+        },
+        {
+          "word": "अवाप्नोति",
+          "meaning": "is attained"
+        },
+        {
+          "word": "मुक्तिः",
+          "meaning": "liberation"
+        },
+        {
+          "word": "भविष्यति",
+          "meaning": "will come"
+        },
+        {
+          "word": "वैराग्यम्",
+          "meaning": "dispassion"
+        },
+        {
+          "word": "प्राप्तम्",
+          "meaning": "reached"
+        },
+        {
+          "word": "ब्रूहि",
+          "meaning": "tell"
+        },
+        {
+          "word": "प्रभो",
+          "meaning": "O Lord"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 2,
+      "tags": [
+        "liberation",
+        "renunciation",
+        "virtues"
+      ],
+      "sanskrit": "अष्टावक्र उवाच |\nमुक्तिमिच्छसि चेत्तात विषयान्विषवत्त्यज |\nक्षमार्जवदयातोषसत्यं पीयूषवद्भज ||२||",
+      "transliteration": "aṣṭāvakra uvāca |\nmuktim icchasi cet tāta viṣayān viṣavat tyaja |\nkṣamārjavadayātoṣasatyaṃ pīyūṣavad bhaja ||2||",
+      "english_translation": "Ashtavakra said: If you seek liberation, my child, shun the objects of the senses as poison, and seek forgiveness, sincerity, compassion, contentment, and truth as nectar.",
+      "word_meanings": [
+        {
+          "word": "मुक्तिम्",
+          "meaning": "liberation"
+        },
+        {
+          "word": "इच्छसि",
+          "meaning": "you seek"
+        },
+        {
+          "word": "तात",
+          "meaning": "my child"
+        },
+        {
+          "word": "विषयान्",
+          "meaning": "sense objects"
+        },
+        {
+          "word": "विषवत्",
+          "meaning": "like poison"
+        },
+        {
+          "word": "त्यज",
+          "meaning": "shun"
+        },
+        {
+          "word": "क्षमा",
+          "meaning": "forgiveness"
+        },
+        {
+          "word": "आर्जव",
+          "meaning": "sincerity"
+        },
+        {
+          "word": "दया",
+          "meaning": "compassion"
+        },
+        {
+          "word": "तोष",
+          "meaning": "contentment"
+        },
+        {
+          "word": "सत्यम्",
+          "meaning": "truth"
+        },
+        {
+          "word": "पीयूषवत्",
+          "meaning": "like nectar"
+        },
+        {
+          "word": "भज",
+          "meaning": "seek/embrace"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 3,
+      "tags": [
+        "self",
+        "witness",
+        "consciousness",
+        "elements"
+      ],
+      "sanskrit": "न पृथ्वी न जलं नाग्निर्न वायुर्द्यौर्न वा भवान् |\nएषां साक्षिणमात्मानं चिद्रूपं विद्धि मुक्तये ||३||",
+      "transliteration": "na pṛthvī na jalaṃ nāgnir na vāyur dyaur na vā bhavān |\neṣāṃ sākṣiṇam ātmānaṃ cidrūpaṃ viddhi muktaye ||3||",
+      "english_translation": "You are not earth, water, fire, air, or space. For liberation, know yourself as the witness of all these — as pure consciousness.",
+      "word_meanings": [
+        {
+          "word": "न पृथ्वी",
+          "meaning": "not earth"
+        },
+        {
+          "word": "न जलम्",
+          "meaning": "not water"
+        },
+        {
+          "word": "न अग्निः",
+          "meaning": "not fire"
+        },
+        {
+          "word": "न वायुः",
+          "meaning": "not air"
+        },
+        {
+          "word": "द्यौः",
+          "meaning": "space/sky"
+        },
+        {
+          "word": "एषाम्",
+          "meaning": "of these"
+        },
+        {
+          "word": "साक्षिणम्",
+          "meaning": "the witness"
+        },
+        {
+          "word": "आत्मानम्",
+          "meaning": "the Self"
+        },
+        {
+          "word": "चिद्रूपम्",
+          "meaning": "of the nature of consciousness"
+        },
+        {
+          "word": "विद्धि",
+          "meaning": "know"
+        },
+        {
+          "word": "मुक्तये",
+          "meaning": "for liberation"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 4,
+      "tags": [
+        "body",
+        "consciousness",
+        "freedom",
+        "peace"
+      ],
+      "sanskrit": "यदि देहं पृथक्कृत्य चिति विश्राम्य तिष्ठसि |\nअधुनैव सुखी शान्तो बन्धमुक्तो भविष्यसि ||४||",
+      "transliteration": "yadi dehaṃ pṛthak kṛtya citi viśrāmya tiṣṭhasi |\nadhunai va sukhī śānto bandhamukto bhaviṣyasi ||4||",
+      "english_translation": "If you separate yourself from the body and rest in pure consciousness, you will at once become happy, peaceful, and free from bondage.",
+      "word_meanings": [
+        {
+          "word": "यदि",
+          "meaning": "if"
+        },
+        {
+          "word": "देहम्",
+          "meaning": "the body"
+        },
+        {
+          "word": "पृथक् कृत्य",
+          "meaning": "having separated"
+        },
+        {
+          "word": "चिति",
+          "meaning": "in pure consciousness"
+        },
+        {
+          "word": "विश्राम्य",
+          "meaning": "resting"
+        },
+        {
+          "word": "तिष्ठसि",
+          "meaning": "you remain"
+        },
+        {
+          "word": "अधुना एव",
+          "meaning": "right now"
+        },
+        {
+          "word": "सुखी",
+          "meaning": "happy"
+        },
+        {
+          "word": "शान्तः",
+          "meaning": "peaceful"
+        },
+        {
+          "word": "बन्धमुक्तः",
+          "meaning": "free from bondage"
+        },
+        {
+          "word": "भविष्यसि",
+          "meaning": "you will become"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 5,
+      "tags": [
+        "self",
+        "witness",
+        "formless",
+        "unattached"
+      ],
+      "sanskrit": "न त्वं विप्रादिको वर्णो नाश्रमी नाक्षगोचरः |\nअसङ्गोऽसि निराकारो विश्वसाक्षी सुखी भव ||५||",
+      "transliteration": "na tvaṃ viprādiko varṇo nāśramī nākṣagocaraḥ |\nasaṅgo'si nirākāro viśvasākṣī sukhī bhava ||5||",
+      "english_translation": "You are not a brahmin or any other caste, not in any stage of life, not perceived by the senses. You are unattached, formless, the witness of the universe — be happy.",
+      "word_meanings": [
+        {
+          "word": "न त्वम्",
+          "meaning": "you are not"
+        },
+        {
+          "word": "विप्रादिकः",
+          "meaning": "brahmin etc."
+        },
+        {
+          "word": "वर्णः",
+          "meaning": "caste"
+        },
+        {
+          "word": "आश्रमी",
+          "meaning": "in a stage of life"
+        },
+        {
+          "word": "अक्षगोचरः",
+          "meaning": "perceived by senses"
+        },
+        {
+          "word": "असङ्गः",
+          "meaning": "unattached"
+        },
+        {
+          "word": "निराकारः",
+          "meaning": "formless"
+        },
+        {
+          "word": "विश्वसाक्षी",
+          "meaning": "witness of the universe"
+        },
+        {
+          "word": "सुखी भव",
+          "meaning": "be happy"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 6,
+      "tags": [
+        "freedom",
+        "doer",
+        "mind",
+        "virtue"
+      ],
+      "sanskrit": "धर्माधर्मौ सुखं दुःखं मानसानि न ते विभो |\nन कर्तासि न भोक्तासि मुक्त एवासि सर्वदा ||६||",
+      "transliteration": "dharmādharmau sukhaṃ duḥkhaṃ mānasāni na te vibho |\nna kartāsi na bhoktāsi mukta evāsi sarvadā ||6||",
+      "english_translation": "O Lord, virtue and vice, pleasure and pain are of the mind, not of you. You are neither the doer nor the enjoyer — you are ever free.",
+      "word_meanings": [
+        {
+          "word": "धर्माधर्मौ",
+          "meaning": "virtue and vice"
+        },
+        {
+          "word": "सुखम्",
+          "meaning": "pleasure"
+        },
+        {
+          "word": "दुःखम्",
+          "meaning": "pain"
+        },
+        {
+          "word": "मानसानि",
+          "meaning": "of the mind"
+        },
+        {
+          "word": "न ते",
+          "meaning": "not yours"
+        },
+        {
+          "word": "विभो",
+          "meaning": "O Lord"
+        },
+        {
+          "word": "न कर्ता",
+          "meaning": "not the doer"
+        },
+        {
+          "word": "न भोक्ता",
+          "meaning": "not the enjoyer"
+        },
+        {
+          "word": "मुक्तः",
+          "meaning": "free"
+        },
+        {
+          "word": "सर्वदा",
+          "meaning": "always"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 7,
+      "tags": [
+        "witness",
+        "bondage",
+        "freedom",
+        "self"
+      ],
+      "sanskrit": "एको द्रष्टासि सर्वस्य मुक्तप्रायोऽसि सर्वदा |\nअयमेव हि ते बन्धो द्रष्टारं पश्यसीतरम् ||७||",
+      "transliteration": "eko draṣṭāsi sarvasya muktaprāyo'si sarvadā |\nayam eva hi te bandho draṣṭāraṃ paśyasītaram ||7||",
+      "english_translation": "You are the one witness of everything, and you are always free. Your bondage is this: you see the witness as something other than yourself.",
+      "word_meanings": [
+        {
+          "word": "एकः",
+          "meaning": "one"
+        },
+        {
+          "word": "द्रष्टा",
+          "meaning": "witness"
+        },
+        {
+          "word": "सर्वस्य",
+          "meaning": "of everything"
+        },
+        {
+          "word": "मुक्तप्रायः",
+          "meaning": "virtually free"
+        },
+        {
+          "word": "सर्वदा",
+          "meaning": "always"
+        },
+        {
+          "word": "अयम् एव",
+          "meaning": "this alone"
+        },
+        {
+          "word": "बन्धः",
+          "meaning": "bondage"
+        },
+        {
+          "word": "द्रष्टारम्",
+          "meaning": "the witness"
+        },
+        {
+          "word": "पश्यसि",
+          "meaning": "you see"
+        },
+        {
+          "word": "इतरम्",
+          "meaning": "as other"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 8,
+      "tags": [
+        "ego",
+        "doer",
+        "liberation",
+        "conviction"
+      ],
+      "sanskrit": "अहं कर्तेत्यहंमानमहासर्पविदंशितः |\nनाहं कर्तेति विश्वासामृतं पीत्वा सुखी भव ||८||",
+      "transliteration": "ahaṃ kartety ahaṃmānam ahāsarpavidaṃśitaḥ |\nnāhaṃ karteti viśvāsāmṛtaṃ pītvā sukhī bhava ||8||",
+      "english_translation": "You have been bitten by the great serpent of ego — 'I am the doer.' Drink the nectar of the conviction 'I am not the doer' and be happy.",
+      "word_meanings": [
+        {
+          "word": "अहम् कर्ता",
+          "meaning": "I am the doer"
+        },
+        {
+          "word": "अहंमानम्",
+          "meaning": "ego/pride"
+        },
+        {
+          "word": "महासर्प",
+          "meaning": "great serpent"
+        },
+        {
+          "word": "विदंशितः",
+          "meaning": "bitten"
+        },
+        {
+          "word": "न अहम् कर्ता",
+          "meaning": "I am not the doer"
+        },
+        {
+          "word": "विश्वास",
+          "meaning": "conviction"
+        },
+        {
+          "word": "अमृतम्",
+          "meaning": "nectar"
+        },
+        {
+          "word": "पीत्वा",
+          "meaning": "having drunk"
+        },
+        {
+          "word": "सुखी भव",
+          "meaning": "be happy"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 9,
+      "tags": [
+        "awareness",
+        "ignorance",
+        "conviction",
+        "liberation"
+      ],
+      "sanskrit": "एको विशुद्धबोधोऽहमिति निश्चयवह्निना |\nप्रज्वाल्याज्ञानगहनं वीतशोकः सुखी भव ||९||",
+      "transliteration": "eko viśuddhabodho'ham iti niścayavahnina |\nprajvālyājñānagahanaṃ vītaśokaḥ sukhī bhava ||9||",
+      "english_translation": "With the fire of the conviction 'I am the one pure awareness,' burn down the dense forest of ignorance, and be free from grief and happy.",
+      "word_meanings": [
+        {
+          "word": "एकः",
+          "meaning": "one"
+        },
+        {
+          "word": "विशुद्धबोधः",
+          "meaning": "pure awareness"
+        },
+        {
+          "word": "अहम्",
+          "meaning": "I"
+        },
+        {
+          "word": "निश्चय",
+          "meaning": "conviction"
+        },
+        {
+          "word": "वह्निना",
+          "meaning": "with fire"
+        },
+        {
+          "word": "प्रज्वाल्य",
+          "meaning": "having kindled"
+        },
+        {
+          "word": "अज्ञानगहनम्",
+          "meaning": "dense forest of ignorance"
+        },
+        {
+          "word": "वीतशोकः",
+          "meaning": "free from grief"
+        },
+        {
+          "word": "सुखी भव",
+          "meaning": "be happy"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 10,
+      "tags": [
+        "universe",
+        "illusion",
+        "bliss",
+        "awareness"
+      ],
+      "sanskrit": "यत्र विश्वमिदं भाति कल्पितं रज्जुसर्पवत् |\nआनन्दपरमानन्दः स बोधस्त्वं सुखं चर ||१०||",
+      "transliteration": "yatra viśvam idaṃ bhāti kalpitaṃ rajjusarpavat |\nānandaparamānandaḥ sa bodhas tvaṃ sukhaṃ cara ||10||",
+      "english_translation": "That in which this universe appears as imagined, like a snake in a rope — that bliss, that supreme bliss, that awareness is you. Move about happily.",
+      "word_meanings": [
+        {
+          "word": "यत्र",
+          "meaning": "in which"
+        },
+        {
+          "word": "विश्वम्",
+          "meaning": "universe"
+        },
+        {
+          "word": "भाति",
+          "meaning": "appears"
+        },
+        {
+          "word": "कल्पितम्",
+          "meaning": "imagined"
+        },
+        {
+          "word": "रज्जुसर्पवत्",
+          "meaning": "like a snake in a rope"
+        },
+        {
+          "word": "आनन्द",
+          "meaning": "bliss"
+        },
+        {
+          "word": "परमानन्दः",
+          "meaning": "supreme bliss"
+        },
+        {
+          "word": "बोधः",
+          "meaning": "awareness"
+        },
+        {
+          "word": "त्वम्",
+          "meaning": "you"
+        },
+        {
+          "word": "सुखम् चर",
+          "meaning": "move about happily"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 11,
+      "tags": [
+        "freedom",
+        "bondage",
+        "mind",
+        "conviction"
+      ],
+      "sanskrit": "मुक्ताभिमानी मुक्तो हि बद्धो बद्धाभिमान्यपि |\nकिंवदन्तीह सत्येयं या मतिः सा गतिर्भवेत् ||११||",
+      "transliteration": "muktābhimānī mukto hi baddho baddhābhimāny api |\nkiṃvadantīha satyeyaṃ yā matiḥ sā gatir bhavet ||11||",
+      "english_translation": "He who thinks himself free is free indeed, and he who thinks himself bound remains bound. The popular saying is true: as one thinks, so one becomes.",
+      "word_meanings": [
+        {
+          "word": "मुक्ताभिमानी",
+          "meaning": "one who considers himself free"
+        },
+        {
+          "word": "मुक्तः",
+          "meaning": "free"
+        },
+        {
+          "word": "बद्धः",
+          "meaning": "bound"
+        },
+        {
+          "word": "बद्धाभिमानी",
+          "meaning": "one who considers himself bound"
+        },
+        {
+          "word": "किंवदन्ती",
+          "meaning": "popular saying"
+        },
+        {
+          "word": "सत्या",
+          "meaning": "true"
+        },
+        {
+          "word": "या मतिः",
+          "meaning": "as the thought"
+        },
+        {
+          "word": "सा गतिः",
+          "meaning": "so the state"
+        },
+        {
+          "word": "भवेत्",
+          "meaning": "becomes"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 12,
+      "tags": [
+        "self",
+        "witness",
+        "consciousness",
+        "illusion"
+      ],
+      "sanskrit": "आत्मा साक्षी विभुः पूर्ण एको मुक्तश्चिदक्रियः |\nअसङ्गो निःस्पृहः शान्तो भ्रमात्संसारवानिव ||१२||",
+      "transliteration": "ātmā sākṣī vibhuḥ pūrṇa eko muktaś cid akriyaḥ |\nasaṅgo niḥspṛhaḥ śānto bhrāmāt saṃsāravān iva ||12||",
+      "english_translation": "The Self is the witness, all-pervading, perfect, one, free, consciousness, actionless, unattached, desireless, and peaceful. It appears to be in samsara only through illusion.",
+      "word_meanings": [
+        {
+          "word": "आत्मा",
+          "meaning": "the Self"
+        },
+        {
+          "word": "साक्षी",
+          "meaning": "witness"
+        },
+        {
+          "word": "विभुः",
+          "meaning": "all-pervading"
+        },
+        {
+          "word": "पूर्णः",
+          "meaning": "perfect/complete"
+        },
+        {
+          "word": "एकः",
+          "meaning": "one"
+        },
+        {
+          "word": "मुक्तः",
+          "meaning": "free"
+        },
+        {
+          "word": "चित्",
+          "meaning": "consciousness"
+        },
+        {
+          "word": "अक्रियः",
+          "meaning": "actionless"
+        },
+        {
+          "word": "असङ्गः",
+          "meaning": "unattached"
+        },
+        {
+          "word": "निःस्पृहः",
+          "meaning": "desireless"
+        },
+        {
+          "word": "शान्तः",
+          "meaning": "peaceful"
+        },
+        {
+          "word": "भ्रमात्",
+          "meaning": "through illusion"
+        },
+        {
+          "word": "संसारवान् इव",
+          "meaning": "as if in samsara"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 13,
+      "tags": [
+        "self",
+        "non-dual",
+        "meditation",
+        "awareness"
+      ],
+      "sanskrit": "कूटस्थं बोधमद्वैतमात्मानं परिभावय |\nआभासोऽहं भ्रमं मुक्त्वा भावं बाह्यमथान्तरम् ||१३||",
+      "transliteration": "kūṭasthaṃ bodham advaitam ātmānaṃ paribhāvaya |\nābhāso'haṃ bhramaṃ muktvā bhāvaṃ bāhyam athāntaram ||13||",
+      "english_translation": "Meditate on the Self as immovable, non-dual awareness. Giving up the illusion of 'I am the appearance,' abandon all external and internal objects.",
+      "word_meanings": [
+        {
+          "word": "कूटस्थम्",
+          "meaning": "immovable"
+        },
+        {
+          "word": "बोधम्",
+          "meaning": "awareness"
+        },
+        {
+          "word": "अद्वैतम्",
+          "meaning": "non-dual"
+        },
+        {
+          "word": "आत्मानम्",
+          "meaning": "the Self"
+        },
+        {
+          "word": "परिभावय",
+          "meaning": "meditate on"
+        },
+        {
+          "word": "आभासः",
+          "meaning": "appearance"
+        },
+        {
+          "word": "अहम्",
+          "meaning": "I"
+        },
+        {
+          "word": "भ्रमम्",
+          "meaning": "illusion"
+        },
+        {
+          "word": "मुक्त्वा",
+          "meaning": "giving up"
+        },
+        {
+          "word": "भावम्",
+          "meaning": "objects"
+        },
+        {
+          "word": "बाह्यम्",
+          "meaning": "external"
+        },
+        {
+          "word": "अन्तरम्",
+          "meaning": "internal"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 14,
+      "tags": [
+        "body",
+        "identification",
+        "knowledge",
+        "liberation"
+      ],
+      "sanskrit": "देहाभिमानपाशेन चिरं बद्धोऽसि पुत्रक |\nबोधोऽहं ज्ञानखड्गेन तन्निष्कृत्य सुखी भव ||१४||",
+      "transliteration": "dehābhimānapāśena ciraṃ baddho'si putraka |\nbodho'haṃ jñānakhaḍgena tan niṣkṛtya sukhī bhava ||14||",
+      "english_translation": "My child, you have long been bound by the rope of identification with the body. Cut it with the sword of knowledge — 'I am awareness' — and be happy.",
+      "word_meanings": [
+        {
+          "word": "देहाभिमान",
+          "meaning": "identification with body"
+        },
+        {
+          "word": "पाशेन",
+          "meaning": "by the rope"
+        },
+        {
+          "word": "चिरम्",
+          "meaning": "long"
+        },
+        {
+          "word": "बद्धः",
+          "meaning": "bound"
+        },
+        {
+          "word": "पुत्रक",
+          "meaning": "my child"
+        },
+        {
+          "word": "बोधः अहम्",
+          "meaning": "I am awareness"
+        },
+        {
+          "word": "ज्ञानखड्गेन",
+          "meaning": "with the sword of knowledge"
+        },
+        {
+          "word": "निष्कृत्य",
+          "meaning": "having cut"
+        },
+        {
+          "word": "सुखी भव",
+          "meaning": "be happy"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 15,
+      "tags": [
+        "unattached",
+        "self-luminous",
+        "samadhi",
+        "bondage"
+      ],
+      "sanskrit": "निःसङ्गो निष्क्रियोऽसि त्वं स्वप्रकाशो निरञ्जनः |\nअयमेव हि ते बन्धः समाधिमनुतिष्ठसि ||१५||",
+      "transliteration": "niḥsaṅgo niṣkriyo'si tvaṃ svaprakāśo nirañjanaḥ |\nayam eva hi te bandhaḥ samādhim anutiṣṭhasi ||15||",
+      "english_translation": "You are unattached, actionless, self-luminous, and spotless. This alone is your bondage — that you practice samadhi.",
+      "word_meanings": [
+        {
+          "word": "निःसङ्गः",
+          "meaning": "unattached"
+        },
+        {
+          "word": "निष्क्रियः",
+          "meaning": "actionless"
+        },
+        {
+          "word": "त्वम्",
+          "meaning": "you"
+        },
+        {
+          "word": "स्वप्रकाशः",
+          "meaning": "self-luminous"
+        },
+        {
+          "word": "निरञ्जनः",
+          "meaning": "spotless"
+        },
+        {
+          "word": "अयम् एव",
+          "meaning": "this alone"
+        },
+        {
+          "word": "बन्धः",
+          "meaning": "bondage"
+        },
+        {
+          "word": "समाधिम्",
+          "meaning": "samadhi"
+        },
+        {
+          "word": "अनुतिष्ठसि",
+          "meaning": "you practice"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 16,
+      "tags": [
+        "universe",
+        "consciousness",
+        "purity",
+        "self"
+      ],
+      "sanskrit": "त्वया व्याप्तमिदं विश्वं त्वयि प्रोतं यथार्थतः |\nशुद्धबुद्धस्वरूपस्त्वं मा गमः क्षुद्रचित्तताम् ||१६||",
+      "transliteration": "tvayā vyāptam idaṃ viśvaṃ tvayi protaṃ yathārthataḥ |\nśuddhabuddhasvarūpas tvaṃ mā gamaḥ kṣudracittatām ||16||",
+      "english_translation": "This universe is pervaded by you, and you are the thread on which it is strung. You are pure intelligence by nature — do not fall into pettiness of mind.",
+      "word_meanings": [
+        {
+          "word": "त्वया",
+          "meaning": "by you"
+        },
+        {
+          "word": "व्याप्तम्",
+          "meaning": "pervaded"
+        },
+        {
+          "word": "विश्वम्",
+          "meaning": "universe"
+        },
+        {
+          "word": "त्वयि",
+          "meaning": "in you"
+        },
+        {
+          "word": "प्रोतम्",
+          "meaning": "strung"
+        },
+        {
+          "word": "यथार्थतः",
+          "meaning": "in truth"
+        },
+        {
+          "word": "शुद्धबुद्ध",
+          "meaning": "pure intelligence"
+        },
+        {
+          "word": "स्वरूपः",
+          "meaning": "by nature"
+        },
+        {
+          "word": "त्वम्",
+          "meaning": "you"
+        },
+        {
+          "word": "मा गमः",
+          "meaning": "do not go"
+        },
+        {
+          "word": "क्षुद्रचित्तताम्",
+          "meaning": "pettiness of mind"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 17,
+      "tags": [
+        "equanimity",
+        "consciousness",
+        "freedom",
+        "peace"
+      ],
+      "sanskrit": "निरपेक्षो निर्विकारो निर्भरः शीतलाशयः |\nअगाधबुद्धिरक्षुब्धो भव चिन्मात्रवासनः ||१७||",
+      "transliteration": "nirapekṣo nirvikāro nirbharaḥ śītalāśayaḥ |\nagādhabuddhir akṣubdho bhava cinmātravāsanaḥ ||17||",
+      "english_translation": "Be free from expectation, unchanging, self-sufficient, with a cool heart, of unfathomable intelligence, undisturbed, with the sole desire of pure consciousness.",
+      "word_meanings": [
+        {
+          "word": "निरपेक्षः",
+          "meaning": "free from expectation"
+        },
+        {
+          "word": "निर्विकारः",
+          "meaning": "unchanging"
+        },
+        {
+          "word": "निर्भरः",
+          "meaning": "self-sufficient"
+        },
+        {
+          "word": "शीतलाशयः",
+          "meaning": "cool-hearted"
+        },
+        {
+          "word": "अगाधबुद्धिः",
+          "meaning": "of unfathomable intelligence"
+        },
+        {
+          "word": "अक्षुब्धः",
+          "meaning": "undisturbed"
+        },
+        {
+          "word": "भव",
+          "meaning": "be"
+        },
+        {
+          "word": "चिन्मात्रवासनः",
+          "meaning": "with desire only for consciousness"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 18,
+      "tags": [
+        "form",
+        "formless",
+        "truth",
+        "liberation"
+      ],
+      "sanskrit": "साकारमनृतं विद्धि निराकारं तु निश्चलम् |\nएतत्तत्त्वोपदेशेन न पुनर्भवसम्भवः ||१८||",
+      "transliteration": "sākāram anṛtaṃ viddhi nirākāraṃ tu niścalam |\netat tattvopadeśena na punar bhavasambhavaḥ ||18||",
+      "english_translation": "Know that the formed is unreal and the formless is unchanging. Through this teaching of truth, there is no more rebirth.",
+      "word_meanings": [
+        {
+          "word": "साकारम्",
+          "meaning": "the formed"
+        },
+        {
+          "word": "अनृतम्",
+          "meaning": "unreal"
+        },
+        {
+          "word": "विद्धि",
+          "meaning": "know"
+        },
+        {
+          "word": "निराकारम्",
+          "meaning": "the formless"
+        },
+        {
+          "word": "निश्चलम्",
+          "meaning": "unchanging"
+        },
+        {
+          "word": "तत्त्वोपदेशेन",
+          "meaning": "through teaching of truth"
+        },
+        {
+          "word": "न पुनः",
+          "meaning": "no more"
+        },
+        {
+          "word": "भवसम्भवः",
+          "meaning": "possibility of rebirth"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 19,
+      "tags": [
+        "consciousness",
+        "world",
+        "self",
+        "illumination"
+      ],
+      "sanskrit": "यथा प्रकाशयाम्येको देहमेनं तथा जगत् |\nअतो मम जगत्सर्वमथवा न च किञ्चन ||१९||",
+      "transliteration": "yathā prakāśayāmy eko deham enaṃ tathā jagat |\nato mama jagat sarvaṃ athavā na ca kiñcana ||19||",
+      "english_translation": "Just as I alone illuminate this body, so too I illuminate the world. Therefore, all this world is mine, or alternatively, nothing at all is.",
+      "word_meanings": [
+        {
+          "word": "यथा",
+          "meaning": "just as"
+        },
+        {
+          "word": "प्रकाशयामि",
+          "meaning": "I illuminate"
+        },
+        {
+          "word": "एकः",
+          "meaning": "alone"
+        },
+        {
+          "word": "देहम्",
+          "meaning": "body"
+        },
+        {
+          "word": "तथा",
+          "meaning": "so too"
+        },
+        {
+          "word": "जगत्",
+          "meaning": "world"
+        },
+        {
+          "word": "अतः",
+          "meaning": "therefore"
+        },
+        {
+          "word": "मम",
+          "meaning": "mine"
+        },
+        {
+          "word": "जगत् सर्वम्",
+          "meaning": "all the world"
+        },
+        {
+          "word": "अथवा",
+          "meaning": "or alternatively"
+        },
+        {
+          "word": "न च किञ्चन",
+          "meaning": "nothing at all"
+        }
+      ]
+    },
+    {
+      "chapter": 1,
+      "verse_number": 20,
+      "tags": [
+        "self",
+        "conviction",
+        "liberation",
+        "renunciation"
+      ],
+      "sanskrit": "स शरीरं त्यजत्येष ब्रह्माण्डमपि वा त्यजेत् |\nआत्मनो नान्यथा प्राप्तिरिति निश्चितमानसः ||२०||",
+      "transliteration": "sa śarīraṃ tyajaty eṣa brahmāṇḍam api vā tyajet |\nātmano nānyathā prāptir iti niścitamānasaḥ ||20||",
+      "english_translation": "He who has the firm conviction that the Self cannot be attained by any other means abandons the body or even the universe without concern.",
+      "word_meanings": [
+        {
+          "word": "सः",
+          "meaning": "he"
+        },
+        {
+          "word": "शरीरम्",
+          "meaning": "body"
+        },
+        {
+          "word": "त्यजति",
+          "meaning": "abandons"
+        },
+        {
+          "word": "ब्रह्माण्डम्",
+          "meaning": "universe"
+        },
+        {
+          "word": "अपि",
+          "meaning": "even"
+        },
+        {
+          "word": "त्यजेत्",
+          "meaning": "may abandon"
+        },
+        {
+          "word": "आत्मनः",
+          "meaning": "of the Self"
+        },
+        {
+          "word": "न अन्यथा",
+          "meaning": "not otherwise"
+        },
+        {
+          "word": "प्राप्तिः",
+          "meaning": "attainment"
+        },
+        {
+          "word": "निश्चितमानसः",
+          "meaning": "with firm conviction"
+        }
+      ]
+    }
+  ]
+}

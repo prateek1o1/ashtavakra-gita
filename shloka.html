@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="manifest" href="manifest.json">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verse — Ashtavakra Gita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="reading-progress"></div>
+
+  <header>
+    <a href="index.html" class="site-title">🕉 Ashtavakra Gita</a>
+    <div class="header-controls">
+      <a href="bookmarks.html" class="btn-icon">🔖</a>
+      <a href="progress.html" class="btn-icon">📊</a>
+      <div class="font-slider-wrap" title="Font size">
+        <span class="font-slider-label" id="font-label">100%</span>
+        <input type="range" id="font-slider" min="80" max="160" step="5" value="100" class="font-slider">
+      </div>
+      <button id="theme-toggle" class="btn-icon">🌙</button>
+    </div>
+  </header>
+
+  <nav class="breadcrumb" id="breadcrumb">
+    <a href="index.html">Home</a>
+    <span>›</span>
+    <a id="bc-chapter" href="#">Chapter</a>
+    <span>›</span>
+    <span id="bc-shloka">Verse</span>
+  </nav>
+
+  <main id="shloka-main">
+    <div style="color:var(--text-muted)">Loading…</div>
+  </main>
+
+  <script type="module">
+    import { initTheme, initFontScale, initControls, initReadingProgress, fetchChapter } from './js/main.js';
+    import { isBookmarked, toggleBookmark, getNote, saveNote, isRead, markRead, unmarkRead, setLastShloka } from './js/storage.js';
+
+    initTheme(); initFontScale(); initControls(); initReadingProgress();
+
+    const params = new URLSearchParams(location.search);
+    const ch = parseInt(params.get('ch')) || 1;
+    const sl = parseInt(params.get('sl')) || 1;
+    const MAX_CH = 20;
+
+    const sections = { sanskrit:true, transliteration:true, anvaya:true, translation:true };
+
+    fetchChapter(ch).then(data => {
+      const verse = data.verses.find(v => v.verse_number === sl);
+      if (!verse) { document.getElementById('shloka-main').innerHTML = '<p>Verse not found.</p>'; return; }
+
+      document.title = `Chapter ${ch}, Verse ${sl} — Ashtavakra Gita`;
+      document.getElementById('bc-chapter').href = `chapter.html?ch=${ch}`;
+      document.getElementById('bc-chapter').textContent = `Chapter ${ch}`;
+      document.getElementById('bc-shloka').textContent = `Verse ${sl}`;
+      setLastShloka(ch, sl);
+
+      const bookmarked = isBookmarked(ch, sl);
+      const read = isRead(ch, sl);
+      const note = getNote(ch, sl);
+      const tags = (verse.tags || []).map(t => `<span class="tag">${t}</span>`).join('');
+
+      const allVl = data.verses.map(v => v.verse_number).sort((a,b) => a-b);
+      const idx = allVl.indexOf(sl);
+      const prevSl = idx > 0 ? allVl[idx-1] : null;
+      const nextSl = idx < allVl.length-1 ? allVl[idx+1] : null;
+
+      const wordMeanings = (verse.word_meanings || []).map(w =>
+        `<div class="word-item"><div class="word">${w.word}</div><div class="meaning">${w.meaning}</div></div>`
+      ).join('');
+
+      document.getElementById('shloka-main').innerHTML = `
+        <div class="shloka-page-header">
+          <h1>Chapter ${ch}, Verse ${sl}</h1>
+          <div class="shloka-actions">
+            <button id="btn-bookmark" class="btn-icon" title="Bookmark">${bookmarked ? '🔖' : '☆'}</button>
+            <button id="btn-read" class="btn-icon${read ? ' btn-read-active' : ''}" title="Mark as read">${read ? '✅ Read' : '○ Mark read'}</button>
+          </div>
+        </div>
+
+        <div class="tags-row">${tags}</div>
+
+        <div class="section-toggles">
+          <span style="font-size:0.78rem;color:var(--text-muted);margin-right:0.3rem">Show:</span>
+          ${Object.keys(sections).map(k =>
+            `<button class="toggle-btn active" data-section="${k}">${sectionLabel(k)}</button>`
+          ).join('')}
+        </div>
+
+        <div class="shloka-section" id="sec-sanskrit">
+          <div class="section-header" data-toggle="sanskrit">Sanskrit <span>▾</span></div>
+          <div class="section-body"><div class="sanskrit-text">${verse.sanskrit.replace(/\n/g,'<br>')}</div></div>
+        </div>
+
+        <div class="shloka-section" id="sec-transliteration">
+          <div class="section-header" data-toggle="transliteration">Transliteration <span>▾</span></div>
+          <div class="section-body"><div class="transliteration-text">${verse.transliteration.replace(/\n/g,'<br>')}</div></div>
+        </div>
+
+        <div class="shloka-section" id="sec-anvaya">
+          <div class="section-header" data-toggle="anvaya">Word by Word <span>▾</span></div>
+          <div class="section-body"><div class="word-meanings-grid">${wordMeanings}</div></div>
+        </div>
+
+        <div class="shloka-section" id="sec-translation">
+          <div class="section-header" data-toggle="translation">English Translation <span>▾</span></div>
+          <div class="section-body"><div class="translation-text">${verse.english_translation}</div></div>
+        </div>
+
+        <div class="shloka-section">
+          <div class="section-header">My Notes</div>
+          <div class="section-body">
+            <textarea id="notes-area" class="notes-textarea" placeholder="Write your personal notes, reflections, or insights here…">${note}</textarea>
+            <div style="display:flex;align-items:center;gap:0.5rem;margin-top:0.5rem">
+              <button id="save-note" class="notes-save-btn">Save Note</button>
+              <span id="note-saved" class="notes-saved" style="display:none">✓ Saved</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="shloka-nav">
+          ${prevSl ? `<a href="shloka.html?ch=${ch}&sl=${prevSl}" class="nav-btn">← Verse ${prevSl}</a>` : (ch > 1 ? `<a href="chapter.html?ch=${ch-1}" class="nav-btn">← Chapter ${ch-1}</a>` : '<span></span>')}
+          <a href="chapter.html?ch=${ch}" class="nav-btn" style="font-size:0.85rem">Chapter ${ch} Overview</a>
+          ${nextSl ? `<a href="shloka.html?ch=${ch}&sl=${nextSl}" class="nav-btn">Verse ${nextSl} →</a>` : (ch < MAX_CH ? `<a href="chapter.html?ch=${ch+1}" class="nav-btn">Chapter ${ch+1} →</a>` : '<span></span>')}
+        </div>`;
+
+      document.getElementById('btn-bookmark').addEventListener('click', function() {
+        const added = toggleBookmark(ch, sl, verse.sanskrit.split('\n')[0]);
+        this.textContent = added ? '🔖' : '☆';
+      });
+
+      let readState = read;
+      document.getElementById('btn-read').addEventListener('click', function() {
+        readState = !readState;
+        if (readState) markRead(ch, sl);
+        else unmarkRead(ch, sl);
+        this.textContent = readState ? '✅ Read' : '○ Mark read';
+        this.classList.toggle('btn-read-active', readState);
+      });
+
+      document.getElementById('save-note').addEventListener('click', () => {
+        saveNote(ch, sl, document.getElementById('notes-area').value);
+        const saved = document.getElementById('note-saved');
+        saved.style.display = 'inline';
+        setTimeout(() => saved.style.display = 'none', 2000);
+      });
+
+      document.querySelectorAll('.toggle-btn').forEach(btn => {
+        btn.addEventListener('click', function() {
+          const key = this.dataset.section;
+          sections[key] = !sections[key];
+          this.classList.toggle('active', sections[key]);
+          const sec = document.getElementById(`sec-${key}`);
+          if (sec) sec.style.display = sections[key] ? '' : 'none';
+        });
+      });
+
+      document.querySelectorAll('.section-header[data-toggle]').forEach(hdr => {
+        hdr.addEventListener('click', function() {
+          const body = this.nextElementSibling;
+          const open = body.style.display !== 'none';
+          body.style.display = open ? 'none' : '';
+          this.querySelector('span').textContent = open ? '▸' : '▾';
+        });
+      });
+
+    }).catch(err => {
+      document.getElementById('shloka-main').innerHTML = `<p style="color:var(--text-muted)">Could not load verse data. ${err.message}</p>`;
+    });
+
+    function sectionLabel(k) {
+      return { sanskrit:'Sanskrit', transliteration:'Transliteration', anvaya:'Anvaya', translation:'Translation' }[k] || k;
+    }
+  </script>
+  <script>if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");</script>
+</body>
+</html>

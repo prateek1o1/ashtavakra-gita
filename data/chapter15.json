@@ -1,0 +1,158 @@
+{
+  "chapter": 15,
+  "chapter_name": "The Self",
+  "chapter_name_sanskrit": "आत्मा",
+  "chapter_summary": "Ashtavakra points directly to the nature of the Self as pure, infinite, self-luminous awareness.",
+  "total_verses": 3,
+  "verses": [
+    {
+      "chapter": 15,
+      "verse_number": 1,
+      "tags": [
+        "universe",
+        "desirelessness",
+        "seeing",
+        "self"
+      ],
+      "sanskrit": "अष्टावक्र उवाच |\nयथातथ्यमिदं विश्वं न किञ्चिदिति निश्चितम् |\nनिर्वासनः किं कुरुते पश्यन्नपि न पश्यति ||१||",
+      "transliteration": "aṣṭāvakra uvāca |\nyathātathyam idaṃ viśvaṃ na kiñcid iti niścitam |\nnivāsanaḥ kiṃ kurute paśyann api na paśyati ||1||",
+      "english_translation": "Ashtavakra said: It is certain that this universe is truly nothing. The desireless one — what does he do? Even seeing, he does not see.",
+      "word_meanings": [
+        {
+          "word": "यथातथ्यम्",
+          "meaning": "truly"
+        },
+        {
+          "word": "विश्वम्",
+          "meaning": "universe"
+        },
+        {
+          "word": "न किञ्चित्",
+          "meaning": "nothing"
+        },
+        {
+          "word": "निश्चितम्",
+          "meaning": "certain"
+        },
+        {
+          "word": "निर्वासनः",
+          "meaning": "desireless one"
+        },
+        {
+          "word": "किम् कुरुते",
+          "meaning": "what does he do"
+        },
+        {
+          "word": "पश्यन् अपि",
+          "meaning": "even seeing"
+        },
+        {
+          "word": "न पश्यति",
+          "meaning": "does not see"
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_number": 2,
+      "tags": [
+        "universe",
+        "illusion",
+        "bliss",
+        "awareness"
+      ],
+      "sanskrit": "यत्र विश्वमिदं भाति कल्पितं रज्जुसर्पवत् |\nआनन्दपरमानन्दः स बोधस्त्वं सुखं चर ||२||",
+      "transliteration": "yatra viśvam idaṃ bhāti kalpitaṃ rajjusarpavat |\nānandaparamānandaḥ sa bodhas tvaṃ sukhaṃ cara ||2||",
+      "english_translation": "That in which this universe appears as imagined, like a snake in a rope — that bliss, that supreme bliss, that awareness is you. Move about happily.",
+      "word_meanings": [
+        {
+          "word": "यत्र",
+          "meaning": "in which"
+        },
+        {
+          "word": "विश्वम्",
+          "meaning": "universe"
+        },
+        {
+          "word": "भाति",
+          "meaning": "appears"
+        },
+        {
+          "word": "कल्पितम्",
+          "meaning": "imagined"
+        },
+        {
+          "word": "रज्जुसर्पवत्",
+          "meaning": "like a snake in a rope"
+        },
+        {
+          "word": "आनन्द",
+          "meaning": "bliss"
+        },
+        {
+          "word": "परमानन्दः",
+          "meaning": "supreme bliss"
+        },
+        {
+          "word": "बोधः",
+          "meaning": "awareness"
+        },
+        {
+          "word": "त्वम्",
+          "meaning": "you"
+        },
+        {
+          "word": "सुखम् चर",
+          "meaning": "move about happily"
+        }
+      ]
+    },
+    {
+      "chapter": 15,
+      "verse_number": 3,
+      "tags": [
+        "non-dual",
+        "truth",
+        "tat tvam asi",
+        "maya"
+      ],
+      "sanskrit": "एकमेवाद्वितीयं यत्सत्यं तत्त्वमसि प्रभो |\nकिमु बध्नाति ते मोहो मायामात्रमिदं जगत् ||३||",
+      "transliteration": "ekam evādvitīyaṃ yat satyaṃ tattvam asi prabho |\nkim u badhnāti te moho māyāmātram idaṃ jagat ||3||",
+      "english_translation": "That which is one without a second, that truth — thou art that, O Lord. What delusion binds you? This world is mere maya.",
+      "word_meanings": [
+        {
+          "word": "एकम् एव अद्वितीयम्",
+          "meaning": "one without a second"
+        },
+        {
+          "word": "सत्यम्",
+          "meaning": "truth"
+        },
+        {
+          "word": "तत्त्वम् असि",
+          "meaning": "thou art that"
+        },
+        {
+          "word": "प्रभो",
+          "meaning": "O Lord"
+        },
+        {
+          "word": "किम् बध्नाति",
+          "meaning": "what binds"
+        },
+        {
+          "word": "मोहः",
+          "meaning": "delusion"
+        },
+        {
+          "word": "मायामात्रम्",
+          "meaning": "mere maya"
+        },
+        {
+          "word": "जगत्",
+          "meaning": "world"
+        }
+      ]
+    }
+  ]
+}

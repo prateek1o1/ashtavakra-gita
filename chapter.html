@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="manifest" href="manifest.json">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chapter — Ashtavakra Gita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="reading-progress"></div>
+
+  <header>
+    <a href="index.html" class="site-title">🕉 Ashtavakra Gita</a>
+    <div class="header-controls">
+      <a href="bookmarks.html" class="btn-icon">🔖</a>
+      <a href="progress.html" class="btn-icon">📊</a>
+      <button id="theme-toggle" class="btn-icon">🌙</button>
+    </div>
+  </header>
+
+  <nav class="breadcrumb" id="breadcrumb">
+    <a href="index.html">Home</a>
+    <span>›</span>
+    <span id="bc-chapter">Chapter</span>
+  </nav>
+
+  <main>
+    <div class="chapter-header" id="chapter-header">
+      <div style="color:var(--text-muted)">Loading…</div>
+    </div>
+
+    <div class="shloka-nav" style="margin-top:0;margin-bottom:1.5rem;padding-top:0;border-top:none">
+      <a id="prev-ch" href="#" class="nav-btn">← Previous Chapter</a>
+      <a id="next-ch" href="#" class="nav-btn">Next Chapter →</a>
+    </div>
+
+    <div class="shloka-list" id="shloka-list"></div>
+  </main>
+
+  <script type="module">
+    import { initTheme, initFontScale, initControls, initReadingProgress, fetchChapter } from './js/main.js';
+    import { isRead, isBookmarked, getChapterProgress } from './js/storage.js';
+
+    initTheme(); initFontScale(); initControls(); initReadingProgress();
+
+    const params = new URLSearchParams(location.search);
+    const ch = parseInt(params.get('ch')) || 1;
+    const MAX_CH = 20;
+
+    const prevEl = document.getElementById('prev-ch');
+    const nextEl = document.getElementById('next-ch');
+    if (ch <= 1) prevEl.style.visibility = 'hidden';
+    else prevEl.href = `chapter.html?ch=${ch - 1}`;
+    if (ch >= MAX_CH) nextEl.style.visibility = 'hidden';
+    else nextEl.href = `chapter.html?ch=${ch + 1}`;
+
+    fetchChapter(ch).then(data => {
+      document.title = `Chapter ${ch} — Ashtavakra Gita`;
+      document.getElementById('bc-chapter').textContent = `Chapter ${ch}: ${data.chapter_name}`;
+
+      const read = getChapterProgress(ch, data.total_verses);
+      document.getElementById('chapter-header').innerHTML = `
+        <h1>Chapter ${ch}: ${data.chapter_name}</h1>
+        <div class="sanskrit-title">${data.chapter_name_sanskrit}</div>
+        <p>${data.chapter_summary}</p>
+        <div class="ch-progress" style="margin-top:0.75rem;gap:0.75rem">
+          <div class="ch-progress-bar" style="height:6px">
+            <div class="ch-progress-fill" style="width:${Math.round(read/data.total_verses*100)}%"></div>
+          </div>
+          <span style="font-size:0.85rem;color:var(--text-muted)">${read} / ${data.total_verses} read</span>
+        </div>`;
+
+      const list = document.getElementById('shloka-list');
+      data.verses.forEach(v => {
+        const item = document.createElement('a');
+        item.href = `shloka.html?ch=${ch}&sl=${v.verse_number}`;
+        item.className = 'shloka-item' + (isRead(ch, v.verse_number) ? ' read' : '');
+        const tags = (v.tags || []).map(t => `<span class="badge">${t}</span>`).join('');
+        const bm = isBookmarked(ch, v.verse_number) ? '<span class="badge bookmarked">🔖</span>' : '';
+        item.innerHTML = `
+          <span class="shloka-num">${v.verse_number}</span>
+          <span class="shloka-preview">${v.sanskrit.split('\n')[0]}</span>
+          <span class="shloka-badges">${bm}${tags}</span>`;
+        list.appendChild(item);
+      });
+    }).catch(() => {
+      document.getElementById('chapter-header').innerHTML =
+        `<p style="color:var(--text-muted)">Chapter ${ch} data not yet available. Add data/chapter${ch}.json to populate this chapter.</p>`;
+    });
+  </script>
+  <script>if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");</script>
+</body>
+</html>

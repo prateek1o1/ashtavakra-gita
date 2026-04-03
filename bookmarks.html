@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="manifest" href="manifest.json">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookmarks — Ashtavakra Gita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="reading-progress"></div>
+
+  <header>
+    <a href="index.html" class="site-title">🕉 Ashtavakra Gita</a>
+    <div class="header-controls">
+      <a href="progress.html" class="btn-icon">📊</a>
+      <button id="theme-toggle" class="btn-icon">🌙</button>
+    </div>
+  </header>
+
+  <nav class="breadcrumb">
+    <a href="index.html">Home</a>
+    <span>›</span>
+    <span>Bookmarks</span>
+  </nav>
+
+  <main>
+    <div class="page-title">
+      <h1>🔖 Bookmarks</h1>
+    </div>
+    <div id="bookmarks-list"></div>
+  </main>
+
+  <script type="module">
+    import { initTheme, initFontScale, initControls, initReadingProgress } from './js/main.js';
+    import { getBookmarks, toggleBookmark } from './js/storage.js';
+
+    initTheme(); initFontScale(); initControls(); initReadingProgress();
+
+    function render() {
+      const bm = getBookmarks();
+      const container = document.getElementById('bookmarks-list');
+      if (!bm.length) {
+        container.innerHTML = '<p style="color:var(--text-muted);padding:1rem 0">No bookmarks yet. Bookmark verses while reading.</p>';
+        return;
+      }
+      container.innerHTML = bm.map(b => `
+        <div class="shloka-item" style="display:flex;align-items:center;gap:0.75rem">
+          <a href="shloka.html?ch=${b.ch}&sl=${b.sl}" style="flex:1;display:flex;gap:0.75rem;text-decoration:none;color:inherit">
+            <span class="shloka-num">${b.ch}.${b.sl}</span>
+            <span class="shloka-preview">${b.preview || ''}</span>
+          </a>
+          <button class="btn-icon" data-ch="${b.ch}" data-sl="${b.sl}" title="Remove bookmark">✕</button>
+        </div>`).join('');
+
+      container.querySelectorAll('button[data-ch]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          toggleBookmark(parseInt(btn.dataset.ch), parseInt(btn.dataset.sl));
+          render();
+        });
+      });
+    }
+    render();
+  </script>
+  <script>if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");</script>
+</body>
+</html>

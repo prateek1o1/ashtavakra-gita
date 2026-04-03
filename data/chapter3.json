@@ -1,0 +1,695 @@
+{
+  "chapter": 3,
+  "chapter_name": "The Knower",
+  "chapter_name_sanskrit": "ज्ञाता",
+  "chapter_summary": "Ashtavakra describes the characteristics of the one who truly knows the Self — free from desire, aversion, and the sense of doership, abiding in natural ease.",
+  "total_verses": 14,
+  "verses": [
+    {
+      "chapter": 3,
+      "verse_number": 1,
+      "tags": [
+        "knowledge",
+        "illusion",
+        "peace",
+        "salutation"
+      ],
+      "sanskrit": "अष्टावक्र उवाच |\nयस्य बोधोदये तावत्स्वप्नवद्भवति भ्रमः |\nतस्मै सुखैकरूपाय नमः शान्ताय तेजसे ||१||",
+      "transliteration": "aṣṭāvakra uvāca |\nyasya bodhodaye tāvat svapnavad bhavati bhramaḥ |\ntasmai sukhaikarūpāya namaḥ śāntāya tejase ||1||",
+      "english_translation": "Ashtavakra said: Salutation to that peaceful, luminous one, for whom at the dawn of knowledge the illusion becomes like a dream, and who is of the nature of pure happiness.",
+      "word_meanings": [
+        {
+          "word": "यस्य",
+          "meaning": "whose"
+        },
+        {
+          "word": "बोधोदये",
+          "meaning": "at the dawn of knowledge"
+        },
+        {
+          "word": "स्वप्नवत्",
+          "meaning": "like a dream"
+        },
+        {
+          "word": "भ्रमः",
+          "meaning": "illusion"
+        },
+        {
+          "word": "सुखैकरूपाय",
+          "meaning": "of the nature of pure happiness"
+        },
+        {
+          "word": "नमः",
+          "meaning": "salutation"
+        },
+        {
+          "word": "शान्ताय",
+          "meaning": "peaceful"
+        },
+        {
+          "word": "तेजसे",
+          "meaning": "luminous one"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_number": 2,
+      "tags": [
+        "renunciation",
+        "desire",
+        "dharma",
+        "freedom"
+      ],
+      "sanskrit": "विहाय वैरिणं कामं अर्थं चानर्थसंकुलम् |\nधर्ममप्येतयोर्हेतुं सर्वत्र गतस्पृहः ||२||",
+      "transliteration": "vihāya vairiṇaṃ kāmaṃ arthaṃ cānarthasaṃkulam |\ndharmam apy etayor hetuṃ sarvatra gatasṛhaḥ ||2||",
+      "english_translation": "Having abandoned desire, the enemy, and wealth full of misfortune, and even dharma which is the cause of both, one becomes free from longing everywhere.",
+      "word_meanings": [
+        {
+          "word": "विहाय",
+          "meaning": "having abandoned"
+        },
+        {
+          "word": "वैरिणम्",
+          "meaning": "the enemy"
+        },
+        {
+          "word": "कामम्",
+          "meaning": "desire"
+        },
+        {
+          "word": "अर्थम्",
+          "meaning": "wealth"
+        },
+        {
+          "word": "अनर्थसंकुलम्",
+          "meaning": "full of misfortune"
+        },
+        {
+          "word": "धर्मम्",
+          "meaning": "dharma"
+        },
+        {
+          "word": "हेतुम्",
+          "meaning": "cause"
+        },
+        {
+          "word": "गतस्पृहः",
+          "meaning": "free from longing"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_number": 3,
+      "tags": [
+        "inquiry",
+        "self",
+        "liberation",
+        "truth"
+      ],
+      "sanskrit": "को देहः को विकारो वा को जीवः किं च जीवनम् |\nको मोक्षः किं च बन्धो वा विचारे तत्त्वदर्शिनः ||३||",
+      "transliteration": "ko dehaḥ ko vikāro vā ko jīvaḥ kiṃ ca jīvanam |\nko mokṣaḥ kiṃ ca bandho vā vicāre tattvadarśinaḥ ||3||",
+      "english_translation": "What is the body? What is modification? What is the individual self? What is life? What is liberation? What is bondage? — for the seer of truth who inquires.",
+      "word_meanings": [
+        {
+          "word": "कः देहः",
+          "meaning": "what is the body"
+        },
+        {
+          "word": "कः विकारः",
+          "meaning": "what is modification"
+        },
+        {
+          "word": "कः जीवः",
+          "meaning": "what is the individual self"
+        },
+        {
+          "word": "किम् जीवनम्",
+          "meaning": "what is life"
+        },
+        {
+          "word": "कः मोक्षः",
+          "meaning": "what is liberation"
+        },
+        {
+          "word": "किम् बन्धः",
+          "meaning": "what is bondage"
+        },
+        {
+          "word": "विचारे",
+          "meaning": "in inquiry"
+        },
+        {
+          "word": "तत्त्वदर्शिनः",
+          "meaning": "of the seer of truth"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_number": 4,
+      "tags": [
+        "self",
+        "satchidananda",
+        "conviction",
+        "happiness"
+      ],
+      "sanskrit": "स्वभावादेव जानाति दृश्यमेतन्न किञ्चन |\nसच्चिदानन्दरूपोऽहमिति निश्चयवान्सुखी ||४||",
+      "transliteration": "svabhāvād eva jānāti dṛśyam etan na kiñcana |\nsaccidānandarūpo'ham iti niścayavān sukhī ||4||",
+      "english_translation": "By his very nature he knows that all this that is seen is nothing. With the conviction 'I am of the nature of existence-consciousness-bliss,' he is happy.",
+      "word_meanings": [
+        {
+          "word": "स्वभावात् एव",
+          "meaning": "by his very nature"
+        },
+        {
+          "word": "जानाति",
+          "meaning": "he knows"
+        },
+        {
+          "word": "दृश्यम्",
+          "meaning": "what is seen"
+        },
+        {
+          "word": "न किञ्चन",
+          "meaning": "nothing"
+        },
+        {
+          "word": "सच्चिदानन्दरूपः",
+          "meaning": "of the nature of existence-consciousness-bliss"
+        },
+        {
+          "word": "अहम्",
+          "meaning": "I"
+        },
+        {
+          "word": "निश्चयवान्",
+          "meaning": "with conviction"
+        },
+        {
+          "word": "सुखी",
+          "meaning": "happy"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_number": 5,
+      "tags": [
+        "yogi",
+        "peace",
+        "equanimity",
+        "freedom"
+      ],
+      "sanskrit": "न विक्षेपो न चैकाग्र्यं नातिबोधो न मूढता |\nन सुखं न च वा दुःखं उपशान्तस्य योगिनः ||५||",
+      "transliteration": "na vikṣepo na caikāgryaṃ nātibodho na mūḍhatā |\nna sukhaṃ na ca vā duḥkhaṃ upaśāntasya yoginaḥ ||5||",
+      "english_translation": "For the yogi who is at peace, there is no distraction, no concentration, no excess of knowledge, no dullness, no pleasure, no pain.",
+      "word_meanings": [
+        {
+          "word": "न विक्षेपः",
+          "meaning": "no distraction"
+        },
+        {
+          "word": "न एकाग्र्यम्",
+          "meaning": "no concentration"
+        },
+        {
+          "word": "न अतिबोधः",
+          "meaning": "no excess of knowledge"
+        },
+        {
+          "word": "न मूढता",
+          "meaning": "no dullness"
+        },
+        {
+          "word": "न सुखम्",
+          "meaning": "no pleasure"
+        },
+        {
+          "word": "न दुःखम्",
+          "meaning": "no pain"
+        },
+        {
+          "word": "उपशान्तस्य",
+          "meaning": "of the one at peace"
+        },
+        {
+          "word": "योगिनः",
+          "meaning": "of the yogi"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_number": 6,
+      "tags": [
+        "equanimity",
+        "knower",
+        "detachment",
+        "equality"
+      ],
+      "sanskrit": "स्वाराज्ये भैक्ष्यवृत्तौ च लाभालाभे जने वने |\nनिर्विशेषो विशेषज्ञः समलोष्टाश्मकाञ्चनः ||६||",
+      "transliteration": "svārājye bhaikṣyavṛttau ca lābhālābhe jane vane |\nnirviśeṣo viśeṣajñaḥ samaloṣṭāśmakāñcanaḥ ||6||",
+      "english_translation": "In sovereignty or in begging, in gain or loss, in society or in the forest, the knower of distinctions sees no distinction, treating a clod of earth, a stone, and gold as equal.",
+      "word_meanings": [
+        {
+          "word": "स्वाराज्ये",
+          "meaning": "in sovereignty"
+        },
+        {
+          "word": "भैक्ष्यवृत्तौ",
+          "meaning": "in begging"
+        },
+        {
+          "word": "लाभालाभे",
+          "meaning": "in gain or loss"
+        },
+        {
+          "word": "जने",
+          "meaning": "in society"
+        },
+        {
+          "word": "वने",
+          "meaning": "in the forest"
+        },
+        {
+          "word": "निर्विशेषः",
+          "meaning": "seeing no distinction"
+        },
+        {
+          "word": "विशेषज्ञः",
+          "meaning": "knower of distinctions"
+        },
+        {
+          "word": "समलोष्टाश्मकाञ्चनः",
+          "meaning": "treating clod, stone, and gold as equal"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_number": 7,
+      "tags": [
+        "knower",
+        "desirelessness",
+        "liberation",
+        "truth"
+      ],
+      "sanskrit": "धर्मार्थकाममोक्षेषु जीविते मरणे तथा |\nकस्यापि स्पृहणीयस्य तत्त्वज्ञस्य न स्पृहा ||७||",
+      "transliteration": "dharmārthakāmamokṣeṣu jīvite maraṇe tathā |\nkasyāpi spṛhaṇīyasya tattvajñasya na spṛhā ||7||",
+      "english_translation": "The knower of truth has no longing for dharma, wealth, pleasure, liberation, life, or death — for anything desirable.",
+      "word_meanings": [
+        {
+          "word": "धर्मार्थकाममोक्षेषु",
+          "meaning": "for dharma, wealth, pleasure, liberation"
+        },
+        {
+          "word": "जीविते",
+          "meaning": "in life"
+        },
+        {
+          "word": "मरणे",
+          "meaning": "in death"
+        },
+        {
+          "word": "कस्यापि",
+          "meaning": "for anything"
+        },
+        {
+          "word": "स्पृहणीयस्य",
+          "meaning": "desirable"
+        },
+        {
+          "word": "तत्त्वज्ञस्य",
+          "meaning": "of the knower of truth"
+        },
+        {
+          "word": "न स्पृहा",
+          "meaning": "no longing"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_number": 8,
+      "tags": [
+        "beyond duality",
+        "truth",
+        "self",
+        "incomparable"
+      ],
+      "sanskrit": "न शून्यं न च चिन्मात्रं नाभावो भाव एव च |\nयथातथ्यं स्थितस्यास्य तुलना केन जायते ||८||",
+      "transliteration": "na śūnyaṃ na ca cinmātram nābhāvo bhāva eva ca |\nyathātathyaṃ sthitasyāsya tulanā kena jāyate ||8||",
+      "english_translation": "Neither void nor pure consciousness, neither non-existence nor existence — for one who abides in the truth as it is, with what can comparison be made?",
+      "word_meanings": [
+        {
+          "word": "न शून्यम्",
+          "meaning": "not void"
+        },
+        {
+          "word": "न चिन्मात्रम्",
+          "meaning": "not pure consciousness"
+        },
+        {
+          "word": "न अभावः",
+          "meaning": "not non-existence"
+        },
+        {
+          "word": "भावः",
+          "meaning": "existence"
+        },
+        {
+          "word": "यथातथ्यम्",
+          "meaning": "as it truly is"
+        },
+        {
+          "word": "स्थितस्य",
+          "meaning": "of one who abides"
+        },
+        {
+          "word": "तुलना",
+          "meaning": "comparison"
+        },
+        {
+          "word": "केन",
+          "meaning": "with what"
+        },
+        {
+          "word": "जायते",
+          "meaning": "is made"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_number": 9,
+      "tags": [
+        "knowledge",
+        "triad",
+        "ignorance",
+        "self"
+      ],
+      "sanskrit": "ज्ञानं ज्ञेयं तथा ज्ञाता त्रितयं नास्ति वास्तवम् |\nअज्ञानाद्भाति यत्रेदं सोऽहमस्मि निरञ्जनः ||९||",
+      "transliteration": "jñānaṃ jñeyaṃ tathā jñātā tritayaṃ nāsti vāstavam |\najñānād bhāti yatredaṃ so'ham asmi nirañjanaḥ ||9||",
+      "english_translation": "Knowledge, the known, and the knower — this triad does not truly exist. Through ignorance it appears. I am that spotless one in whom it appears.",
+      "word_meanings": [
+        {
+          "word": "ज्ञानम्",
+          "meaning": "knowledge"
+        },
+        {
+          "word": "ज्ञेयम्",
+          "meaning": "the known"
+        },
+        {
+          "word": "ज्ञाता",
+          "meaning": "the knower"
+        },
+        {
+          "word": "त्रितयम्",
+          "meaning": "triad"
+        },
+        {
+          "word": "न अस्ति",
+          "meaning": "does not exist"
+        },
+        {
+          "word": "वास्तवम्",
+          "meaning": "truly"
+        },
+        {
+          "word": "अज्ञानात्",
+          "meaning": "through ignorance"
+        },
+        {
+          "word": "भाति",
+          "meaning": "appears"
+        },
+        {
+          "word": "सः अहम् अस्मि",
+          "meaning": "I am that"
+        },
+        {
+          "word": "निरञ्जनः",
+          "meaning": "spotless one"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_number": 10,
+      "tags": [
+        "duality",
+        "suffering",
+        "consciousness",
+        "self"
+      ],
+      "sanskrit": "द्वैतमूलमहो दुःखं नान्यत्तस्यौषधं क्वचित् |\nदृश्यमेतन्मृषा सर्वमेकोऽहं चिद्रसोऽमलः ||१०||",
+      "transliteration": "dvaitamūlam aho duḥkhaṃ nānyat tasyauṣadhaṃ kvacit |\ndṛśyam etan mṛṣā sarvam eko'haṃ cidrasomalaḥ ||10||",
+      "english_translation": "Duality is the root of suffering — there is no other remedy for it anywhere. All this that is seen is false. I alone am the pure essence of consciousness.",
+      "word_meanings": [
+        {
+          "word": "द्वैतमूलम्",
+          "meaning": "root of duality"
+        },
+        {
+          "word": "दुःखम्",
+          "meaning": "suffering"
+        },
+        {
+          "word": "न अन्यत्",
+          "meaning": "no other"
+        },
+        {
+          "word": "औषधम्",
+          "meaning": "remedy"
+        },
+        {
+          "word": "दृश्यम्",
+          "meaning": "what is seen"
+        },
+        {
+          "word": "मृषा",
+          "meaning": "false"
+        },
+        {
+          "word": "सर्वम्",
+          "meaning": "all"
+        },
+        {
+          "word": "एकः अहम्",
+          "meaning": "I alone"
+        },
+        {
+          "word": "चिद्रसः",
+          "meaning": "essence of consciousness"
+        },
+        {
+          "word": "अमलः",
+          "meaning": "pure"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_number": 11,
+      "tags": [
+        "awareness",
+        "ignorance",
+        "reflection",
+        "thought-free"
+      ],
+      "sanskrit": "बोधमात्रोऽहमज्ञानाद्उपाधिः कल्पितो मया |\nएवं विमृशतो नित्यं निर्विकल्पे स्थितिर्मम ||११||",
+      "transliteration": "bodhamātro'ham ajñānād upādhiḥ kalpito mayā |\nevaṃ vimṛśato nityaṃ nirvikalpe sthitir mama ||11||",
+      "english_translation": "I am pure awareness alone. Through ignorance I have imagined limitations for myself. By constantly reflecting thus, my abidance is in the thought-free state.",
+      "word_meanings": [
+        {
+          "word": "बोधमात्रः अहम्",
+          "meaning": "I am pure awareness alone"
+        },
+        {
+          "word": "अज्ञानात्",
+          "meaning": "through ignorance"
+        },
+        {
+          "word": "उपाधिः",
+          "meaning": "limitation"
+        },
+        {
+          "word": "कल्पितः",
+          "meaning": "imagined"
+        },
+        {
+          "word": "मया",
+          "meaning": "by me"
+        },
+        {
+          "word": "विमृशतः",
+          "meaning": "reflecting"
+        },
+        {
+          "word": "नित्यम्",
+          "meaning": "constantly"
+        },
+        {
+          "word": "निर्विकल्पे",
+          "meaning": "in the thought-free state"
+        },
+        {
+          "word": "स्थितिः",
+          "meaning": "abidance"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_number": 12,
+      "tags": [
+        "bondage",
+        "liberation",
+        "illusion",
+        "detachment"
+      ],
+      "sanskrit": "न मे बन्धोऽस्ति मोक्षो वा भ्रान्तिः शान्ता निराश्रया |\nअरण्यमिव संवृत्तं क्व रतिं करवाण्यहम् ||१२||",
+      "transliteration": "na me bandho'sti mokṣo vā bhrāntiḥ śāntā nirāśrayā |\naraṇyam iva saṃvṛttaṃ kva ratiṃ karavāṇy aham ||12||",
+      "english_translation": "I have neither bondage nor liberation. The illusion has ceased, having no support. It has become like a forest to me. Where shall I find delight?",
+      "word_meanings": [
+        {
+          "word": "न मे बन्धः",
+          "meaning": "no bondage"
+        },
+        {
+          "word": "न मोक्षः",
+          "meaning": "no liberation"
+        },
+        {
+          "word": "भ्रान्तिः",
+          "meaning": "illusion"
+        },
+        {
+          "word": "शान्ता",
+          "meaning": "ceased"
+        },
+        {
+          "word": "निराश्रया",
+          "meaning": "without support"
+        },
+        {
+          "word": "अरण्यम् इव",
+          "meaning": "like a forest"
+        },
+        {
+          "word": "संवृत्तम्",
+          "meaning": "has become"
+        },
+        {
+          "word": "क्व रतिम्",
+          "meaning": "where delight"
+        },
+        {
+          "word": "करवाणि",
+          "meaning": "shall I find"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_number": 13,
+      "tags": [
+        "brahman",
+        "freedom",
+        "states",
+        "awareness"
+      ],
+      "sanskrit": "अन्तर्विकल्पशून्यस्य बहिः स्वच्छन्दचारिणः |\nभ्रान्तस्येव दशास्तास्ताः केवलं ब्रह्मवेदिनः ||१३||",
+      "transliteration": "antarvikalpasūnyasya bahiḥ svacchandacāriṇaḥ |\nbhrāntasyeva daśās tās tāḥ kevalaṃ brahmavedanaḥ ||13||",
+      "english_translation": "For the knower of Brahman who is free from inner imagination and moves freely outward, the various states appear as if of a confused person — yet he is pure awareness alone.",
+      "word_meanings": [
+        {
+          "word": "अन्तः",
+          "meaning": "inner"
+        },
+        {
+          "word": "विकल्पशून्यस्य",
+          "meaning": "free from imagination"
+        },
+        {
+          "word": "बहिः",
+          "meaning": "outward"
+        },
+        {
+          "word": "स्वच्छन्दचारिणः",
+          "meaning": "moving freely"
+        },
+        {
+          "word": "भ्रान्तस्य इव",
+          "meaning": "as if of a confused person"
+        },
+        {
+          "word": "दशाः",
+          "meaning": "states"
+        },
+        {
+          "word": "केवलम्",
+          "meaning": "alone"
+        },
+        {
+          "word": "ब्रह्मवेदिनः",
+          "meaning": "of the knower of Brahman"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_number": 14,
+      "tags": [
+        "self",
+        "formless",
+        "fearless",
+        "omnipresent"
+      ],
+      "sanskrit": "जन्ममृत्युभयं नास्ति मे क्वचिद्विभ्रमः |\nसोऽहमात्मा निराकारः सर्वत्र समवर्तते ||१४||",
+      "transliteration": "janmamṛtyubhayaṃ nāsti me kvacid vibhramaḥ |\nso'ham ātmā nirākāraḥ sarvatra samavartatate ||14||",
+      "english_translation": "I have no fear of birth or death, no confusion anywhere. I am that Self, formless, present equally everywhere.",
+      "word_meanings": [
+        {
+          "word": "जन्ममृत्युभयम्",
+          "meaning": "fear of birth and death"
+        },
+        {
+          "word": "नास्ति",
+          "meaning": "there is not"
+        },
+        {
+          "word": "मे",
+          "meaning": "mine"
+        },
+        {
+          "word": "विभ्रमः",
+          "meaning": "confusion"
+        },
+        {
+          "word": "सः अहम्",
+          "meaning": "I am that"
+        },
+        {
+          "word": "आत्मा",
+          "meaning": "Self"
+        },
+        {
+          "word": "निराकारः",
+          "meaning": "formless"
+        },
+        {
+          "word": "सर्वत्र",
+          "meaning": "everywhere"
+        },
+        {
+          "word": "समवर्तते",
+          "meaning": "present equally"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "chapter": 8,
+  "chapter_name": "Bondage and Liberation",
+  "chapter_name_sanskrit": "बन्ध-मोक्ष",
+  "chapter_summary": "Ashtavakra explains that bondage and liberation are both concepts of the mind. The Self is ever free; only the mind imagines bondage.",
+  "total_verses": 4,
+  "verses": [
+    {
+      "chapter": 8,
+      "verse_number": 1,
+      "tags": [
+        "bondage",
+        "mind",
+        "desire",
+        "freedom"
+      ],
+      "sanskrit": "तदा बन्धो यदा चित्तं किञ्चिद्वाञ्छति शोचति |\nकिञ्चिन्मुञ्चति गृह्णाति किञ्चिद्धृष्यति कुप्यति ||१||",
+      "transliteration": "tadā bandho yadā cittaṃ kiñcid vāñchati śocati |\nkiñcin muñcati gṛhṇāti kiñcid dhṛṣyati kupyati ||1||",
+      "english_translation": "Bondage is when the mind desires something, grieves, rejects, accepts, is pleased, or is angry.",
+      "word_meanings": [
+        {
+          "word": "तदा बन्धः",
+          "meaning": "then bondage"
+        },
+        {
+          "word": "यदा",
+          "meaning": "when"
+        },
+        {
+          "word": "चित्तम्",
+          "meaning": "the mind"
+        },
+        {
+          "word": "वाञ्छति",
+          "meaning": "desires"
+        },
+        {
+          "word": "शोचति",
+          "meaning": "grieves"
+        },
+        {
+          "word": "मुञ्चति",
+          "meaning": "rejects"
+        },
+        {
+          "word": "गृह्णाति",
+          "meaning": "accepts"
+        },
+        {
+          "word": "धृष्यति",
+          "meaning": "is pleased"
+        },
+        {
+          "word": "कुप्यति",
+          "meaning": "is angry"
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_number": 2,
+      "tags": [
+        "liberation",
+        "mind",
+        "equanimity",
+        "freedom"
+      ],
+      "sanskrit": "तदा मुक्तिर्यदा चित्तं न वाञ्छति न शोचति |\nन मुञ्चति न गृह्णाति न हृष्यति न कुप्यति ||२||",
+      "transliteration": "tadā muktir yadā cittaṃ na vāñchati na śocati |\nna muñcati na gṛhṇāti na hṛṣyati na kupyati ||2||",
+      "english_translation": "Liberation is when the mind does not desire, grieve, reject, accept, feel pleased, or feel angry.",
+      "word_meanings": [
+        {
+          "word": "तदा मुक्तिः",
+          "meaning": "then liberation"
+        },
+        {
+          "word": "यदा",
+          "meaning": "when"
+        },
+        {
+          "word": "चित्तम्",
+          "meaning": "the mind"
+        },
+        {
+          "word": "न वाञ्छति",
+          "meaning": "does not desire"
+        },
+        {
+          "word": "न शोचति",
+          "meaning": "does not grieve"
+        },
+        {
+          "word": "न मुञ्चति",
+          "meaning": "does not reject"
+        },
+        {
+          "word": "न गृह्णाति",
+          "meaning": "does not accept"
+        },
+        {
+          "word": "न हृष्यति",
+          "meaning": "is not pleased"
+        },
+        {
+          "word": "न कुप्यति",
+          "meaning": "is not angry"
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_number": 3,
+      "tags": [
+        "bondage",
+        "liberation",
+        "mind",
+        "attachment"
+      ],
+      "sanskrit": "तदा बन्धो यदा चित्तं सक्तं काश्वपि दृष्टिषु |\nतदा मोक्षो यदा चित्तमसक्तं सर्वदृष्टिषु ||३||",
+      "transliteration": "tadā bandho yadā cittaṃ saktaṃ kāśv api dṛṣṭiṣu |\ntadā mokṣo yadā cittam asaktaṃ sarvadṛṣṭiṣu ||3||",
+      "english_translation": "Bondage is when the mind is attached to any view. Liberation is when the mind is unattached to all views.",
+      "word_meanings": [
+        {
+          "word": "तदा बन्धः",
+          "meaning": "then bondage"
+        },
+        {
+          "word": "यदा",
+          "meaning": "when"
+        },
+        {
+          "word": "चित्तम्",
+          "meaning": "the mind"
+        },
+        {
+          "word": "सक्तम्",
+          "meaning": "attached"
+        },
+        {
+          "word": "दृष्टिषु",
+          "meaning": "to views"
+        },
+        {
+          "word": "तदा मोक्षः",
+          "meaning": "then liberation"
+        },
+        {
+          "word": "असक्तम्",
+          "meaning": "unattached"
+        },
+        {
+          "word": "सर्वदृष्टिषु",
+          "meaning": "to all views"
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_number": 4,
+      "tags": [
+        "ego",
+        "bondage",
+        "liberation",
+        "self"
+      ],
+      "sanskrit": "यदा नाहं तदा मोक्षो यदाहं बन्धनं तदा |\nमत्वेति हेलया किञ्चिन्मा गृहाण विमुञ्च मा ||४||",
+      "transliteration": "yadā nāhaṃ tadā mokṣo yadāhaṃ bandhanaṃ tadā |\nmatveti helayā kiñcin mā gṛhāṇa vimuñca mā ||4||",
+      "english_translation": "When there is no 'I,' there is liberation; when there is 'I,' there is bondage. Knowing this, do not grasp or reject anything with ease.",
+      "word_meanings": [
+        {
+          "word": "यदा",
+          "meaning": "when"
+        },
+        {
+          "word": "न अहम्",
+          "meaning": "no I"
+        },
+        {
+          "word": "तदा मोक्षः",
+          "meaning": "then liberation"
+        },
+        {
+          "word": "यदा अहम्",
+          "meaning": "when I"
+        },
+        {
+          "word": "बन्धनम्",
+          "meaning": "bondage"
+        },
+        {
+          "word": "मत्वा",
+          "meaning": "knowing"
+        },
+        {
+          "word": "हेलया",
+          "meaning": "with ease"
+        },
+        {
+          "word": "मा गृहाण",
+          "meaning": "do not grasp"
+        },
+        {
+          "word": "मा विमुञ्च",
+          "meaning": "do not reject"
+        }
+      ]
+    }
+  ]
+}

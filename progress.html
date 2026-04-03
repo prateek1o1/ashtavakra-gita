@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <link rel="manifest" href="manifest.json">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Progress — Ashtavakra Gita</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="reading-progress"></div>
+
+  <header>
+    <a href="index.html" class="site-title">🕉 Ashtavakra Gita</a>
+    <div class="header-controls">
+      <a href="bookmarks.html" class="btn-icon">🔖</a>
+      <button id="theme-toggle" class="btn-icon">🌙</button>
+    </div>
+  </header>
+
+  <nav class="breadcrumb">
+    <a href="index.html">Home</a>
+    <span>›</span>
+    <span>Progress</span>
+  </nav>
+
+  <main>
+    <div class="page-title">
+      <h1>📊 Progress</h1>
+    </div>
+
+    <div class="overall-progress" style="margin-bottom:2rem">
+      <span class="progress-label">Overall</span>
+      <div class="progress-bar-wrap">
+        <div class="progress-bar-fill" id="overall-bar" style="width:0%"></div>
+      </div>
+      <span class="progress-label" id="overall-label">0 / 247</span>
+    </div>
+
+    <div id="streak-info" style="margin-bottom:1.5rem;padding:0.75rem 1.2rem;background:var(--bg-card);border:1px solid var(--border);border-radius:8px;font-size:0.95rem;color:var(--text-body)"></div>
+
+    <div id="chapter-progress-list"></div>
+  </main>
+
+  <script type="module">
+    import { initTheme, initFontScale, initControls, initReadingProgress } from './js/main.js';
+    import { getTotalRead, getChapterProgress, getStreak } from './js/storage.js';
+
+    initTheme(); initFontScale(); initControls(); initReadingProgress();
+
+    const CHAPTERS = [
+      { n:1, name:'Self-Knowledge', total:20 },
+      { n:2, name:'Dissolution of the Self', total:25 },
+      { n:3, name:'The Knower', total:14 },
+      { n:4, name:'The Liberated One', total:6 },
+      { n:5, name:'Dissolution', total:4 },
+      { n:6, name:'Equanimity', total:4 },
+      { n:7, name:'Stillness', total:5 },
+      { n:8, name:'Bondage and Liberation', total:4 },
+      { n:9, name:'Detachment', total:8 },
+      { n:10, name:'Dispassion', total:8 },
+      { n:11, name:'Intelligence', total:8 },
+      { n:12, name:'Abidance in the Self', total:1 },
+      { n:13, name:'Happiness', total:3 },
+      { n:14, name:'Equanimity (II)', total:4 },
+      { n:15, name:'The Self', total:3 },
+      { n:16, name:'Instruction', total:5 },
+      { n:17, name:'The Knower of Truth', total:3 },
+      { n:18, name:'Peace', total:100 },
+      { n:19, name:'The Liberated One (II)', total:8 },
+      { n:20, name:'The Absolute', total:14 },
+    ];
+    const TOTAL = CHAPTERS.reduce((s, c) => s + c.total, 0);
+
+    const totalRead = getTotalRead();
+    document.getElementById('overall-bar').style.width = (totalRead / TOTAL * 100) + '%';
+    document.getElementById('overall-label').textContent = `${totalRead} / ${TOTAL}`;
+
+    const streak = getStreak();
+    document.getElementById('streak-info').textContent = `🔥 Reading streak: ${streak} day${streak !== 1 ? 's' : ''}`;
+
+    const list = document.getElementById('chapter-progress-list');
+    CHAPTERS.forEach(ch => {
+      const read = getChapterProgress(ch.n, ch.total);
+      const pct = Math.round(read / ch.total * 100);
+      const div = document.createElement('div');
+      div.style.cssText = 'margin-bottom:1rem;padding:0.75rem 1rem;background:var(--bg-card);border:1px solid var(--border);border-radius:8px';
+      div.innerHTML = `
+        <div style="display:flex;justify-content:space-between;margin-bottom:0.4rem">
+          <a href="chapter.html?ch=${ch.n}" style="color:var(--saffron);text-decoration:none;font-weight:600">Chapter ${ch.n}: ${ch.name}</a>
+          <span style="font-size:0.85rem;color:var(--text-muted)">${read}/${ch.total} (${pct}%)</span>
+        </div>
+        <div class="ch-progress-bar" style="height:6px">
+          <div class="ch-progress-fill" style="width:${pct}%"></div>
+        </div>`;
+      list.appendChild(div);
+    });
+  </script>
+  <script>if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");</script>
+</body>
+</html>
