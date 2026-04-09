@@ -1,105 +1,141 @@
 {
   "chapter": 19,
-  "chapter_name": "The Liberated One (II)",
-  "chapter_name_sanskrit": "मुक्त (२)",
-  "chapter_summary": "Ashtavakra further describes the liberated sage who lives in the world without being bound by it, ever abiding in the Self.",
+  "chapter_name": "Abidance in the Self",
+  "chapter_name_sanskrit": "स्वस्थप्रकरण",
+  "chapter_summary": "Janaka describes his natural state of abidance in the Self, free from all mental modifications and effort.",
   "total_verses": 8,
   "verses": [
     {
       "chapter": 19,
       "verse_number": 1,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 19.1 — Sanskrit text to be added]",
-      "transliteration": "[Verse 19.1 — Transliteration to be added]",
-      "english_translation": "[Verse 19.1 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["self", "liberation", "knowledge", "teaching"],
+      "sanskrit": "जनक उवाच |\nतत्त्वविज्ञानसन्दंशमादाय हृदयोदरात् |\nनानाविधपरामर्शशल्योद्धरणतत्परः ||१||",
+      "transliteration": "janaka uvāca |\ntattvavijñāna sandaṃśam ādāya hṛdayodarāt |\nnānāvidha parāmarśa śalyoddharaṇa tatparaḥ ||1||",
+      "english_translation": "Janaka said: Taking up the tongs of the knowledge of truth from the depths of the heart, I am intent on removing the thorns of the various kinds of deliberations.",
+      "word_meanings": [
+        {"word": "तत्त्वविज्ञानसन्दंशम्", "meaning": "the tongs of the knowledge of truth"},
+        {"word": "आदाय", "meaning": "taking up"},
+        {"word": "हृदयोदरात्", "meaning": "from the depths of the heart"},
+        {"word": "नानाविध", "meaning": "various kinds"},
+        {"word": "परामर्श", "meaning": "deliberations"},
+        {"word": "शल्योद्धरण", "meaning": "removing the thorns"},
+        {"word": "तत्परः", "meaning": "intent on"}
+      ]
     },
     {
       "chapter": 19,
       "verse_number": 2,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 19.2 — Sanskrit text to be added]",
-      "transliteration": "[Verse 19.2 — Transliteration to be added]",
-      "english_translation": "[Verse 19.2 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["self", "consciousness", "liberation", "wonder"],
+      "sanskrit": "अहो निरञ्जनः शान्तो बोधोऽहं प्रकृतेः परः |\nएतावन्तमहं कालं मोहेनैव विडम्बितः ||२||",
+      "transliteration": "aho nirañjanaḥ śānto bodho'haṃ prakṛteḥ paraḥ |\netāvantam ahaṃ kālaṃ mohenai va viḍambitaḥ ||2||",
+      "english_translation": "How wonderful! I am stainless, peaceful, pure awareness, beyond nature. All this time I have been deceived by illusion.",
+      "word_meanings": [
+        {"word": "अहो", "meaning": "how wonderful"},
+        {"word": "निरञ्जनः", "meaning": "stainless"},
+        {"word": "शान्तः", "meaning": "peaceful"},
+        {"word": "बोधः अहम्", "meaning": "I am pure awareness"},
+        {"word": "प्रकृतेः परः", "meaning": "beyond nature"},
+        {"word": "एतावन्तम् कालम्", "meaning": "all this time"},
+        {"word": "मोहेन", "meaning": "by illusion"},
+        {"word": "विडम्बितः", "meaning": "deceived"}
+      ]
     },
     {
       "chapter": 19,
       "verse_number": 3,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 19.3 — Sanskrit text to be added]",
-      "transliteration": "[Verse 19.3 — Transliteration to be added]",
-      "english_translation": "[Verse 19.3 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["self", "body", "consciousness", "liberation"],
+      "sanskrit": "अहमेव शरीरेऽस्मिन् बोधरूपो निरञ्जनः |\nन मे बन्धो न मोक्षश्च किं करोमि महामते ||३||",
+      "transliteration": "aham eva śarīre'smin bodha rūpo nirañjanaḥ |\nna me bandho na mokṣaś ca kiṃ karomi mahāmate ||3||",
+      "english_translation": "I alone am in this body, of the nature of pure awareness, stainless. There is neither bondage nor liberation for me — what shall I do?",
+      "word_meanings": [
+        {"word": "अहम् एव", "meaning": "I alone"},
+        {"word": "शरीरे", "meaning": "in this body"},
+        {"word": "बोधरूपः", "meaning": "of the nature of pure awareness"},
+        {"word": "निरञ्जनः", "meaning": "stainless"},
+        {"word": "न मे बन्धः", "meaning": "no bondage for me"},
+        {"word": "न मोक्षः", "meaning": "nor liberation"},
+        {"word": "किं करोमि", "meaning": "what shall I do"}
+      ]
     },
     {
       "chapter": 19,
       "verse_number": 4,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 19.4 — Sanskrit text to be added]",
-      "transliteration": "[Verse 19.4 — Transliteration to be added]",
-      "english_translation": "[Verse 19.4 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["self", "wonder", "body", "all-pervading"],
+      "sanskrit": "अहो अहं नमो मह्यं एकोऽहं देहवानपि |\nक्वचिन्न गन्ता नागन्ता व्याप्य विश्वमवस्थितः ||४||",
+      "transliteration": "aho ahaṃ namo mahyaṃ eko'haṃ dehavān api |\nkvacin na gantā nāgantā vyāpya viśvam avasthitaḥ ||4||",
+      "english_translation": "How wonderful! Salutations to myself. Though I have a body, I am one. I neither go nor come anywhere — I pervade the entire universe and remain.",
+      "word_meanings": [
+        {"word": "अहो", "meaning": "how wonderful"},
+        {"word": "नमो मह्यम्", "meaning": "salutations to myself"},
+        {"word": "एकः अहम्", "meaning": "I am one"},
+        {"word": "देहवान् अपि", "meaning": "though having a body"},
+        {"word": "क्वचित् न गन्ता", "meaning": "not going anywhere"},
+        {"word": "नागन्ता", "meaning": "not coming"},
+        {"word": "व्याप्य विश्वम्", "meaning": "pervading the universe"},
+        {"word": "अवस्थितः", "meaning": "remaining"}
+      ]
     },
     {
       "chapter": 19,
       "verse_number": 5,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 19.5 — Sanskrit text to be added]",
-      "transliteration": "[Verse 19.5 — Transliteration to be added]",
-      "english_translation": "[Verse 19.5 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["self", "wonder", "world", "sustainer"],
+      "sanskrit": "अहो अहं नमो मह्यं दक्षो नास्तीह मत्समः |\nअसंस्पृश्य शरीरेण येन विश्वं चिरं धृतम् ||५||",
+      "transliteration": "aho ahaṃ namo mahyaṃ dakṣo nāstīha matsamaḥ |\nasaṃspṛśya śarīreṇa yena viśvaṃ ciraṃ dhṛtam ||5||",
+      "english_translation": "How wonderful! Salutations to myself. There is no one as capable as I am, for I have sustained the entire universe for so long without even touching it with my body.",
+      "word_meanings": [
+        {"word": "दक्षः", "meaning": "capable"},
+        {"word": "नास्ति मत्समः", "meaning": "none equal to me"},
+        {"word": "असंस्पृश्य", "meaning": "without touching"},
+        {"word": "शरीरेण", "meaning": "with the body"},
+        {"word": "विश्वम् चिरम् धृतम्", "meaning": "universe sustained for long"}
+      ]
     },
     {
       "chapter": 19,
       "verse_number": 6,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 19.6 — Sanskrit text to be added]",
-      "transliteration": "[Verse 19.6 — Transliteration to be added]",
-      "english_translation": "[Verse 19.6 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["self", "wonder", "nothing", "everything"],
+      "sanskrit": "अहो अहं नमो मह्यं यस्य मे नास्ति किञ्चन |\nअथवा यस्य मे सर्वं यद्वाङ्मनसगोचरम् ||६||",
+      "transliteration": "aho ahaṃ namo mahyaṃ yasya me nāsti kiñcana |\nathavā yasya me sarvaṃ yad vāṅ manasa gocaram ||6||",
+      "english_translation": "How wonderful! Salutations to myself, for whom there is nothing — or for whom everything within the range of speech and mind belongs.",
+      "word_meanings": [
+        {"word": "यस्य मे नास्ति किञ्चन", "meaning": "for whom there is nothing"},
+        {"word": "अथवा", "meaning": "or else"},
+        {"word": "यस्य मे सर्वम्", "meaning": "for whom everything is mine"},
+        {"word": "वाङ्मनसगोचरम्", "meaning": "within the range of speech and mind"}
+      ]
     },
     {
       "chapter": 19,
       "verse_number": 7,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 19.7 — Sanskrit text to be added]",
-      "transliteration": "[Verse 19.7 — Transliteration to be added]",
-      "english_translation": "[Verse 19.7 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["knowledge", "self", "consciousness", "liberation"],
+      "sanskrit": "ज्ञानं ज्ञेयं तथा ज्ञाता त्रितयं नास्ति वास्तवम् |\nअज्ञानाद्भाति यत्रेदं सोऽहमस्मि निरञ्जनः ||७||",
+      "transliteration": "jñānaṃ jñeyaṃ tathā jñātā tritayaṃ nāsti vāstavam |\najñānād bhāti yatredaṃ so'ham asmi nirañjanaḥ ||7||",
+      "english_translation": "Knowledge, the known, and the knower — this triad does not truly exist. It is through ignorance that this world appears. I am that stainless one in whom it appears.",
+      "word_meanings": [
+        {"word": "ज्ञानम्", "meaning": "knowledge"},
+        {"word": "ज्ञेयम्", "meaning": "the known"},
+        {"word": "ज्ञाता", "meaning": "the knower"},
+        {"word": "त्रितयम् नास्ति वास्तवम्", "meaning": "the triad does not truly exist"},
+        {"word": "अज्ञानात् भाति", "meaning": "appears through ignorance"},
+        {"word": "सः अहम् अस्मि निरञ्जनः", "meaning": "I am that stainless one"}
+      ]
     },
     {
       "chapter": 19,
       "verse_number": 8,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 19.8 — Sanskrit text to be added]",
-      "transliteration": "[Verse 19.8 — Transliteration to be added]",
-      "english_translation": "[Verse 19.8 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["self", "ocean", "world", "equanimity"],
+      "sanskrit": "मय्यनन्तमहाम्भोधौ विश्वपोत इतस्ततः |\nभ्रमति स्वान्तवातेन न मामास्त्यसहिष्णुता ||८||",
+      "transliteration": "mayy ananta mahāmbhodhau viśva pota itas tataḥ |\nbhramati svānta vātena na māmāsty asahiṣṇutā ||8||",
+      "english_translation": "In me, the infinite ocean, the boat of the universe wanders here and there driven by the wind of its own nature. I have no intolerance of this.",
+      "word_meanings": [
+        {"word": "मयि", "meaning": "in me"},
+        {"word": "अनन्तमहाम्भोधौ", "meaning": "in the infinite great ocean"},
+        {"word": "विश्वपोतः", "meaning": "the boat of the universe"},
+        {"word": "इतस्ततः", "meaning": "here and there"},
+        {"word": "भ्रमति", "meaning": "wanders"},
+        {"word": "स्वान्तवातेन", "meaning": "by the wind of its own nature"},
+        {"word": "न मे असहिष्णुता", "meaning": "I have no intolerance"}
+      ]
     }
   ]
 }

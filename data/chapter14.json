@@ -1,57 +1,84 @@
 {
   "chapter": 14,
-  "chapter_name": "Equanimity (II)",
-  "chapter_name_sanskrit": "समता (२)",
-  "chapter_summary": "Janaka further describes the equanimity of the Self-realized sage who remains undisturbed by the play of the world.",
+  "chapter_name": "Equanimity",
+  "chapter_name_sanskrit": "ईश्वरप्रकरण",
+  "chapter_summary": "Janaka describes the state of the liberated sage who remains equanimous, seeing the Self in all and all in the Self.",
   "total_verses": 4,
   "verses": [
     {
       "chapter": 14,
       "verse_number": 1,
-      "tags": [
-        "equanimity",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 14.1 — Sanskrit text to be added]",
-      "transliteration": "[Verse 14.1 — Transliteration to be added]",
-      "english_translation": "[Verse 14.1 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["equanimity", "liberation", "self", "sleep"],
+      "sanskrit": "जनक उवाच |\nप्रकृत्या शून्यचित्तो यः प्रमादाद्भावभावनः |\nनिद्रितो बोधितः स्वप्ने तस्मै सुप्तात्मने नमः ||१||",
+      "transliteration": "janaka uvāca |\nprakṛtyā śūnya citto yaḥ pramādād bhāva bhāvanaḥ |\nnidrito bodhitaḥ svapne tasmai suptātmane namaḥ ||1||",
+      "english_translation": "Janaka said: Salutations to that one whose mind is naturally empty, who through inadvertence imagines things, who is asleep yet awakened in a dream — salutations to that sleeping Self.",
+      "word_meanings": [
+        {"word": "प्रकृत्या", "meaning": "by nature"},
+        {"word": "शून्यचित्तः", "meaning": "one whose mind is empty"},
+        {"word": "प्रमादात्", "meaning": "through inadvertence"},
+        {"word": "भावभावनः", "meaning": "one who imagines things"},
+        {"word": "निद्रितः", "meaning": "asleep"},
+        {"word": "बोधितः", "meaning": "awakened"},
+        {"word": "स्वप्ने", "meaning": "in a dream"},
+        {"word": "सुप्तात्मने", "meaning": "to the sleeping Self"},
+        {"word": "नमः", "meaning": "salutations"}
+      ]
     },
     {
       "chapter": 14,
       "verse_number": 2,
-      "tags": [
-        "equanimity",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 14.2 — Sanskrit text to be added]",
-      "transliteration": "[Verse 14.2 — Transliteration to be added]",
-      "english_translation": "[Verse 14.2 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["equanimity", "liberation", "karma", "great-souled"],
+      "sanskrit": "अपि संचिन्त्य कर्माणि अपि संचिन्त्य देहिनः |\nअपि संचिन्त्य तत्त्वानि मुक्त एव महाशयः ||२||",
+      "transliteration": "api saṃcintya karmāṇi api saṃcintya dehinaḥ |\napi saṃcintya tattvāni mukta eva mahāśayaḥ ||2||",
+      "english_translation": "Even while contemplating actions, even while contemplating the embodied one, even while contemplating the principles of reality — the great-souled one is liberated indeed.",
+      "word_meanings": [
+        {"word": "अपि", "meaning": "even"},
+        {"word": "संचिन्त्य", "meaning": "while contemplating"},
+        {"word": "कर्माणि", "meaning": "actions"},
+        {"word": "देहिनः", "meaning": "the embodied one"},
+        {"word": "तत्त्वानि", "meaning": "the principles of reality"},
+        {"word": "मुक्तः एव", "meaning": "liberated indeed"},
+        {"word": "महाशयः", "meaning": "the great-souled one"}
+      ]
     },
     {
       "chapter": 14,
       "verse_number": 3,
-      "tags": [
-        "equanimity",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 14.3 — Sanskrit text to be added]",
-      "transliteration": "[Verse 14.3 — Transliteration to be added]",
-      "english_translation": "[Verse 14.3 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["equanimity", "liberation", "jivanmukta", "nature"],
+      "sanskrit": "स्वभावाद्यस्य नैवार्तिर्हर्षः शोकौ न विद्यते |\nन द्वेषो नापि च स्पृहा स जीवन्मुक्त उच्यते ||३||",
+      "transliteration": "svabhāvād yasya naivārtir harṣaḥ śokau na vidyate |\nna dveṣo nāpi ca spṛhā sa jīvanmukta ucyate ||3||",
+      "english_translation": "One for whom, by nature, there is no distress, no elation, no grief, no aversion, and no desire — such a one is called liberated while living.",
+      "word_meanings": [
+        {"word": "स्वभावात्", "meaning": "by nature"},
+        {"word": "यस्य", "meaning": "for whom"},
+        {"word": "न एव आर्तिः", "meaning": "no distress"},
+        {"word": "हर्षः", "meaning": "elation, joy"},
+        {"word": "शोकौ", "meaning": "grief"},
+        {"word": "न विद्यते", "meaning": "does not exist"},
+        {"word": "न द्वेषः", "meaning": "no aversion"},
+        {"word": "न स्पृहा", "meaning": "no desire"},
+        {"word": "जीवन्मुक्तः", "meaning": "liberated while living"},
+        {"word": "उच्यते", "meaning": "is called"}
+      ]
     },
     {
       "chapter": 14,
       "verse_number": 4,
-      "tags": [
-        "equanimity",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 14.4 — Sanskrit text to be added]",
-      "transliteration": "[Verse 14.4 — Transliteration to be added]",
-      "english_translation": "[Verse 14.4 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["equanimity", "liberation", "jivanmukta", "mind"],
+      "sanskrit": "स्वभावाद्यस्य नैवेच्छा न विचारो न गर्हणा |\nन स्तुतिर्न च निन्दा च स जीवन्मुक्त उच्यते ||४||",
+      "transliteration": "svabhāvād yasya naivecchā na vicāro na garhaṇā |\nna stutir na ca nindā ca sa jīvanmukta ucyate ||4||",
+      "english_translation": "One for whom, by nature, there is no desire, no deliberation, no censure, no praise, and no blame — such a one is called liberated while living.",
+      "word_meanings": [
+        {"word": "स्वभावात्", "meaning": "by nature"},
+        {"word": "यस्य", "meaning": "for whom"},
+        {"word": "न इच्छा", "meaning": "no desire"},
+        {"word": "न विचारः", "meaning": "no deliberation"},
+        {"word": "न गर्हणा", "meaning": "no censure"},
+        {"word": "न स्तुतिः", "meaning": "no praise"},
+        {"word": "न निन्दा", "meaning": "no blame"},
+        {"word": "जीवन्मुक्तः", "meaning": "liberated while living"},
+        {"word": "उच्यते", "meaning": "is called"}
+      ]
     }
   ]
 }

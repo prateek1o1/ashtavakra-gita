@@ -2,104 +2,153 @@
   "chapter": 10,
   "chapter_name": "Dispassion",
   "chapter_name_sanskrit": "विरक्ति",
-  "chapter_summary": "Ashtavakra instructs on the cultivation of dispassion toward all worldly objects and experiences as the direct path to liberation.",
+  "chapter_summary": "Janaka expresses wonder at the nature of the Self and the world, rejoicing in the recognition that he is pure awareness beyond all phenomena.",
   "total_verses": 8,
   "verses": [
     {
       "chapter": 10,
       "verse_number": 1,
-      "tags": [
-        "dispassion",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 10.1 — Sanskrit text to be added]",
-      "transliteration": "[Verse 10.1 — Transliteration to be added]",
-      "english_translation": "[Verse 10.1 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["dispassion", "wonder", "self", "world"],
+      "sanskrit": "जनक उवाच |\nअहो जनसमाकीर्णे बाजारे च महाहवे |\nसमाः सर्वत्र पश्यामि न किञ्चिद्विशिषं क्वचित् ||१||",
+      "transliteration": "janaka uvāca |\naho janasamākīrṇe bājāre ca mahāhave |\nsamāḥ sarvatra paśyāmi na kiñcid viśiṣaṃ kvacit ||1||",
+      "english_translation": "Janaka said: How wonderful! In a crowd of people, in a marketplace, in the midst of great activity, I see the same everywhere — nothing special anywhere.",
+      "word_meanings": [
+        {"word": "अहो", "meaning": "how wonderful, alas"},
+        {"word": "जनसमाकीर्णे", "meaning": "in a crowd of people"},
+        {"word": "बाजारे", "meaning": "in the marketplace"},
+        {"word": "महाहवे", "meaning": "in great activity"},
+        {"word": "समाः", "meaning": "the same, equal"},
+        {"word": "सर्वत्र", "meaning": "everywhere"},
+        {"word": "पश्यामि", "meaning": "I see"},
+        {"word": "न किञ्चित् विशिषम्", "meaning": "nothing special"},
+        {"word": "क्वचित्", "meaning": "anywhere"}
+      ]
     },
     {
       "chapter": 10,
       "verse_number": 2,
-      "tags": [
-        "dispassion",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 10.2 — Sanskrit text to be added]",
-      "transliteration": "[Verse 10.2 — Transliteration to be added]",
-      "english_translation": "[Verse 10.2 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["dispassion", "self", "universe", "wonder"],
+      "sanskrit": "अहो भुवनकोशेऽस्मिन् मनोरथमहाहवे |\nन किञ्चिद्विजयी नास्ति सर्वे सर्वत्र पराजिताः ||२||",
+      "transliteration": "aho bhuvanakośe'smin manoratha mahāhave |\nna kiñcid vijayī nāsti sarve sarvatra parājitāḥ ||2||",
+      "english_translation": "How wonderful! In this universe, in the great battle of desires, there is no victor anywhere — all are defeated everywhere.",
+      "word_meanings": [
+        {"word": "अहो", "meaning": "how wonderful"},
+        {"word": "भुवनकोशे", "meaning": "in the universe"},
+        {"word": "मनोरथ", "meaning": "desires, wishes"},
+        {"word": "महाहवे", "meaning": "in the great battle"},
+        {"word": "न किञ्चित् विजयी", "meaning": "no victor at all"},
+        {"word": "नास्ति", "meaning": "there is not"},
+        {"word": "सर्वे", "meaning": "all"},
+        {"word": "पराजिताः", "meaning": "defeated"}
+      ]
     },
     {
       "chapter": 10,
       "verse_number": 3,
-      "tags": [
-        "dispassion",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 10.3 — Sanskrit text to be added]",
-      "transliteration": "[Verse 10.3 — Transliteration to be added]",
-      "english_translation": "[Verse 10.3 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["dispassion", "world", "illusion", "wonder"],
+      "sanskrit": "अहो विचित्रं जगदेतदीदृशं न किञ्चिदस्ति न च किञ्चिदस्ति वा |\nइदं महाश्चर्यमहो विलोक्यते विभाति भूयो भवतीह नश्यति ||३||",
+      "transliteration": "aho vicitram jagad etad īdṛśaṃ na kiñcid asti na ca kiñcid asti vā |\nidaṃ mahāścaryam aho vilokyate vibhāti bhūyo bhavatīha naśyati ||3||",
+      "english_translation": "How wonderful is this strange world — nothing exists, and yet nothing does not exist either. This great marvel appears, shines again, and then vanishes here.",
+      "word_meanings": [
+        {"word": "अहो विचित्रम्", "meaning": "how wonderful, how strange"},
+        {"word": "जगत्", "meaning": "the world"},
+        {"word": "न किञ्चित् अस्ति", "meaning": "nothing exists"},
+        {"word": "न च किञ्चित् अस्ति वा", "meaning": "nor does nothing exist"},
+        {"word": "महाश्चर्यम्", "meaning": "great wonder"},
+        {"word": "विभाति", "meaning": "shines, appears"},
+        {"word": "भूयः", "meaning": "again"},
+        {"word": "नश्यति", "meaning": "vanishes"}
+      ]
     },
     {
       "chapter": 10,
       "verse_number": 4,
-      "tags": [
-        "dispassion",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 10.4 — Sanskrit text to be added]",
-      "transliteration": "[Verse 10.4 — Transliteration to be added]",
-      "english_translation": "[Verse 10.4 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["self", "liberation", "wonder", "indestructible"],
+      "sanskrit": "अहो अहं नमो मह्यं विनाशो यस्य नास्ति मे |\nब्रह्मादिस्तम्बपर्यन्तं जगन्नाशेऽपि तिष्ठतः ||४||",
+      "transliteration": "aho ahaṃ namo mahyaṃ vināśo yasya nāsti me |\nbrahm ādi stamba paryantaṃ jagan nāśe'pi tiṣṭhataḥ ||4||",
+      "english_translation": "How wonderful! Salutations to myself, for whom there is no destruction. Even when the entire universe from Brahma down to a blade of grass is destroyed, I remain.",
+      "word_meanings": [
+        {"word": "अहो", "meaning": "how wonderful"},
+        {"word": "नमो मह्यम्", "meaning": "salutations to myself"},
+        {"word": "विनाशः", "meaning": "destruction"},
+        {"word": "नास्ति मे", "meaning": "there is none for me"},
+        {"word": "ब्रह्मादि", "meaning": "beginning from Brahma"},
+        {"word": "स्तम्बपर्यन्तम्", "meaning": "down to a blade of grass"},
+        {"word": "जगन्नाशे", "meaning": "in the destruction of the universe"},
+        {"word": "तिष्ठतः", "meaning": "I remain, I stand"}
+      ]
     },
     {
       "chapter": 10,
       "verse_number": 5,
-      "tags": [
-        "dispassion",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 10.5 — Sanskrit text to be added]",
-      "transliteration": "[Verse 10.5 — Transliteration to be added]",
-      "english_translation": "[Verse 10.5 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["self", "wonder", "body", "all-pervading"],
+      "sanskrit": "अहो अहं नमो मह्यं एकोऽहं देहवानपि |\nक्वचिन्न गन्ता नागन्ता व्याप्य विश्वमवस्थितः ||५||",
+      "transliteration": "aho ahaṃ namo mahyaṃ eko'haṃ dehavān api |\nkvacin na gantā nāgantā vyāpya viśvam avasthitaḥ ||5||",
+      "english_translation": "How wonderful! Salutations to myself. Though I have a body, I am one. I neither go nor come anywhere — I pervade the entire universe and remain.",
+      "word_meanings": [
+        {"word": "अहो", "meaning": "how wonderful"},
+        {"word": "नमो मह्यम्", "meaning": "salutations to myself"},
+        {"word": "एकः अहम्", "meaning": "I am one"},
+        {"word": "देहवान् अपि", "meaning": "though having a body"},
+        {"word": "क्वचित् न गन्ता", "meaning": "not going anywhere"},
+        {"word": "नागन्ता", "meaning": "not coming"},
+        {"word": "व्याप्य", "meaning": "pervading"},
+        {"word": "विश्वम्", "meaning": "the universe"},
+        {"word": "अवस्थितः", "meaning": "remaining, established"}
+      ]
     },
     {
       "chapter": 10,
       "verse_number": 6,
-      "tags": [
-        "dispassion",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 10.6 — Sanskrit text to be added]",
-      "transliteration": "[Verse 10.6 — Transliteration to be added]",
-      "english_translation": "[Verse 10.6 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["self", "wonder", "consciousness", "world"],
+      "sanskrit": "अहो अहं नमो मह्यं दक्षो नास्तीह मत्समः |\nअसंस्पृश्य शरीरेण येन विश्वं चिरं धृतम् ||६||",
+      "transliteration": "aho ahaṃ namo mahyaṃ dakṣo nāstīha matsamaḥ |\nasaṃspṛśya śarīreṇa yena viśvaṃ ciraṃ dhṛtam ||6||",
+      "english_translation": "How wonderful! Salutations to myself. There is no one as capable as I am, for I have sustained the entire universe for so long without even touching it with my body.",
+      "word_meanings": [
+        {"word": "अहो", "meaning": "how wonderful"},
+        {"word": "नमो मह्यम्", "meaning": "salutations to myself"},
+        {"word": "दक्षः", "meaning": "capable, skilled"},
+        {"word": "नास्ति मत्समः", "meaning": "there is none equal to me"},
+        {"word": "असंस्पृश्य", "meaning": "without touching"},
+        {"word": "शरीरेण", "meaning": "with the body"},
+        {"word": "विश्वम्", "meaning": "the universe"},
+        {"word": "चिरम् धृतम्", "meaning": "sustained for a long time"}
+      ]
     },
     {
       "chapter": 10,
       "verse_number": 7,
-      "tags": [
-        "dispassion",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 10.7 — Sanskrit text to be added]",
-      "transliteration": "[Verse 10.7 — Transliteration to be added]",
-      "english_translation": "[Verse 10.7 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["self", "wonder", "nothing", "everything"],
+      "sanskrit": "अहो अहं नमो मह्यं यस्य मे नास्ति किञ्चन |\nअथवा यस्य मे सर्वं यद्वाङ्मनसगोचरम् ||७||",
+      "transliteration": "aho ahaṃ namo mahyaṃ yasya me nāsti kiñcana |\nathavā yasya me sarvaṃ yad vāṅ manasa gocaram ||7||",
+      "english_translation": "How wonderful! Salutations to myself, for whom there is nothing — or for whom everything that is within the range of speech and mind belongs.",
+      "word_meanings": [
+        {"word": "अहो", "meaning": "how wonderful"},
+        {"word": "नमो मह्यम्", "meaning": "salutations to myself"},
+        {"word": "यस्य मे नास्ति किञ्चन", "meaning": "for whom there is nothing"},
+        {"word": "अथवा", "meaning": "or else"},
+        {"word": "यस्य मे सर्वम्", "meaning": "for whom everything is mine"},
+        {"word": "वाङ्मनसगोचरम्", "meaning": "within the range of speech and mind"}
+      ]
     },
     {
       "chapter": 10,
       "verse_number": 8,
-      "tags": [
-        "dispassion",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 10.8 — Sanskrit text to be added]",
-      "transliteration": "[Verse 10.8 — Transliteration to be added]",
-      "english_translation": "[Verse 10.8 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["knowledge", "self", "consciousness", "liberation"],
+      "sanskrit": "ज्ञानं ज्ञेयं तथा ज्ञाता त्रितयं नास्ति वास्तवम् |\nअज्ञानाद्भाति यत्रेदं सोऽहमस्मि निरञ्जनः ||८||",
+      "transliteration": "jñānaṃ jñeyaṃ tathā jñātā tritayaṃ nāsti vāstavam |\najñānād bhāti yatredaṃ so'ham asmi nirañjanaḥ ||8||",
+      "english_translation": "Knowledge, the known, and the knower — this triad does not truly exist. It is through ignorance that this world appears. I am that stainless one in whom it appears.",
+      "word_meanings": [
+        {"word": "ज्ञानम्", "meaning": "knowledge"},
+        {"word": "ज्ञेयम्", "meaning": "the known"},
+        {"word": "ज्ञाता", "meaning": "the knower"},
+        {"word": "त्रितयम्", "meaning": "the triad"},
+        {"word": "नास्ति वास्तवम्", "meaning": "does not truly exist"},
+        {"word": "अज्ञानात्", "meaning": "through ignorance"},
+        {"word": "भाति", "meaning": "appears, shines"},
+        {"word": "सः अहम् अस्मि", "meaning": "I am that"},
+        {"word": "निरञ्जनः", "meaning": "stainless, pure"}
+      ]
     }
   ]
 }

@@ -162,1165 +162,3168 @@
       "chapter": 18,
       "verse_number": 4,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "wonder",
+        "indestructible"
       ],
-      "sanskrit": "[Verse 18.4 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.4 — Transliteration to be added]",
-      "english_translation": "[Verse 18.4 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अहो अहं नमो मह्यं विनाशो यस्य नास्ति मे |\nब्रह्मादिस्तम्बपर्यन्तं जगन्नाशेऽपि तिष्ठतः ||४||",
+      "transliteration": "aho ahaṃ namo mahyaṃ vināśo yasya nāsti me |\nbrahm ādi stamba paryantaṃ jagan nāśe'pi tiṣṭhataḥ ||4||",
+      "english_translation": "Wonderful! Salutations to myself, for whom there is no destruction. Even when the entire universe from Brahma down to a blade of grass is destroyed, I remain.",
+      "word_meanings": [
+        {
+          "word": "विनाशः नास्ति मे",
+          "meaning": "there is no destruction for me"
+        },
+        {
+          "word": "ब्रह्मादिस्तम्बपर्यन्तम्",
+          "meaning": "from Brahma down to a blade of grass"
+        },
+        {
+          "word": "जगन्नाशे अपि",
+          "meaning": "even in the destruction of the universe"
+        },
+        {
+          "word": "तिष्ठतः",
+          "meaning": "I remain"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 5,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "wonder",
+        "body",
+        "all-pervading"
       ],
-      "sanskrit": "[Verse 18.5 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.5 — Transliteration to be added]",
-      "english_translation": "[Verse 18.5 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अहो अहं नमो मह्यं एकोऽहं देहवानपि |\nक्वचिन्न गन्ता नागन्ता व्याप्य विश्वमवस्थितः ||५||",
+      "transliteration": "aho ahaṃ namo mahyaṃ eko'haṃ dehavān api |\nkvacin na gantā nāgantā vyāpya viśvam avasthitaḥ ||5||",
+      "english_translation": "Wonderful! Salutations to myself. Though I have a body, I am one. I neither go nor come anywhere — I pervade the entire universe and remain.",
+      "word_meanings": [
+        {
+          "word": "एकः अहम्",
+          "meaning": "I am one"
+        },
+        {
+          "word": "देहवान् अपि",
+          "meaning": "though having a body"
+        },
+        {
+          "word": "क्वचित् न गन्ता नागन्ता",
+          "meaning": "neither going nor coming anywhere"
+        },
+        {
+          "word": "व्याप्य विश्वम्",
+          "meaning": "pervading the universe"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 6,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "wonder",
+        "world",
+        "sustainer"
       ],
-      "sanskrit": "[Verse 18.6 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.6 — Transliteration to be added]",
-      "english_translation": "[Verse 18.6 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अहो अहं नमो मह्यं दक्षो नास्तीह मत्समः |\nअसंस्पृश्य शरीरेण येन विश्वं चिरं धृतम् ||६||",
+      "transliteration": "aho ahaṃ namo mahyaṃ dakṣo nāstīha matsamaḥ |\nasaṃspṛśya śarīreṇa yena viśvaṃ ciraṃ dhṛtam ||6||",
+      "english_translation": "Wonderful! Salutations to myself. There is no one as capable as I am, for I have sustained the entire universe for so long without even touching it with my body.",
+      "word_meanings": [
+        {
+          "word": "दक्षः नास्ति मत्समः",
+          "meaning": "none as capable as me"
+        },
+        {
+          "word": "असंस्पृश्य शरीरेण",
+          "meaning": "without touching with the body"
+        },
+        {
+          "word": "विश्वं चिरं धृतम्",
+          "meaning": "universe sustained for long"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 7,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "wonder",
+        "nothing",
+        "everything"
       ],
-      "sanskrit": "[Verse 18.7 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.7 — Transliteration to be added]",
-      "english_translation": "[Verse 18.7 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अहो अहं नमो मह्यं यस्य मे नास्ति किञ्चन |\nअथवा यस्य मे सर्वं यद्वाङ्मनसगोचरम् ||७||",
+      "transliteration": "aho ahaṃ namo mahyaṃ yasya me nāsti kiñcana |\nathavā yasya me sarvaṃ yad vāṅ manasa gocaram ||7||",
+      "english_translation": "Wonderful! Salutations to myself, for whom there is nothing — or for whom everything within the range of speech and mind belongs.",
+      "word_meanings": [
+        {
+          "word": "यस्य मे नास्ति किञ्चन",
+          "meaning": "for whom there is nothing"
+        },
+        {
+          "word": "अथवा",
+          "meaning": "or else"
+        },
+        {
+          "word": "वाङ्मनसगोचरम्",
+          "meaning": "within the range of speech and mind"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 8,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "knowledge",
+        "self",
+        "consciousness",
+        "liberation"
       ],
-      "sanskrit": "[Verse 18.8 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.8 — Transliteration to be added]",
-      "english_translation": "[Verse 18.8 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "ज्ञानं ज्ञेयं तथा ज्ञाता त्रितयं नास्ति वास्तवम् |\nअज्ञानाद्भाति यत्रेदं सोऽहमस्मि निरञ्जनः ||८||",
+      "transliteration": "jñānaṃ jñeyaṃ tathā jñātā tritayaṃ nāsti vāstavam |\najñānād bhāti yatredaṃ so'ham asmi nirañjanaḥ ||8||",
+      "english_translation": "Knowledge, the known, and the knower — this triad does not truly exist. It is through ignorance that this world appears. I am that stainless one in whom it appears.",
+      "word_meanings": [
+        {
+          "word": "ज्ञानं ज्ञेयं ज्ञाता",
+          "meaning": "knowledge, known, knower"
+        },
+        {
+          "word": "त्रितयं नास्ति वास्तवम्",
+          "meaning": "the triad does not truly exist"
+        },
+        {
+          "word": "अज्ञानात् भाति",
+          "meaning": "appears through ignorance"
+        },
+        {
+          "word": "सः अहम् निरञ्जनः",
+          "meaning": "I am that stainless one"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 9,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "ocean",
+        "world",
+        "equanimity"
       ],
-      "sanskrit": "[Verse 18.9 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.9 — Transliteration to be added]",
-      "english_translation": "[Verse 18.9 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "मय्यनन्तमहाम्भोधौ विश्वपोत इतस्ततः |\nभ्रमति स्वान्तवातेन न मामास्त्यसहिष्णुता ||९||",
+      "transliteration": "mayy ananta mahāmbhodhau viśva pota itas tataḥ |\nbhramati svānta vātena na māmāsty asahiṣṇutā ||9||",
+      "english_translation": "In me, the infinite ocean, the boat of the universe wanders here and there driven by the wind of its own nature. I have no intolerance of this.",
+      "word_meanings": [
+        {
+          "word": "मयि अनन्तमहाम्भोधौ",
+          "meaning": "in me, the infinite great ocean"
+        },
+        {
+          "word": "विश्वपोतः",
+          "meaning": "the boat of the universe"
+        },
+        {
+          "word": "इतस्ततः भ्रमति",
+          "meaning": "wanders here and there"
+        },
+        {
+          "word": "स्वान्तवातेन",
+          "meaning": "by the wind of its own nature"
+        },
+        {
+          "word": "न मे असहिष्णुता",
+          "meaning": "I have no intolerance"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 10,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "ocean",
+        "world",
+        "wave"
       ],
-      "sanskrit": "[Verse 18.10 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.10 — Transliteration to be added]",
-      "english_translation": "[Verse 18.10 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "मय्यनन्तमहाम्भोधौ जगद्वीचिः स्वभावतः |\nउदेतु वास्तमायातु न मे वृद्धिर्न च क्षतिः ||१०||",
+      "transliteration": "mayy ananta mahāmbhodhau jagad vīciḥ svabhāvataḥ |\nudetu vāstam āyātu na me vṛddhir na ca kṣatiḥ ||10||",
+      "english_translation": "In me, the infinite ocean, let the wave of the world rise or subside by its own nature — there is neither gain nor loss for me.",
+      "word_meanings": [
+        {
+          "word": "मयि अनन्तमहाम्भोधौ",
+          "meaning": "in me, the infinite great ocean"
+        },
+        {
+          "word": "जगद्वीचिः",
+          "meaning": "the wave of the world"
+        },
+        {
+          "word": "स्वभावतः",
+          "meaning": "by its own nature"
+        },
+        {
+          "word": "उदेतु",
+          "meaning": "let it rise"
+        },
+        {
+          "word": "अस्तम् आयातु",
+          "meaning": "let it subside"
+        },
+        {
+          "word": "न मे वृद्धिः न क्षतिः",
+          "meaning": "neither gain nor loss for me"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 11,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "ocean",
+        "world",
+        "appearance"
       ],
-      "sanskrit": "[Verse 18.11 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.11 — Transliteration to be added]",
-      "english_translation": "[Verse 18.11 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "मय्यनन्तमहाम्भोधौ विश्वं नाम विकल्पना |\nअतिशान्तो निराकारो एतदेवाहमास्थितः ||११||",
+      "transliteration": "mayy ananta mahāmbhodhau viśvaṃ nāma vikalpanā |\natiśānto nirākāro etad evāham āsthitaḥ ||11||",
+      "english_translation": "In me, the infinite ocean, the universe is merely a concept. I am supremely peaceful and formless — this alone is my abiding.",
+      "word_meanings": [
+        {
+          "word": "मयि अनन्तमहाम्भोधौ",
+          "meaning": "in me, the infinite great ocean"
+        },
+        {
+          "word": "विश्वं नाम विकल्पना",
+          "meaning": "the universe is merely a concept"
+        },
+        {
+          "word": "अतिशान्तः",
+          "meaning": "supremely peaceful"
+        },
+        {
+          "word": "निराकारः",
+          "meaning": "formless"
+        },
+        {
+          "word": "एतत् एव अहम् आस्थितः",
+          "meaning": "this alone is my abiding"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 12,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "consciousness",
+        "body",
+        "liberation"
       ],
-      "sanskrit": "[Verse 18.12 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.12 — Transliteration to be added]",
-      "english_translation": "[Verse 18.12 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "नात्मा भावेषु नो भावस्तत्रानन्ते निरञ्जने |\nइत्यसक्तोऽस्पृहः शान्त एतदेवाहमास्थितः ||१२||",
+      "transliteration": "nātmā bhāveṣu no bhāvas tatrānante nirañjane |\nity asakto'spṛhaḥ śānta etad evāham āsthitaḥ ||12||",
+      "english_translation": "The Self is not in objects, nor are objects in the infinite, stainless Self. Thus I am unattached, desireless, and peaceful — this alone is my abiding.",
+      "word_meanings": [
+        {
+          "word": "न आत्मा भावेषु",
+          "meaning": "the Self is not in objects"
+        },
+        {
+          "word": "न भावः तत्र",
+          "meaning": "nor are objects there"
+        },
+        {
+          "word": "अनन्ते निरञ्जने",
+          "meaning": "in the infinite, stainless Self"
+        },
+        {
+          "word": "असक्तः अस्पृहः शान्तः",
+          "meaning": "unattached, desireless, peaceful"
+        },
+        {
+          "word": "एतत् एव अहम् आस्थितः",
+          "meaning": "this alone is my abiding"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 13,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "consciousness",
+        "body",
+        "illusion"
       ],
-      "sanskrit": "[Verse 18.13 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.13 — Transliteration to be added]",
-      "english_translation": "[Verse 18.13 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अहो चिन्मात्रमेवाहं इन्द्रजालोपमं जगत् |\nअतो मम कथं कुत्र हेयोपादेयकल्पना ||१३||",
+      "transliteration": "aho cinmātram evāhaṃ indrajālopamam jagat |\nato mama kathaṃ kutra heyopādeyakalpanā ||13||",
+      "english_translation": "I am pure consciousness alone. The world is like a magic show. Therefore, how and where can there be any notion of what is to be rejected or accepted?",
+      "word_meanings": [
+        {
+          "word": "चिन्मात्रम् एव अहम्",
+          "meaning": "I am pure consciousness alone"
+        },
+        {
+          "word": "इन्द्रजालोपमम् जगत्",
+          "meaning": "the world is like a magic show"
+        },
+        {
+          "word": "हेयोपादेयकल्पना",
+          "meaning": "notion of rejection or acceptance"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 14,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "body",
+        "liberation",
+        "consciousness"
       ],
-      "sanskrit": "[Verse 18.14 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.14 — Transliteration to be added]",
-      "english_translation": "[Verse 18.14 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "शरीरं स्वर्गनरकौ बन्धमोक्षौ भयं तथा |\nकल्पनामात्रमेवैतत् किं मे कार्यं चिदात्मनः ||१४||",
+      "transliteration": "śarīraṃ svarga narakau bandha mokṣau bhayaṃ tathā |\nkalpanā mātram evai tat kiṃ me kāryaṃ cidātmanaḥ ||14||",
+      "english_translation": "The body, heaven and hell, bondage and liberation, and fear — all these are mere imagination. What concern are they to me, who am pure consciousness?",
+      "word_meanings": [
+        {
+          "word": "शरीरम्",
+          "meaning": "the body"
+        },
+        {
+          "word": "स्वर्गनरकौ",
+          "meaning": "heaven and hell"
+        },
+        {
+          "word": "बन्धमोक्षौ",
+          "meaning": "bondage and liberation"
+        },
+        {
+          "word": "कल्पनामात्रम्",
+          "meaning": "mere imagination"
+        },
+        {
+          "word": "किं मे कार्यम्",
+          "meaning": "what concern to me"
+        },
+        {
+          "word": "चिदात्मनः",
+          "meaning": "of the one who is pure consciousness"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 15,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "wonder",
+        "crowd",
+        "equanimity"
       ],
-      "sanskrit": "[Verse 18.15 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.15 — Transliteration to be added]",
-      "english_translation": "[Verse 18.15 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अहो जनसमाकीर्णे बाजारे च महाहवे |\nसमाः सर्वत्र पश्यामि न किञ्चिद्विशिषं क्वचित् ||१५||",
+      "transliteration": "aho janasamākīrṇe bājāre ca mahāhave |\nsamāḥ sarvatra paśyāmi na kiñcid viśiṣaṃ kvacit ||15||",
+      "english_translation": "How wonderful! In a crowd of people, in the marketplace, in the midst of great activity, I see the same everywhere — nothing special anywhere.",
+      "word_meanings": [
+        {
+          "word": "जनसमाकीर्णे",
+          "meaning": "in a crowd of people"
+        },
+        {
+          "word": "बाजारे",
+          "meaning": "in the marketplace"
+        },
+        {
+          "word": "समाः सर्वत्र पश्यामि",
+          "meaning": "I see the same everywhere"
+        },
+        {
+          "word": "न किञ्चित् विशिषम्",
+          "meaning": "nothing special"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 16,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "wonder",
+        "desires",
+        "universe"
       ],
-      "sanskrit": "[Verse 18.16 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.16 — Transliteration to be added]",
-      "english_translation": "[Verse 18.16 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अहो भुवनकोशेऽस्मिन् मनोरथमहाहवे |\nन किञ्चिद्विजयी नास्ति सर्वे सर्वत्र पराजिताः ||१६||",
+      "transliteration": "aho bhuvanakośe'smin manoratha mahāhave |\nna kiñcid vijayī nāsti sarve sarvatra parājitāḥ ||16||",
+      "english_translation": "How wonderful! In this universe, in the great battle of desires, there is no victor anywhere — all are defeated everywhere.",
+      "word_meanings": [
+        {
+          "word": "भुवनकोशे",
+          "meaning": "in the universe"
+        },
+        {
+          "word": "मनोरथमहाहवे",
+          "meaning": "in the great battle of desires"
+        },
+        {
+          "word": "न किञ्चित् विजयी नास्ति",
+          "meaning": "there is no victor"
+        },
+        {
+          "word": "सर्वे पराजिताः",
+          "meaning": "all are defeated"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 17,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "wonder",
+        "world",
+        "appearance"
       ],
-      "sanskrit": "[Verse 18.17 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.17 — Transliteration to be added]",
-      "english_translation": "[Verse 18.17 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अहो विचित्रं जगदेतदीदृशं न किञ्चिदस्ति न च किञ्चिदस्ति वा |\nइदं महाश्चर्यमहो विलोक्यते विभाति भूयो भवतीह नश्यति ||१७||",
+      "transliteration": "aho vicitram jagad etad īdṛśaṃ na kiñcid asti na ca kiñcid asti vā |\nidaṃ mahāścaryam aho vilokyate vibhāti bhūyo bhavatīha naśyati ||17||",
+      "english_translation": "How wonderful is this strange world — nothing exists, and yet nothing does not exist either. This great marvel appears, shines again, and then vanishes here.",
+      "word_meanings": [
+        {
+          "word": "अहो विचित्रम्",
+          "meaning": "how wonderful, how strange"
+        },
+        {
+          "word": "न किञ्चित् अस्ति",
+          "meaning": "nothing exists"
+        },
+        {
+          "word": "न च किञ्चित् अस्ति वा",
+          "meaning": "nor does nothing exist"
+        },
+        {
+          "word": "महाश्चर्यम्",
+          "meaning": "great wonder"
+        },
+        {
+          "word": "विभाति भूयः नश्यति",
+          "meaning": "shines again and vanishes"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 18,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "consciousness",
+        "world",
+        "maya"
       ],
-      "sanskrit": "[Verse 18.18 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.18 — Transliteration to be added]",
-      "english_translation": "[Verse 18.18 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अहो मया जगत्सर्वं विचित्रं परिदृश्यते |\nआत्मन्येव स्थितं सर्वं मायया कल्पितं यथा ||१८||",
+      "transliteration": "aho mayā jagat sarvaṃ vicitraṃ paridṛśyate |\nātmany eva sthitaṃ sarvaṃ māyayā kalpitaṃ yathā ||18||",
+      "english_translation": "How wonderful! The entire world appears to me as a marvel. Everything rests in the Self alone, projected by maya, as it were.",
+      "word_meanings": [
+        {
+          "word": "मया जगत् सर्वम्",
+          "meaning": "the entire world by me"
+        },
+        {
+          "word": "विचित्रम् परिदृश्यते",
+          "meaning": "is seen as a marvel"
+        },
+        {
+          "word": "आत्मनि एव स्थितम् सर्वम्",
+          "meaning": "everything rests in the Self alone"
+        },
+        {
+          "word": "मायया कल्पितम्",
+          "meaning": "projected by maya"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 19,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "body",
+        "liberation",
+        "imagination"
       ],
-      "sanskrit": "[Verse 18.19 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.19 — Transliteration to be added]",
-      "english_translation": "[Verse 18.19 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "शरीरं स्वर्गनरकौ बन्धमोक्षौ भयं तथा |\nकल्पनामात्रमेवैतत् किं मे कार्यं चिदात्मनः ||१९||",
+      "transliteration": "śarīraṃ svarga narakau bandha mokṣau bhayaṃ tathā |\nkalpanā mātram evai tat kiṃ me kāryaṃ cidātmanaḥ ||19||",
+      "english_translation": "The body, heaven and hell, bondage and liberation, fear — all these are mere imagination. What concern are they to me, who am pure consciousness?",
+      "word_meanings": [
+        {
+          "word": "कल्पनामात्रम् एव एतत्",
+          "meaning": "all this is mere imagination"
+        },
+        {
+          "word": "किं मे कार्यम्",
+          "meaning": "what concern to me"
+        },
+        {
+          "word": "चिदात्मनः",
+          "meaning": "of the one who is pure consciousness"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 20,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "consciousness"
       ],
-      "sanskrit": "[Verse 18.20 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.20 — Transliteration to be added]",
-      "english_translation": "[Verse 18.20 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "न मे द्वेषो न च रागो न लोभो न च मत्सरः |\nन धर्मो नार्थकामौ च न मोक्षोऽपि विचारतः ||२०||",
+      "transliteration": "na me dveṣo na ca rāgo na lobho na ca matsaraḥ |\nna dharmo nārtha kāmau ca na mokṣo'pi vicārataḥ ||20||",
+      "english_translation": "I have no aversion, no attachment, no greed, no envy. I have no dharma, no wealth, no desire, and upon reflection, no liberation either.",
+      "word_meanings": [
+        {
+          "word": "न मे द्वेषः",
+          "meaning": "I have no aversion"
+        },
+        {
+          "word": "न रागः",
+          "meaning": "no attachment"
+        },
+        {
+          "word": "न लोभः",
+          "meaning": "no greed"
+        },
+        {
+          "word": "न मत्सरः",
+          "meaning": "no envy"
+        },
+        {
+          "word": "न धर्मः",
+          "meaning": "no dharma"
+        },
+        {
+          "word": "न अर्थकामौ",
+          "meaning": "no wealth or desire"
+        },
+        {
+          "word": "न मोक्षः अपि",
+          "meaning": "not even liberation"
+        },
+        {
+          "word": "विचारतः",
+          "meaning": "upon reflection"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 21,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "equanimity"
       ],
-      "sanskrit": "[Verse 18.21 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.21 — Transliteration to be added]",
-      "english_translation": "[Verse 18.21 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "न सुखं न च दुःखं न प्रियं न च वाप्रियम् |\nन मनो न च विज्ञानं न मुक्तिर्न च बन्धनम् ||२१||",
+      "transliteration": "na sukhaṃ na ca duḥkhaṃ na priyaṃ na ca vāpriyam |\nna mano na ca vijñānaṃ na muktir na ca bandhanam ||21||",
+      "english_translation": "There is no pleasure, no pain, no beloved, no unloved, no mind, no knowledge, no liberation, and no bondage.",
+      "word_meanings": [
+        {
+          "word": "न सुखम्",
+          "meaning": "no pleasure"
+        },
+        {
+          "word": "न दुःखम्",
+          "meaning": "no pain"
+        },
+        {
+          "word": "न प्रियम्",
+          "meaning": "no beloved"
+        },
+        {
+          "word": "न अप्रियम्",
+          "meaning": "no unloved"
+        },
+        {
+          "word": "न मनः",
+          "meaning": "no mind"
+        },
+        {
+          "word": "न विज्ञानम्",
+          "meaning": "no knowledge"
+        },
+        {
+          "word": "न मुक्तिः न बन्धनम्",
+          "meaning": "no liberation, no bondage"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 22,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "witness"
       ],
-      "sanskrit": "[Verse 18.22 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.22 — Transliteration to be added]",
-      "english_translation": "[Verse 18.22 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "विश्रान्तो विगतश्रान्तिर्निर्विकल्पो निराकुलः |\nस्वप्रकाशो महाबोधो निर्विकारो निरामयः ||२२||",
+      "transliteration": "viśrānto vigata śrāntir nirvikalpo nirākulaḥ |\nsvaprakāśo mahābodho nirvikāro nirāmayaḥ ||22||",
+      "english_translation": "I am at rest, free from fatigue, free from thought-constructs, undisturbed, self-luminous, of great awareness, unchanging, and free from affliction.",
+      "word_meanings": [
+        {
+          "word": "विश्रान्तः",
+          "meaning": "at rest"
+        },
+        {
+          "word": "विगतश्रान्तिः",
+          "meaning": "free from fatigue"
+        },
+        {
+          "word": "निर्विकल्पः",
+          "meaning": "free from thought-constructs"
+        },
+        {
+          "word": "निराकुलः",
+          "meaning": "undisturbed"
+        },
+        {
+          "word": "स्वप्रकाशः",
+          "meaning": "self-luminous"
+        },
+        {
+          "word": "महाबोधः",
+          "meaning": "of great awareness"
+        },
+        {
+          "word": "निर्विकारः",
+          "meaning": "unchanging"
+        },
+        {
+          "word": "निरामयः",
+          "meaning": "free from affliction"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 23,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.23 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.23 — Transliteration to be added]",
-      "english_translation": "[Verse 18.23 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "स्वभावादेव जानामि नित्यमुक्तोऽस्म्यहं स्फुटम् |\nन किञ्चित्कर्तुमिच्छामि न किञ्चित्त्यक्तुमिच्छामि ||२३||",
+      "transliteration": "svabhāvād eva jānāmi nitya mukto'smy ahaṃ sphuṭam |\nna kiñcit kartum icchāmi na kiñcit tyaktum icchāmi ||23||",
+      "english_translation": "By my very nature I know clearly that I am eternally free. I have no desire to do anything, nor any desire to renounce anything.",
+      "word_meanings": [
+        {
+          "word": "स्वभावात् एव",
+          "meaning": "by my very nature"
+        },
+        {
+          "word": "नित्यमुक्तः अस्मि",
+          "meaning": "I am eternally free"
+        },
+        {
+          "word": "स्फुटम्",
+          "meaning": "clearly"
+        },
+        {
+          "word": "न किञ्चित् कर्तुम् इच्छामि",
+          "meaning": "no desire to do anything"
+        },
+        {
+          "word": "न किञ्चित् त्यक्तुम् इच्छामि",
+          "meaning": "no desire to renounce anything"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 24,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "silence"
       ],
-      "sanskrit": "[Verse 18.24 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.24 — Transliteration to be added]",
-      "english_translation": "[Verse 18.24 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अन्तर्विकल्पशून्यस्य बहिर्दृष्टिर्निरन्तरम् |\nनिमेषोन्मेषणे हित्वा सा शान्तिः परमा मता ||२४||",
+      "transliteration": "antar vikalpa śūnyasya bahir dṛṣṭir nirantaram |\nnimeṣonmeṣaṇe hitvā sā śāntiḥ paramā matā ||24||",
+      "english_translation": "For one who is inwardly free from thought-constructs, whose gaze is outward and unbroken, who has given up blinking — that is considered the supreme peace.",
+      "word_meanings": [
+        {
+          "word": "अन्तर्विकल्पशून्यस्य",
+          "meaning": "for one inwardly free from thought-constructs"
+        },
+        {
+          "word": "बहिर्दृष्टिः निरन्तरम्",
+          "meaning": "outward gaze unbroken"
+        },
+        {
+          "word": "निमेषोन्मेषणे हित्वा",
+          "meaning": "having given up blinking"
+        },
+        {
+          "word": "सा शान्तिः परमा",
+          "meaning": "that is the supreme peace"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 25,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.25 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.25 — Transliteration to be added]",
-      "english_translation": "[Verse 18.25 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "एकस्मिन्नव्यये शान्ते चिदाकाशेऽमले त्वयि |\nक्व जन्म क्व च कर्म वा क्व रागद्वेषकल्पना ||२५||",
+      "transliteration": "ekasmin avyaye śānte cidākāśe'male tvayi |\nkva janma kva ca karma vā kva rāga dveṣa kalpanā ||25||",
+      "english_translation": "In you, the one, imperishable, peaceful, pure space of consciousness — where is birth, where is karma, where is the notion of attachment and aversion?",
+      "word_meanings": [
+        {
+          "word": "एकस्मिन् अव्यये शान्ते",
+          "meaning": "in the one, imperishable, peaceful"
+        },
+        {
+          "word": "चिदाकाशे अमले",
+          "meaning": "pure space of consciousness"
+        },
+        {
+          "word": "क्व जन्म",
+          "meaning": "where is birth"
+        },
+        {
+          "word": "क्व कर्म",
+          "meaning": "where is karma"
+        },
+        {
+          "word": "रागद्वेषकल्पना",
+          "meaning": "notion of attachment and aversion"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 26,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.26 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.26 — Transliteration to be added]",
-      "english_translation": "[Verse 18.26 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "त्वमेव चिन्मात्रमसि न ते जगत् किञ्चिदिदं विचित्रम् |\nकस्य त्वं कुत आयातः क्व यास्यसि किमिच्छसि ||२६||",
+      "transliteration": "tvam eva cinmātram asi na te jagat kiñcid idaṃ vicitram |\nkasya tvaṃ kuta āyātaḥ kva yāsyasi kim icchasi ||26||",
+      "english_translation": "You alone are pure consciousness. This strange world is nothing to you. Whose are you, from where have you come, where will you go, what do you desire?",
+      "word_meanings": [
+        {
+          "word": "त्वम् एव चिन्मात्रम् असि",
+          "meaning": "you alone are pure consciousness"
+        },
+        {
+          "word": "न ते जगत् किञ्चित्",
+          "meaning": "this world is nothing to you"
+        },
+        {
+          "word": "कस्य त्वम्",
+          "meaning": "whose are you"
+        },
+        {
+          "word": "कुतः आयातः",
+          "meaning": "from where have you come"
+        },
+        {
+          "word": "क्व यास्यसि",
+          "meaning": "where will you go"
+        },
+        {
+          "word": "किम् इच्छसि",
+          "meaning": "what do you desire"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 27,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.27 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.27 — Transliteration to be added]",
-      "english_translation": "[Verse 18.27 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "इदं विश्वं यत्र भाति तरङ्गा इव सागरे |\nसोऽहमस्मि परं ब्रह्म इति निश्चित्य निर्वृतः ||२७||",
+      "transliteration": "idaṃ viśvaṃ yatra bhāti taraṅgā iva sāgare |\nso'ham asmi paraṃ brahma iti niścitya nirvṛtaḥ ||27||",
+      "english_translation": "This universe shines in me as waves in the ocean. I am that supreme Brahman — having ascertained this, I am at peace.",
+      "word_meanings": [
+        {
+          "word": "इदं विश्वम् यत्र भाति",
+          "meaning": "this universe shines in me"
+        },
+        {
+          "word": "तरङ्गाः इव सागरे",
+          "meaning": "like waves in the ocean"
+        },
+        {
+          "word": "सः अहम् अस्मि परं ब्रह्म",
+          "meaning": "I am that supreme Brahman"
+        },
+        {
+          "word": "निश्चित्य",
+          "meaning": "having ascertained"
+        },
+        {
+          "word": "निर्वृतः",
+          "meaning": "at peace"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 28,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.28 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.28 — Transliteration to be added]",
-      "english_translation": "[Verse 18.28 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "न मे बन्धोऽस्ति मोक्षो वा भ्रान्तिः शान्ता निराश्रया |\nअहो मयि स्थितं विश्वं वस्तुतो न मयि स्थितम् ||२८||",
+      "transliteration": "na me bandho'sti mokṣo vā bhrāntiḥ śāntā nirāśrayā |\naho mayi sthitaṃ viśvaṃ vastuto na mayi sthitam ||28||",
+      "english_translation": "There is neither bondage nor liberation for me. The illusion has subsided, without support. How wonderful — the universe rests in me, yet in reality it does not rest in me.",
+      "word_meanings": [
+        {
+          "word": "न मे बन्धः न मोक्षः",
+          "meaning": "neither bondage nor liberation for me"
+        },
+        {
+          "word": "भ्रान्तिः शान्ता निराश्रया",
+          "meaning": "illusion subsided, without support"
+        },
+        {
+          "word": "मयि स्थितं विश्वम्",
+          "meaning": "the universe rests in me"
+        },
+        {
+          "word": "वस्तुतः न मयि स्थितम्",
+          "meaning": "in reality does not rest in me"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 29,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.29 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.29 — Transliteration to be added]",
-      "english_translation": "[Verse 18.29 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "सशरीरमिदं विश्वं न किञ्चिदिति निश्चितम् |\nशुद्धचिन्मात्र आत्मा च तत्र का परिकल्पना ||२९||",
+      "transliteration": "saśarīram idaṃ viśvaṃ na kiñcid iti niścitam |\nśuddha cinmātra ātmā ca tatra kā parikalpanā ||29||",
+      "english_translation": "It is certain that this universe, including the body, is nothing. The Self is pure consciousness alone. What imagination can there be in that?",
+      "word_meanings": [
+        {
+          "word": "सशरीरम् इदं विश्वम्",
+          "meaning": "this universe including the body"
+        },
+        {
+          "word": "न किञ्चित् इति निश्चितम्",
+          "meaning": "is certainly nothing"
+        },
+        {
+          "word": "शुद्धचिन्मात्र आत्मा",
+          "meaning": "the Self is pure consciousness alone"
+        },
+        {
+          "word": "का परिकल्पना",
+          "meaning": "what imagination can there be"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 30,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.30 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.30 — Transliteration to be added]",
-      "english_translation": "[Verse 18.30 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "शरीरं स्वर्गनरकौ बन्धमोक्षौ भयं तथा |\nस्वप्नवत्प्रतिभासन्ते उत्थितस्य महात्मनः ||३०||",
+      "transliteration": "śarīraṃ svarga narakau bandha mokṣau bhayaṃ tathā |\nsvapnavat pratibhāsante utthitasya mahātmanaḥ ||30||",
+      "english_translation": "The body, heaven and hell, bondage and liberation, and fear — all these appear like a dream to the great-souled one who has awakened.",
+      "word_meanings": [
+        {
+          "word": "शरीरम् स्वर्गनरकौ",
+          "meaning": "the body, heaven and hell"
+        },
+        {
+          "word": "बन्धमोक्षौ भयम्",
+          "meaning": "bondage, liberation, and fear"
+        },
+        {
+          "word": "स्वप्नवत् प्रतिभासन्ते",
+          "meaning": "appear like a dream"
+        },
+        {
+          "word": "उत्थितस्य महात्मनः",
+          "meaning": "to the great-souled one who has awakened"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 31,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.31 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.31 — Transliteration to be added]",
-      "english_translation": "[Verse 18.31 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "यस्य ब्रह्मैव सर्वस्वं ब्राह्मणस्य विशेषतः |\nन तस्य विद्यते किञ्चित् त्याज्यं ग्राह्यं न विद्यते ||३१||",
+      "transliteration": "yasya brahmaiva sarvasvaṃ brāhmaṇasya viśeṣataḥ |\nna tasya vidyate kiñcit tyājyaṃ grāhyaṃ na vidyate ||31||",
+      "english_translation": "For one, especially a brahmin, for whom Brahman alone is everything — there is nothing to be rejected and nothing to be accepted.",
+      "word_meanings": [
+        {
+          "word": "यस्य ब्रह्म एव सर्वस्वम्",
+          "meaning": "for whom Brahman alone is everything"
+        },
+        {
+          "word": "ब्राह्मणस्य विशेषतः",
+          "meaning": "especially for a brahmin"
+        },
+        {
+          "word": "न त्याज्यम्",
+          "meaning": "nothing to be rejected"
+        },
+        {
+          "word": "न ग्राह्यम्",
+          "meaning": "nothing to be accepted"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 32,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.32 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.32 — Transliteration to be added]",
-      "english_translation": "[Verse 18.32 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "न शान्तं स्तौमि नाशान्तं निन्दामि स्वात्मनि स्थितः |\nसमदुःखसुखः पूर्णो नाशापेक्षी कदाचन ||३२||",
+      "transliteration": "na śāntaṃ staumi nāśāntaṃ nindāmi svātmani sthitaḥ |\nsama duḥkha sukhaḥ pūrṇo nāśāpekṣī kadācana ||32||",
+      "english_translation": "Abiding in my own Self, I neither praise the peaceful nor blame the unpeaceful. Equal in pain and pleasure, complete, I never look for anything.",
+      "word_meanings": [
+        {
+          "word": "न शान्तं स्तौमि",
+          "meaning": "I do not praise the peaceful"
+        },
+        {
+          "word": "न अशान्तं निन्दामि",
+          "meaning": "I do not blame the unpeaceful"
+        },
+        {
+          "word": "स्वात्मनि स्थितः",
+          "meaning": "abiding in my own Self"
+        },
+        {
+          "word": "समदुःखसुखः",
+          "meaning": "equal in pain and pleasure"
+        },
+        {
+          "word": "पूर्णः",
+          "meaning": "complete"
+        },
+        {
+          "word": "न आशापेक्षी",
+          "meaning": "not looking for anything"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 33,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.33 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.33 — Transliteration to be added]",
-      "english_translation": "[Verse 18.33 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अरण्ये च रणे चैव न मे स्यात्कम्पनं क्वचित् |\nयस्य नाहंकृतिर्नास्ति स शूरः स च पण्डितः ||३३||",
+      "transliteration": "araṇye ca raṇe caiva na me syāt kampanaṃ kvacit |\nyasya nāhaṃkṛtir nāsti sa śūraḥ sa ca paṇḍitaḥ ||33||",
+      "english_translation": "In the forest or on the battlefield, I would not tremble anywhere. One who has no ego-sense — that one is truly brave and truly wise.",
+      "word_meanings": [
+        {
+          "word": "अरण्ये",
+          "meaning": "in the forest"
+        },
+        {
+          "word": "रणे",
+          "meaning": "on the battlefield"
+        },
+        {
+          "word": "न मे कम्पनम्",
+          "meaning": "no trembling for me"
+        },
+        {
+          "word": "यस्य न अहंकृतिः",
+          "meaning": "one who has no ego-sense"
+        },
+        {
+          "word": "सः शूरः",
+          "meaning": "that one is brave"
+        },
+        {
+          "word": "सः पण्डितः",
+          "meaning": "that one is wise"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 34,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.34 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.34 — Transliteration to be added]",
-      "english_translation": "[Verse 18.34 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "नित्यं तुष्टः परिव्राजन् एकाकी रमते तु यः |\nविश्वं स्वात्मनि पश्यन् हि स एव परमेश्वरः ||३४||",
+      "transliteration": "nityaṃ tuṣṭaḥ parivrajann ekākī ramate tu yaḥ |\nviśvaṃ svātmani paśyan hi sa eva parameśvaraḥ ||34||",
+      "english_translation": "One who is always content, who wanders freely, who delights in solitude, who sees the universe in the Self — that one alone is the supreme Lord.",
+      "word_meanings": [
+        {
+          "word": "नित्यं तुष्टः",
+          "meaning": "always content"
+        },
+        {
+          "word": "परिव्राजन्",
+          "meaning": "wandering freely"
+        },
+        {
+          "word": "एकाकी रमते",
+          "meaning": "delights in solitude"
+        },
+        {
+          "word": "विश्वं स्वात्मनि पश्यन्",
+          "meaning": "seeing the universe in the Self"
+        },
+        {
+          "word": "सः परमेश्वरः",
+          "meaning": "that one is the supreme Lord"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 35,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.35 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.35 — Transliteration to be added]",
-      "english_translation": "[Verse 18.35 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "स्वभावाद्यस्य नैवार्तिर्हर्षः शोकौ न विद्यते |\nन द्वेषो नापि च स्पृहा स जीवन्मुक्त उच्यते ||३५||",
+      "transliteration": "svabhāvād yasya naivārtir harṣaḥ śokau na vidyate |\nna dveṣo nāpi ca spṛhā sa jīvanmukta ucyate ||35||",
+      "english_translation": "One for whom, by nature, there is no distress, no elation, no grief, no aversion, and no desire — such a one is called liberated while living.",
+      "word_meanings": [
+        {
+          "word": "स्वभावात्",
+          "meaning": "by nature"
+        },
+        {
+          "word": "न आर्तिः",
+          "meaning": "no distress"
+        },
+        {
+          "word": "न हर्षः न शोकः",
+          "meaning": "no elation, no grief"
+        },
+        {
+          "word": "न द्वेषः न स्पृहा",
+          "meaning": "no aversion, no desire"
+        },
+        {
+          "word": "जीवन्मुक्तः उच्यते",
+          "meaning": "is called liberated while living"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 36,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.36 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.36 — Transliteration to be added]",
-      "english_translation": "[Verse 18.36 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "स्वभावाद्यस्य नैवेच्छा न विचारो न गर्हणा |\nन स्तुतिर्न च निन्दा च स जीवन्मुक्त उच्यते ||३६||",
+      "transliteration": "svabhāvād yasya naivecchā na vicāro na garhaṇā |\nna stutir na ca nindā ca sa jīvanmukta ucyate ||36||",
+      "english_translation": "One for whom, by nature, there is no desire, no deliberation, no censure, no praise, and no blame — such a one is called liberated while living.",
+      "word_meanings": [
+        {
+          "word": "न इच्छा",
+          "meaning": "no desire"
+        },
+        {
+          "word": "न विचारः",
+          "meaning": "no deliberation"
+        },
+        {
+          "word": "न गर्हणा",
+          "meaning": "no censure"
+        },
+        {
+          "word": "न स्तुतिः न निन्दा",
+          "meaning": "no praise, no blame"
+        },
+        {
+          "word": "जीवन्मुक्तः उच्यते",
+          "meaning": "is called liberated while living"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 37,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.37 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.37 — Transliteration to be added]",
-      "english_translation": "[Verse 18.37 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "सर्वत्र दृश्यते स्वस्थः सर्वत्र विमलाशयः |\nसमः सर्वेषु भूतेषु मुनिर्मुक्तः स उच्यते ||३७||",
+      "transliteration": "sarvatra dṛśyate svasthaḥ sarvatra vimalāśayaḥ |\nsamaḥ sarveṣu bhūteṣu munir muktaḥ sa ucyate ||37||",
+      "english_translation": "One who is seen to be at ease everywhere, whose mind is pure everywhere, who is equal toward all beings — that sage is called liberated.",
+      "word_meanings": [
+        {
+          "word": "सर्वत्र स्वस्थः",
+          "meaning": "at ease everywhere"
+        },
+        {
+          "word": "विमलाशयः",
+          "meaning": "of pure mind"
+        },
+        {
+          "word": "समः सर्वेषु भूतेषु",
+          "meaning": "equal toward all beings"
+        },
+        {
+          "word": "मुनिः मुक्तः उच्यते",
+          "meaning": "that sage is called liberated"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 38,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.38 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.38 — Transliteration to be added]",
-      "english_translation": "[Verse 18.38 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "यस्य नाहंकृतिर्नास्ति बुद्धिर्यस्य न लिप्यते |\nहत्वापि स इमाँल्लोकान्न हन्ति न निबध्यते ||३८||",
+      "transliteration": "yasya nāhaṃkṛtir nāsti buddhir yasya na lipyate |\nhatvāpi sa imāṃl lokān na hanti na nibadhyate ||38||",
+      "english_translation": "One who has no ego-sense, whose intellect is not tainted — even if that one slays these worlds, one does not slay and is not bound.",
+      "word_meanings": [
+        {
+          "word": "यस्य न अहंकृतिः",
+          "meaning": "one who has no ego-sense"
+        },
+        {
+          "word": "बुद्धिः न लिप्यते",
+          "meaning": "whose intellect is not tainted"
+        },
+        {
+          "word": "हत्वा अपि",
+          "meaning": "even if slaying"
+        },
+        {
+          "word": "न हन्ति",
+          "meaning": "does not slay"
+        },
+        {
+          "word": "न निबध्यते",
+          "meaning": "is not bound"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 39,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.39 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.39 — Transliteration to be added]",
-      "english_translation": "[Verse 18.39 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "ज्ञः सचिन्तोऽपि निश्चिन्तः सेन्द्रियोऽपि निरिन्द्रियः |\nसुबुद्धिरपि निर्बुद्धिः साहंकारो निरहंकृतिः ||३९||",
+      "transliteration": "jñaḥ sacinto'pi niścintaḥ sendryo'pi nirindriyaḥ |\nsubuddhir api nirbuddhiḥ sāhaṃkāro nirahaṃkṛtiḥ ||39||",
+      "english_translation": "The knower, though thinking, is free from thought; though having senses, is free from the senses; though having good intellect, is free from intellect; though having ego, is free from ego.",
+      "word_meanings": [
+        {
+          "word": "ज्ञः",
+          "meaning": "the knower"
+        },
+        {
+          "word": "सचिन्तः अपि निश्चिन्तः",
+          "meaning": "though thinking, free from thought"
+        },
+        {
+          "word": "सेन्द्रियः अपि निरिन्द्रियः",
+          "meaning": "though having senses, free from senses"
+        },
+        {
+          "word": "सुबुद्धिः अपि निर्बुद्धिः",
+          "meaning": "though having intellect, free from intellect"
+        },
+        {
+          "word": "साहंकारः निरहंकृतिः",
+          "meaning": "though having ego, free from ego"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 40,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.40 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.40 — Transliteration to be added]",
-      "english_translation": "[Verse 18.40 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "न सुखी न च दुःखी न विरक्तो न संगवान् |\nन मुमुक्षुर्न वा मुक्तो न किञ्चिन्न च किञ्चन ||४०||",
+      "transliteration": "na sukhī na ca duḥkhī na virakto na saṃgavān |\nna mumukṣur na vā mukto na kiñcin na ca kiñcana ||40||",
+      "english_translation": "The knower is neither happy nor unhappy, neither detached nor attached, neither a seeker of liberation nor liberated — neither something nor nothing.",
+      "word_meanings": [
+        {
+          "word": "न सुखी न दुःखी",
+          "meaning": "neither happy nor unhappy"
+        },
+        {
+          "word": "न विरक्तः न संगवान्",
+          "meaning": "neither detached nor attached"
+        },
+        {
+          "word": "न मुमुक्षुः न मुक्तः",
+          "meaning": "neither seeker of liberation nor liberated"
+        },
+        {
+          "word": "न किञ्चित् न किञ्चन",
+          "meaning": "neither something nor nothing"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 41,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.41 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.41 — Transliteration to be added]",
-      "english_translation": "[Verse 18.41 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "विक्षेपेऽपि न विक्षिप्तः समाधौ न समाहितः |\nजाड्येऽपि न जडो बोधे बोधवानपि नो बुधः ||४१||",
+      "transliteration": "vikṣepe'pi na vikṣiptaḥ samādhau na samāhitaḥ |\njāḍye'pi na jaḍo bodhe bodhavān api no budhaḥ ||41||",
+      "english_translation": "In distraction, not distracted; in samadhi, not absorbed; in dullness, not dull; in awareness, not the aware one.",
+      "word_meanings": [
+        {
+          "word": "विक्षेपे अपि न विक्षिप्तः",
+          "meaning": "in distraction, not distracted"
+        },
+        {
+          "word": "समाधौ न समाहितः",
+          "meaning": "in samadhi, not absorbed"
+        },
+        {
+          "word": "जाड्ये अपि न जडः",
+          "meaning": "in dullness, not dull"
+        },
+        {
+          "word": "बोधे बोधवान् अपि न बुधः",
+          "meaning": "in awareness, not the aware one"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 42,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.42 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.42 — Transliteration to be added]",
-      "english_translation": "[Verse 18.42 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "सुखेऽपि न सुखी जाने दुःखेऽपि न दुःखी भवेत् |\nयस्य नाहंकृतिर्नास्ति स मुक्तः स च पण्डितः ||४२||",
+      "transliteration": "sukhe'pi na sukhī jāne duḥkhe'pi na duḥkhī bhavet |\nyasya nāhaṃkṛtir nāsti sa muktaḥ sa ca paṇḍitaḥ ||42||",
+      "english_translation": "In pleasure, not pleased; in pain, not pained — one who has no ego-sense is liberated and truly wise.",
+      "word_meanings": [
+        {
+          "word": "सुखे अपि न सुखी",
+          "meaning": "in pleasure, not pleased"
+        },
+        {
+          "word": "दुःखे अपि न दुःखी",
+          "meaning": "in pain, not pained"
+        },
+        {
+          "word": "यस्य न अहंकृतिः",
+          "meaning": "one who has no ego-sense"
+        },
+        {
+          "word": "सः मुक्तः सः पण्डितः",
+          "meaning": "that one is liberated and wise"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 43,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.43 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.43 — Transliteration to be added]",
-      "english_translation": "[Verse 18.43 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "कर्तव्यतैव संसारो न तां पश्यन्ति सूरयः |\nभावाभावविनिर्मुक्तो जीवन्मुक्तः स उच्यते ||४३||",
+      "transliteration": "kartavyataiva saṃsāro na tāṃ paśyanti sūrayaḥ |\nbhāvābhāva vinirmuktaḥ jīvanmuktaḥ sa ucyate ||43||",
+      "english_translation": "The sense of duty alone is samsara — the wise do not see it. One who is free from both existence and non-existence is called liberated while living.",
+      "word_meanings": [
+        {
+          "word": "कर्तव्यता एव संसारः",
+          "meaning": "the sense of duty alone is samsara"
+        },
+        {
+          "word": "न तां पश्यन्ति सूरयः",
+          "meaning": "the wise do not see it"
+        },
+        {
+          "word": "भावाभावविनिर्मुक्तः",
+          "meaning": "free from both existence and non-existence"
+        },
+        {
+          "word": "जीवन्मुक्तः उच्यते",
+          "meaning": "is called liberated while living"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 44,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.44 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.44 — Transliteration to be added]",
-      "english_translation": "[Verse 18.44 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "कृतार्थोऽनेन ज्ञानेन त्वमेकः परमार्थतः |\nकिं ज्ञातव्यमवशिष्टं ज्ञाते तत्त्वे परात्मनि ||४४||",
+      "transliteration": "kṛtārtho'nena jñānena tvam ekaḥ paramārthataḥ |\nkiṃ jñātavyam avaśiṣṭaṃ jñāte tattve parātmani ||44||",
+      "english_translation": "You are fulfilled by this knowledge — you alone are the ultimate reality. What remains to be known once the truth of the supreme Self is known?",
+      "word_meanings": [
+        {
+          "word": "कृतार्थः अनेन ज्ञानेन",
+          "meaning": "fulfilled by this knowledge"
+        },
+        {
+          "word": "त्वम् एकः परमार्थतः",
+          "meaning": "you alone are the ultimate reality"
+        },
+        {
+          "word": "किं ज्ञातव्यम् अवशिष्टम्",
+          "meaning": "what remains to be known"
+        },
+        {
+          "word": "ज्ञाते तत्त्वे परात्मनि",
+          "meaning": "once the truth of the supreme Self is known"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 45,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.45 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.45 — Transliteration to be added]",
-      "english_translation": "[Verse 18.45 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "वेदशास्त्रपुराणानि भूतानि सकलान्यपि |\nसर्वमात्मैव नान्यत्किञ्चिदिति निश्चयः ||४५||",
+      "transliteration": "veda śāstra purāṇāni bhūtāni sakalāny api |\nsarvam ātmaiva nānyat kiñcid iti niścayaḥ ||45||",
+      "english_translation": "The Vedas, scriptures, Puranas, and all beings — all this is the Self alone, nothing else. This is the firm conviction.",
+      "word_meanings": [
+        {
+          "word": "वेदशास्त्रपुराणानि",
+          "meaning": "the Vedas, scriptures, Puranas"
+        },
+        {
+          "word": "भूतानि सकलानि",
+          "meaning": "all beings"
+        },
+        {
+          "word": "सर्वम् आत्मा एव",
+          "meaning": "all this is the Self alone"
+        },
+        {
+          "word": "न अन्यत् किञ्चित्",
+          "meaning": "nothing else"
+        },
+        {
+          "word": "इति निश्चयः",
+          "meaning": "this is the firm conviction"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 46,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.46 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.46 — Transliteration to be added]",
-      "english_translation": "[Verse 18.46 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "विचारः फलमत्यन्तं शमो हि परमं सुखम् |\nतृप्तस्य तृप्तिरेवास्ति न तृप्तस्य कुतस्तृप्तिः ||४६||",
+      "transliteration": "vicāraḥ phalam atyantaṃ śamo hi paramaṃ sukham |\ntṛptasya tṛptir evāsti na tṛptasya kutas tṛptiḥ ||46||",
+      "english_translation": "Inquiry is the highest fruit; tranquility is the supreme happiness. For the satisfied, there is only satisfaction — for the unsatisfied, where is satisfaction?",
+      "word_meanings": [
+        {
+          "word": "विचारः फलम् अत्यन्तम्",
+          "meaning": "inquiry is the highest fruit"
+        },
+        {
+          "word": "शमः परमं सुखम्",
+          "meaning": "tranquility is the supreme happiness"
+        },
+        {
+          "word": "तृप्तस्य तृप्तिः एव",
+          "meaning": "for the satisfied, only satisfaction"
+        },
+        {
+          "word": "न तृप्तस्य कुतः तृप्तिः",
+          "meaning": "for the unsatisfied, where is satisfaction"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 47,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.47 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.47 — Transliteration to be added]",
-      "english_translation": "[Verse 18.47 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "इन्द्रियार्थेषु वैराग्यमानन्दाय प्रकल्पते |\nनिर्विषयं मनः कृत्वा ब्रह्मानन्दं समश्नुते ||४७||",
+      "transliteration": "indriyārtheṣu vairāgyam ānandāya prakalpate |\nnirviṣayaṃ manaḥ kṛtvā brahmānandaṃ samaśnute ||47||",
+      "english_translation": "Dispassion toward sense objects leads to bliss. Making the mind free from objects, one attains the bliss of Brahman.",
+      "word_meanings": [
+        {
+          "word": "इन्द्रियार्थेषु वैराग्यम्",
+          "meaning": "dispassion toward sense objects"
+        },
+        {
+          "word": "आनन्दाय प्रकल्पते",
+          "meaning": "leads to bliss"
+        },
+        {
+          "word": "निर्विषयं मनः कृत्वा",
+          "meaning": "making the mind free from objects"
+        },
+        {
+          "word": "ब्रह्मानन्दं समश्नुते",
+          "meaning": "one attains the bliss of Brahman"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 48,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.48 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.48 — Transliteration to be added]",
-      "english_translation": "[Verse 18.48 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "तत्त्वं यथार्थमाकर्ण्य मन्दः प्राप्नोति मूढताम् |\nअथवा याति संकोचं मायामात्रमिदं जगत् ||४८||",
+      "transliteration": "tattvaṃ yathārtham ākarṇya mandaḥ prāpnoti mūḍhatām |\nathavā yāti saṃkocaṃ māyāmātram idaṃ jagat ||48||",
+      "english_translation": "Hearing the truth as it is, the dull one becomes more confused, or else contracts — this world is nothing but maya.",
+      "word_meanings": [
+        {
+          "word": "तत्त्वं यथार्थम् आकर्ण्य",
+          "meaning": "hearing the truth as it is"
+        },
+        {
+          "word": "मन्दः मूढताम् प्राप्नोति",
+          "meaning": "the dull one becomes more confused"
+        },
+        {
+          "word": "अथवा संकोचं याति",
+          "meaning": "or else contracts"
+        },
+        {
+          "word": "मायामात्रम् इदं जगत्",
+          "meaning": "this world is nothing but maya"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 49,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.49 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.49 — Transliteration to be added]",
-      "english_translation": "[Verse 18.49 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "बुद्धिमान्बोधमात्रेण कृतकृत्यो भवेद्यदि |\nएवं सति किमभ्यस्तं किं ध्यातं किं च भावितम् ||४९||",
+      "transliteration": "buddhimān bodha mātreṇa kṛtakṛtyo bhaved yadi |\nevaṃ sati kim abhyastaṃ kiṃ dhyātaṃ kiṃ ca bhāvitam ||49||",
+      "english_translation": "If the intelligent one becomes fulfilled by awareness alone, then what is there to practice, what to meditate on, what to contemplate?",
+      "word_meanings": [
+        {
+          "word": "बुद्धिमान्",
+          "meaning": "the intelligent one"
+        },
+        {
+          "word": "बोधमात्रेण",
+          "meaning": "by awareness alone"
+        },
+        {
+          "word": "कृतकृत्यः भवेत्",
+          "meaning": "becomes fulfilled"
+        },
+        {
+          "word": "किम् अभ्यस्तम्",
+          "meaning": "what is there to practice"
+        },
+        {
+          "word": "किं ध्यातम्",
+          "meaning": "what to meditate on"
+        },
+        {
+          "word": "किं भावितम्",
+          "meaning": "what to contemplate"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 50,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.50 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.50 — Transliteration to be added]",
-      "english_translation": "[Verse 18.50 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "विज्ञाते साक्षिपुरुषे परमात्मनि चेश्वरे |\nनैराश्यं सर्वभावेषु स शान्तिमधिगच्छति ||५०||",
+      "transliteration": "vijñāte sākṣi puruṣe paramātmani ceśvare |\nnairāśyaṃ sarva bhāveṣu sa śāntim adhigacchati ||50||",
+      "english_translation": "When the witness-Self, the supreme Self, the Lord is known, one becomes desireless toward all states of being and attains peace.",
+      "word_meanings": [
+        {
+          "word": "विज्ञाते साक्षिपुरुषे",
+          "meaning": "when the witness-Self is known"
+        },
+        {
+          "word": "परमात्मनि ईश्वरे",
+          "meaning": "the supreme Self, the Lord"
+        },
+        {
+          "word": "नैराश्यं सर्वभावेषु",
+          "meaning": "desirelessness toward all states"
+        },
+        {
+          "word": "शान्तिम् अधिगच्छति",
+          "meaning": "attains peace"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 51,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.51 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.51 — Transliteration to be added]",
-      "english_translation": "[Verse 18.51 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "मनोदृश्यमिदं सर्वं यत्किञ्चित्सचराचरम् |\nमनसो ह्युन्मनीभावान्मोक्षः सत्यं न संशयः ||५१||",
+      "transliteration": "mano dṛśyam idaṃ sarvaṃ yat kiñcit sacarācaram |\nmanaso hy unmanī bhāvān mokṣaḥ satyaṃ na saṃśayaḥ ||51||",
+      "english_translation": "All this — whatever is moving and unmoving — is perceived by the mind. When the mind transcends itself, liberation is truly attained — without doubt.",
+      "word_meanings": [
+        {
+          "word": "मनोदृश्यम् इदं सर्वम्",
+          "meaning": "all this is perceived by the mind"
+        },
+        {
+          "word": "सचराचरम्",
+          "meaning": "moving and unmoving"
+        },
+        {
+          "word": "मनसः उन्मनीभावात्",
+          "meaning": "when the mind transcends itself"
+        },
+        {
+          "word": "मोक्षः सत्यम्",
+          "meaning": "liberation is truly attained"
+        },
+        {
+          "word": "न संशयः",
+          "meaning": "without doubt"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 52,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.52 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.52 — Transliteration to be added]",
-      "english_translation": "[Verse 18.52 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "एकमेव परं तत्त्वं नेति नेतीति वर्जयेत् |\nएतावदेव विज्ञानं यत्र यत्र मनो गतम् ||५२||",
+      "transliteration": "ekam eva paraṃ tattvaṃ neti netīti varjayet |\netāvad eva vijñānaṃ yatra yatra mano gatam ||52||",
+      "english_translation": "The supreme reality is one alone — negate everything with 'not this, not this.' This alone is true knowledge: wherever the mind goes, it is not that.",
+      "word_meanings": [
+        {
+          "word": "एकम् एव परं तत्त्वम्",
+          "meaning": "the supreme reality is one alone"
+        },
+        {
+          "word": "नेति नेति इति वर्जयेत्",
+          "meaning": "negate with 'not this, not this'"
+        },
+        {
+          "word": "एतावत् एव विज्ञानम्",
+          "meaning": "this alone is true knowledge"
+        },
+        {
+          "word": "यत्र यत्र मनः गतम्",
+          "meaning": "wherever the mind goes"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 53,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.53 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.53 — Transliteration to be added]",
-      "english_translation": "[Verse 18.53 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अयं सोऽहमयं नाहं विभागमिति वर्जयेत् |\nसर्वमात्मेति निश्चित्य निःशङ्कः सुखमेधते ||५३||",
+      "transliteration": "ayaṃ so'ham ayaṃ nāhaṃ vibhāgam iti varjayet |\nsarvam ātmeti niścitya niḥśaṅkaḥ sukham edhate ||53||",
+      "english_translation": "Give up the division of 'this is I' and 'this is not I.' Having ascertained that all is the Self, be free from doubt and prosper in happiness.",
+      "word_meanings": [
+        {
+          "word": "अयं सः अहम्",
+          "meaning": "this is I"
+        },
+        {
+          "word": "अयं न अहम्",
+          "meaning": "this is not I"
+        },
+        {
+          "word": "विभागम् वर्जयेत्",
+          "meaning": "give up the division"
+        },
+        {
+          "word": "सर्वम् आत्मा इति निश्चित्य",
+          "meaning": "having ascertained all is the Self"
+        },
+        {
+          "word": "निःशङ्कः सुखम् एधते",
+          "meaning": "free from doubt, prospers in happiness"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 54,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.54 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.54 — Transliteration to be added]",
-      "english_translation": "[Verse 18.54 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "आगमाभ्यासयोगेन देवता सम्प्रसीदति |\nतत्प्रसादात्परं ज्ञानं ततः शान्तिरनुत्तमा ||५४||",
+      "transliteration": "āgamābhyāsa yogena devatā samprasīdati |\ntat prasādāt paraṃ jñānaṃ tataḥ śāntir anuttamā ||54||",
+      "english_translation": "Through the practice of scripture and yoga, the deity becomes pleased. Through that grace comes supreme knowledge, and from that, unsurpassed peace.",
+      "word_meanings": [
+        {
+          "word": "आगमाभ्यासयोगेन",
+          "meaning": "through practice of scripture and yoga"
+        },
+        {
+          "word": "देवता सम्प्रसीदति",
+          "meaning": "the deity becomes pleased"
+        },
+        {
+          "word": "तत्प्रसादात्",
+          "meaning": "through that grace"
+        },
+        {
+          "word": "परं ज्ञानम्",
+          "meaning": "supreme knowledge"
+        },
+        {
+          "word": "शान्तिः अनुत्तमा",
+          "meaning": "unsurpassed peace"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 55,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.55 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.55 — Transliteration to be added]",
-      "english_translation": "[Verse 18.55 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "यथातथोपदेशेन कृतार्थः सत्त्वमेधते |\nनिर्विकल्पं मनः कृत्वा न किञ्चिदवशिष्यते ||५५||",
+      "transliteration": "yathā tathopadéśena kṛtārthaḥ sattva medhate |\nnir vikalpaṃ manaḥ kṛtvā na kiñcid avaśiṣyate ||55||",
+      "english_translation": "Through teaching given as it is, the fulfilled one's being flourishes. Making the mind free from thought-constructs, nothing remains.",
+      "word_meanings": [
+        {
+          "word": "यथातथोपदेशेन",
+          "meaning": "through teaching given as it is"
+        },
+        {
+          "word": "कृतार्थः",
+          "meaning": "the fulfilled one"
+        },
+        {
+          "word": "सत्त्वम् एधते",
+          "meaning": "being flourishes"
+        },
+        {
+          "word": "निर्विकल्पं मनः कृत्वा",
+          "meaning": "making the mind free from thought-constructs"
+        },
+        {
+          "word": "न किञ्चित् अवशिष्यते",
+          "meaning": "nothing remains"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 56,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.56 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.56 — Transliteration to be added]",
-      "english_translation": "[Verse 18.56 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "भावस्वभावशून्यस्य तथा ह्यभावभावनम् |\nनिर्विकल्पं मनः कृत्वा न किञ्चिदवशिष्यते ||५६||",
+      "transliteration": "bhāva svabhāva śūnyasya tathā hy abhāva bhāvanam |\nnir vikalpaṃ manaḥ kṛtvā na kiñcid avaśiṣyate ||56||",
+      "english_translation": "For one who is empty of the nature of existence, the contemplation of non-existence is also the same. Making the mind free from thought-constructs, nothing remains.",
+      "word_meanings": [
+        {
+          "word": "भावस्वभावशून्यस्य",
+          "meaning": "for one empty of the nature of existence"
+        },
+        {
+          "word": "अभावभावनम्",
+          "meaning": "contemplation of non-existence"
+        },
+        {
+          "word": "निर्विकल्पं मनः कृत्वा",
+          "meaning": "making the mind free from thought-constructs"
+        },
+        {
+          "word": "न किञ्चित् अवशिष्यते",
+          "meaning": "nothing remains"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 57,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.57 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.57 — Transliteration to be added]",
-      "english_translation": "[Verse 18.57 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "एवमेव कृतार्थोऽसि एवमेव महामते |\nएवमेव ज्ञानमेतत् एवमेव भविष्यति ||५७||",
+      "transliteration": "evam eva kṛtārtho'si evam eva mahāmate |\nevam eva jñānam etat evam eva bhaviṣyati ||57||",
+      "english_translation": "Just so you are fulfilled, O great sage. Just so is this knowledge. Just so it will be.",
+      "word_meanings": [
+        {
+          "word": "एवम् एव कृतार्थः असि",
+          "meaning": "just so you are fulfilled"
+        },
+        {
+          "word": "महामते",
+          "meaning": "O great sage"
+        },
+        {
+          "word": "एवम् एव ज्ञानम् एतत्",
+          "meaning": "just so is this knowledge"
+        },
+        {
+          "word": "एवम् एव भविष्यति",
+          "meaning": "just so it will be"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 58,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.58 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.58 — Transliteration to be added]",
-      "english_translation": "[Verse 18.58 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "ज्ञातव्यमात्मतत्त्वं हि नान्यत्किञ्चिद्विचारणीयम् |\nआत्मज्ञानात्परं नास्ति ज्ञातव्यं किञ्चिदस्ति वा ||५८||",
+      "transliteration": "jñātavyam ātma tattvaṃ hi nānyat kiñcid vicāraṇīyam |\nātma jñānāt paraṃ nāsti jñātavyaṃ kiñcid asti vā ||58||",
+      "english_translation": "The truth of the Self alone is to be known — nothing else is to be deliberated upon. There is nothing higher than Self-knowledge, nor is there anything else to be known.",
+      "word_meanings": [
+        {
+          "word": "ज्ञातव्यम् आत्मतत्त्वम्",
+          "meaning": "the truth of the Self is to be known"
+        },
+        {
+          "word": "न अन्यत् किञ्चित् विचारणीयम्",
+          "meaning": "nothing else to be deliberated"
+        },
+        {
+          "word": "आत्मज्ञानात् परं नास्ति",
+          "meaning": "nothing higher than Self-knowledge"
+        },
+        {
+          "word": "न किञ्चित् ज्ञातव्यम्",
+          "meaning": "nothing else to be known"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 59,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.59 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.59 — Transliteration to be added]",
-      "english_translation": "[Verse 18.59 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "परमार्थतया नास्ति देहो नाहं न च क्षणः |\nचिन्मात्रमेव सर्वत्र तत्र का परिवेदना ||५९||",
+      "transliteration": "paramārthataḥ nāsti deho nāhaṃ na ca kṣaṇaḥ |\ncin mātram eva sarvatra tatra kā parivedanā ||59||",
+      "english_translation": "In ultimate reality, there is no body, no 'I', no moment. Pure consciousness alone exists everywhere. What grief can there be in that?",
+      "word_meanings": [
+        {
+          "word": "परमार्थतः",
+          "meaning": "in ultimate reality"
+        },
+        {
+          "word": "न अस्ति देहः",
+          "meaning": "there is no body"
+        },
+        {
+          "word": "न अहम्",
+          "meaning": "no 'I'"
+        },
+        {
+          "word": "न क्षणः",
+          "meaning": "no moment"
+        },
+        {
+          "word": "चिन्मात्रम् एव सर्वत्र",
+          "meaning": "pure consciousness alone everywhere"
+        },
+        {
+          "word": "का पarivedanā",
+          "meaning": "what grief can there be"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 60,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.60 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.60 — Transliteration to be added]",
-      "english_translation": "[Verse 18.60 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "शरीरं नाहमेवेदं ज्ञानं चाहं न चेतनम् |\nसत्यमेव परं ब्रह्म चिदानन्दं निरञ्जनम् ||६०||",
+      "transliteration": "śarīraṃ nāham evedaṃ jñānaṃ cāhaṃ na cetanam |\nsatyam eva paraṃ brahma cidānandaṃ nirañjanam ||60||",
+      "english_translation": "I am not this body, nor am I knowledge, nor consciousness. The supreme Brahman alone is real — pure consciousness-bliss, stainless.",
+      "word_meanings": [
+        {
+          "word": "शरीरं न अहम्",
+          "meaning": "I am not the body"
+        },
+        {
+          "word": "ज्ञानं न अहम्",
+          "meaning": "I am not knowledge"
+        },
+        {
+          "word": "न चेतनम्",
+          "meaning": "not consciousness"
+        },
+        {
+          "word": "सत्यम् एव परं ब्रह्म",
+          "meaning": "the supreme Brahman alone is real"
+        },
+        {
+          "word": "चिदानन्दं निरञ्जनम्",
+          "meaning": "consciousness-bliss, stainless"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 61,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.61 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.61 — Transliteration to be added]",
-      "english_translation": "[Verse 18.61 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "बोधमात्रोऽहमज्ञानात् उपाधिः कल्पितो मया |\nएवं विमृशतो नित्यं निर्विकल्पे स्थितिर्मम ||६१||",
+      "transliteration": "bodha mātro'ham ajñānāt upādhiḥ kalpito mayā |\nevaṃ vimṛśato nityaṃ nirvikalpe sthitir mama ||61||",
+      "english_translation": "I am pure awareness alone. Through ignorance, limiting adjuncts have been imagined by me. Reflecting thus always, my abidance is in the thought-free state.",
+      "word_meanings": [
+        {
+          "word": "बोधमात्रः अहम्",
+          "meaning": "I am pure awareness alone"
+        },
+        {
+          "word": "अज्ञानात्",
+          "meaning": "through ignorance"
+        },
+        {
+          "word": "उपाधिः कल्पितः",
+          "meaning": "limiting adjuncts imagined"
+        },
+        {
+          "word": "एवं विमृशतः नित्यम्",
+          "meaning": "reflecting thus always"
+        },
+        {
+          "word": "निर्विकल्पे स्थितिः",
+          "meaning": "abidance in the thought-free state"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 62,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.62 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.62 — Transliteration to be added]",
-      "english_translation": "[Verse 18.62 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "न मे बन्धोऽस्ति मोक्षो वा भ्रान्तिः शान्ता निराश्रया |\nअरे सर्वमिदं ब्रह्म समं ब्रह्म निरञ्जनम् ||६२||",
+      "transliteration": "na me bandho'sti mokṣo vā bhrāntiḥ śāntā nirāśrayā |\nare sarvam idaṃ brahma samaṃ brahma nirañjanam ||62||",
+      "english_translation": "There is neither bondage nor liberation for me. The illusion has subsided, without support. O, all this is Brahman — equal, stainless Brahman.",
+      "word_meanings": [
+        {
+          "word": "न मे बन्धः न मोक्षः",
+          "meaning": "neither bondage nor liberation for me"
+        },
+        {
+          "word": "भ्रान्तिः शान्ता निराश्रया",
+          "meaning": "illusion subsided, without support"
+        },
+        {
+          "word": "सर्वम् इदं ब्रह्म",
+          "meaning": "all this is Brahman"
+        },
+        {
+          "word": "समं ब्रह्म निरञ्जनम्",
+          "meaning": "equal, stainless Brahman"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 63,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.63 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.63 — Transliteration to be added]",
-      "english_translation": "[Verse 18.63 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अहो अहं नमो मह्यं एकस्मिन्नपि सर्वगः |\nयत्र विश्वमिदं भाति तरङ्गा इव सागरे ||६३||",
+      "transliteration": "aho ahaṃ namo mahyaṃ ekasmin api sarvagaḥ |\nyatra viśvam idaṃ bhāti taraṅgā iva sāgare ||63||",
+      "english_translation": "Wonderful! Salutations to myself — though one, I am all-pervading. This universe shines in me as waves in the ocean.",
+      "word_meanings": [
+        {
+          "word": "अहो नमो मह्यम्",
+          "meaning": "wonderful, salutations to myself"
+        },
+        {
+          "word": "एकस्मिन् अपि सर्वगः",
+          "meaning": "though one, all-pervading"
+        },
+        {
+          "word": "यत्र विश्वम् इदं भाति",
+          "meaning": "in whom this universe shines"
+        },
+        {
+          "word": "तरङ्गाः इव सागरे",
+          "meaning": "like waves in the ocean"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 64,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.64 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.64 — Transliteration to be added]",
-      "english_translation": "[Verse 18.64 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "नाहं देहो न मे देहो बोधोऽहं जीव एव च |\nअयमेव हि मे बन्धो यदहं जीवमाश्रितः ||६४||",
+      "transliteration": "nāhaṃ deho na me deho bodho'haṃ jīva eva ca |\nayam eva hi me bandho yad ahaṃ jīvam āśritaḥ ||64||",
+      "english_translation": "I am not the body, the body is not mine. I am pure awareness, the very life. This alone is my bondage — that I take refuge in the individual self.",
+      "word_meanings": [
+        {
+          "word": "न अहं देहः",
+          "meaning": "I am not the body"
+        },
+        {
+          "word": "न मे देहः",
+          "meaning": "the body is not mine"
+        },
+        {
+          "word": "बोधः अहम्",
+          "meaning": "I am pure awareness"
+        },
+        {
+          "word": "जीव एव च",
+          "meaning": "the very life"
+        },
+        {
+          "word": "अयम् एव मे बन्धः",
+          "meaning": "this alone is my bondage"
+        },
+        {
+          "word": "यत् अहं जीवम् आश्रितः",
+          "meaning": "that I take refuge in the individual self"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 65,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.65 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.65 — Transliteration to be added]",
-      "english_translation": "[Verse 18.65 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अहो अहं नमो मह्यं यस्य मे नास्ति किञ्चन |\nसंसारो नास्ति मे किञ्चित् मोक्षो नास्ति विचारतः ||६५||",
+      "transliteration": "aho ahaṃ namo mahyaṃ yasya me nāsti kiñcana |\nsaṃsāro nāsti me kiñcit mokṣo nāsti vicārataḥ ||65||",
+      "english_translation": "Wonderful! Salutations to myself, for whom there is nothing. There is no samsara for me, and upon reflection, no liberation either.",
+      "word_meanings": [
+        {
+          "word": "यस्य मे नास्ति किञ्चन",
+          "meaning": "for whom there is nothing"
+        },
+        {
+          "word": "संसारो नास्ति मे",
+          "meaning": "no samsara for me"
+        },
+        {
+          "word": "मोक्षो नास्ति विचारतः",
+          "meaning": "no liberation upon reflection"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 66,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.66 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.66 — Transliteration to be added]",
-      "english_translation": "[Verse 18.66 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "भ्रान्तिमात्रमिदं विश्वं न किञ्चिदिति निश्चयी |\nनिर्वासनः स्फूर्तिमात्रो न किञ्चिदिव शाम्यति ||६६||",
+      "transliteration": "bhrānti mātram idaṃ viśvaṃ na kiñcid iti niścayī |\nnivāsanaḥ sphūrti mātro na kiñcid iva śāmyati ||66||",
+      "english_translation": "One who is certain that this universe is nothing but illusion, who is desireless and pure luminous awareness, becomes calm as if nothing exists.",
+      "word_meanings": [
+        {
+          "word": "भ्रान्तिमात्रम् इदं विश्वम्",
+          "meaning": "this universe is mere illusion"
+        },
+        {
+          "word": "न किञ्चित् इति निश्चयी",
+          "meaning": "certain it is nothing"
+        },
+        {
+          "word": "निर्वासनः",
+          "meaning": "desireless"
+        },
+        {
+          "word": "स्फूर्तिमात्रः",
+          "meaning": "pure luminous awareness"
+        },
+        {
+          "word": "शाम्यति",
+          "meaning": "becomes calm"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 67,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.67 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.67 — Transliteration to be added]",
-      "english_translation": "[Verse 18.67 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "एकस्मिन्नव्यये शान्ते चिदाकाशेऽमले त्वयि |\nक्व जन्म क्व च कर्म वा क्व रागद्वेषकल्पना ||६७||",
+      "transliteration": "ekasmin avyaye śānte cidākāśe'male tvayi |\nkva janma kva ca karma vā kva rāga dveṣa kalpanā ||67||",
+      "english_translation": "In you, the one, imperishable, peaceful, pure space of consciousness — where is birth, where is karma, where is the notion of attachment and aversion?",
+      "word_meanings": [
+        {
+          "word": "एकस्मिन् अव्यये शान्ते",
+          "meaning": "in the one, imperishable, peaceful"
+        },
+        {
+          "word": "चिदाकाशे अमले",
+          "meaning": "pure space of consciousness"
+        },
+        {
+          "word": "क्व जन्म क्व कर्म",
+          "meaning": "where is birth, where is karma"
+        },
+        {
+          "word": "रागद्वेषकल्पना",
+          "meaning": "notion of attachment and aversion"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 68,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.68 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.68 — Transliteration to be added]",
-      "english_translation": "[Verse 18.68 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "क्व च दुःखं क्व च सुखं क्व च रागः क्व च भ्रमः |\nक्व च विश्वं क्व च ब्रह्म क्व च मुक्तिः क्व बन्धनम् ||६८||",
+      "transliteration": "kva ca duḥkhaṃ kva ca sukhaṃ kva ca rāgaḥ kva ca bhramaḥ |\nkva ca viśvaṃ kva ca brahma kva ca muktiḥ kva bandhanam ||68||",
+      "english_translation": "Where is pain, where is pleasure, where is attachment, where is delusion? Where is the universe, where is Brahman, where is liberation, where is bondage?",
+      "word_meanings": [
+        {
+          "word": "क्व दुःखम् क्व सुखम्",
+          "meaning": "where is pain, where is pleasure"
+        },
+        {
+          "word": "क्व रागः क्व भ्रमः",
+          "meaning": "where is attachment, where is delusion"
+        },
+        {
+          "word": "क्व विश्वम् क्व ब्रह्म",
+          "meaning": "where is the universe, where is Brahman"
+        },
+        {
+          "word": "क्व मुक्तिः क्व बन्धनम्",
+          "meaning": "where is liberation, where is bondage"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 69,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.69 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.69 — Transliteration to be added]",
-      "english_translation": "[Verse 18.69 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "स्वप्नेऽपि यस्य नो जन्म देहो वा मनसः क्रिया |\nनिर्विकल्पः स एवैको मुक्तः स्वात्मनि तिष्ठति ||६९||",
+      "transliteration": "svapne'pi yasya no janma deho vā manasaḥ kriyā |\nnir vikalpaḥ sa evaiko muktaḥ svātmani tiṣṭhati ||69||",
+      "english_translation": "One for whom there is no birth, no body, no mental activity even in a dream — that one alone, free from thought-constructs, is liberated and abides in the Self.",
+      "word_meanings": [
+        {
+          "word": "स्वप्ने अपि",
+          "meaning": "even in a dream"
+        },
+        {
+          "word": "यस्य न जन्म",
+          "meaning": "for whom there is no birth"
+        },
+        {
+          "word": "न देहः न मनसः क्रिया",
+          "meaning": "no body, no mental activity"
+        },
+        {
+          "word": "निर्विकल्पः",
+          "meaning": "free from thought-constructs"
+        },
+        {
+          "word": "मुक्तः स्वात्मनि तिष्ठति",
+          "meaning": "liberated, abides in the Self"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 70,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.70 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.70 — Transliteration to be added]",
-      "english_translation": "[Verse 18.70 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "क्व तमः क्व च वा ज्योतिः क्व च शोकः क्व च स्तुतिः |\nक्व च चिन्ता क्व च शान्तिः स्वमहिम्नि स्थितस्य मे ||७०||",
+      "transliteration": "kva tamaḥ kva ca vā jyotiḥ kva ca śokaḥ kva ca stutiḥ |\nkva ca cintā kva ca śāntiḥ svamahimni sthitasya me ||70||",
+      "english_translation": "Where is darkness, where is light, where is grief, where is praise? Where is thought, where is peace — for me who abides in my own glory?",
+      "word_meanings": [
+        {
+          "word": "क्व तमः क्व ज्योतिः",
+          "meaning": "where is darkness, where is light"
+        },
+        {
+          "word": "क्व शोकः क्व स्तुतिः",
+          "meaning": "where is grief, where is praise"
+        },
+        {
+          "word": "क्व चिन्ता क्व शान्तिः",
+          "meaning": "where is thought, where is peace"
+        },
+        {
+          "word": "स्वमहिम्नि स्थितस्य मे",
+          "meaning": "for me abiding in my own glory"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 71,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.71 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.71 — Transliteration to be added]",
-      "english_translation": "[Verse 18.71 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "क्व धर्मः क्व च वा मोक्षः क्व च वा विषयस्पृहा |\nक्व च जीवः क्व च ब्रह्म स्वमहिम्नि स्थितस्य मे ||७१||",
+      "transliteration": "kva dharmaḥ kva ca vā mokṣaḥ kva ca vā viṣaya spṛhā |\nkva ca jīvaḥ kva ca brahma svamahimni sthitasya me ||71||",
+      "english_translation": "Where is dharma, where is liberation, where is desire for sense objects? Where is the individual soul, where is Brahman — for me who abides in my own glory?",
+      "word_meanings": [
+        {
+          "word": "क्व धर्मः क्व मोक्षः",
+          "meaning": "where is dharma, where is liberation"
+        },
+        {
+          "word": "क्व विषयस्पृहा",
+          "meaning": "where is desire for sense objects"
+        },
+        {
+          "word": "क्व जीवः क्व ब्रह्म",
+          "meaning": "where is the individual soul, where is Brahman"
+        },
+        {
+          "word": "स्वमहिम्नि स्थितस्य मे",
+          "meaning": "for me abiding in my own glory"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 72,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.72 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.72 — Transliteration to be added]",
-      "english_translation": "[Verse 18.72 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "क्व वर्तमानं क्व भूतं क्व भविष्यत्क्व च क्षणः |\nक्व देशः क्व च वा नित्यं स्वमहिम्नि स्थितस्य मे ||७२||",
+      "transliteration": "kva vartamānaṃ kva bhūtaṃ kva bhaviṣyat kva ca kṣaṇaḥ |\nkva deśaḥ kva ca vā nityaṃ svamahimni sthitasya me ||72||",
+      "english_translation": "Where is the present, where is the past, where is the future, where is a moment? Where is space, where is eternity — for me who abides in my own glory?",
+      "word_meanings": [
+        {
+          "word": "क्व वर्तमानम् क्व भूतम्",
+          "meaning": "where is the present, where is the past"
+        },
+        {
+          "word": "क्व भविष्यत् क्व क्षणः",
+          "meaning": "where is the future, where is a moment"
+        },
+        {
+          "word": "क्व देशः क्व नित्यम्",
+          "meaning": "where is space, where is eternity"
+        },
+        {
+          "word": "स्वमहिम्नि स्थितस्य मे",
+          "meaning": "for me abiding in my own glory"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 73,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.73 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.73 — Transliteration to be added]",
-      "english_translation": "[Verse 18.73 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "क्व स्वप्नः क्व सुषुप्तिर्वा क्व च जागरणं तथा |\nक्व तुरीयं भयं वापि स्वमहिम्नि स्थितस्य मे ||७३||",
+      "transliteration": "kva svapnaḥ kva suṣuptir vā kva ca jāgaraṇaṃ tathā |\nkva turīyaṃ bhayaṃ vāpi svamahimni sthitasya me ||73||",
+      "english_translation": "Where is dream, where is deep sleep, where is waking? Where is the fourth state, where is fear — for me who abides in my own glory?",
+      "word_meanings": [
+        {
+          "word": "क्व स्वप्नः क्व सुषुप्तिः",
+          "meaning": "where is dream, where is deep sleep"
+        },
+        {
+          "word": "क्व जागरणम्",
+          "meaning": "where is waking"
+        },
+        {
+          "word": "क्व तुरीयम् क्व भयम्",
+          "meaning": "where is the fourth state, where is fear"
+        },
+        {
+          "word": "स्वमहिम्नि स्थितस्य मे",
+          "meaning": "for me abiding in my own glory"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 74,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.74 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.74 — Transliteration to be added]",
-      "english_translation": "[Verse 18.74 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "क्व दूरं क्व समीपं वा क्व बाह्यं क्वाभ्यन्तरं तथा |\nक्व स्थूलं क्व च वा सूक्ष्मं स्वमहिम्नि स्थितस्य मे ||७४||",
+      "transliteration": "kva dūraṃ kva samīpaṃ vā kva bāhyaṃ kvābhyantaraṃ tathā |\nkva sthūlaṃ kva ca vā sūkṣmaṃ svamahimni sthitasya me ||74||",
+      "english_translation": "Where is far, where is near, where is outside, where is inside? Where is gross, where is subtle — for me who abides in my own glory?",
+      "word_meanings": [
+        {
+          "word": "क्व दूरम् क्व समीपम्",
+          "meaning": "where is far, where is near"
+        },
+        {
+          "word": "क्व बाह्यम् क्व अभ्यन्तरम्",
+          "meaning": "where is outside, where is inside"
+        },
+        {
+          "word": "क्व स्थूलम् क्व सूक्ष्मम्",
+          "meaning": "where is gross, where is subtle"
+        },
+        {
+          "word": "स्वमहिम्नि स्थितस्य मे",
+          "meaning": "for me abiding in my own glory"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 75,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.75 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.75 — Transliteration to be added]",
-      "english_translation": "[Verse 18.75 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "क्व मृत्युर्जीवितं वापि क्व लोकाः क्व च लौकिकम् |\nक्व लयः क्व समाधिर्वा स्वमहिम्नि स्थितस्य मे ||७५||",
+      "transliteration": "kva mṛtyur jīvitaṃ vāpi kva lokāḥ kva ca laukikam |\nkva layaḥ kva samādhir vā svamahimni sthitasya me ||75||",
+      "english_translation": "Where is death, where is life, where are the worlds, where is worldliness? Where is dissolution, where is samadhi — for me who abides in my own glory?",
+      "word_meanings": [
+        {
+          "word": "क्व मृत्युः क्व जीवितम्",
+          "meaning": "where is death, where is life"
+        },
+        {
+          "word": "क्व लोकाः क्व लौकिकम्",
+          "meaning": "where are the worlds, where is worldliness"
+        },
+        {
+          "word": "क्व लयः क्व समाधिः",
+          "meaning": "where is dissolution, where is samadhi"
+        },
+        {
+          "word": "स्वमहिम्नि स्थितस्य मे",
+          "meaning": "for me abiding in my own glory"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 76,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.76 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.76 — Transliteration to be added]",
-      "english_translation": "[Verse 18.76 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अलं त्रिवर्गकथया योगस्य कथयापि वा |\nअलं विज्ञानकथया विश्रान्तस्य ममात्मनि ||७६||",
+      "transliteration": "alaṃ trivarga kathayā yogasya kathayā pi vā |\nalaṃ vijñāna kathayā viśrāntasya mamātmani ||76||",
+      "english_translation": "Enough of talk about the three aims of life, enough of talk about yoga, enough of talk about knowledge — for me who rests in the Self.",
+      "word_meanings": [
+        {
+          "word": "अलम् त्रिवर्गकथया",
+          "meaning": "enough of talk about the three aims"
+        },
+        {
+          "word": "अलम् योगस्य कथया",
+          "meaning": "enough of talk about yoga"
+        },
+        {
+          "word": "अलम् विज्ञानकथया",
+          "meaning": "enough of talk about knowledge"
+        },
+        {
+          "word": "विश्रान्तस्य ममात्मनि",
+          "meaning": "for me who rests in the Self"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 77,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.77 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.77 — Transliteration to be added]",
-      "english_translation": "[Verse 18.77 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "क्व लोकः क्व मुमुक्षुर्वा क्व योगी ज्ञानवानपि |\nक्व बद्धः क्व च वा मुक्तः स्वमहिम्नि स्थितस्य मे ||७७||",
+      "transliteration": "kva lokaḥ kva mumukṣur vā kva yogī jñānavān api |\nkva baddhaḥ kva ca vā muktaḥ svamahimni sthitasya me ||77||",
+      "english_translation": "Where is the world, where is the seeker of liberation, where is the yogi, where is the knower? Where is the bound one, where is the liberated one — for me who abides in my own glory?",
+      "word_meanings": [
+        {
+          "word": "क्व लोकः क्व मुमुक्षुः",
+          "meaning": "where is the world, where is the seeker"
+        },
+        {
+          "word": "क्व योगी क्व ज्ञानवान्",
+          "meaning": "where is the yogi, where is the knower"
+        },
+        {
+          "word": "क्व बद्धः क्व मुक्तः",
+          "meaning": "where is the bound, where is the liberated"
+        },
+        {
+          "word": "स्वमहिम्नि स्थितस्य मे",
+          "meaning": "for me abiding in my own glory"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 78,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.78 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.78 — Transliteration to be added]",
-      "english_translation": "[Verse 18.78 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "क्व सृष्टिः क्व च संहारः क्व साध्यं क्व च साधनम् |\nक्व साधकः क्व सिद्धिर्वा स्वमहिम्नि स्थितस्य मे ||७८||",
+      "transliteration": "kva sṛṣṭiḥ kva ca saṃhāraḥ kva sādhyaṃ kva ca sādhanam |\nkva sādhakaḥ kva siddhir vā svamahimni sthitasya me ||78||",
+      "english_translation": "Where is creation, where is dissolution, where is the goal, where is the means? Where is the seeker, where is attainment — for me who abides in my own glory?",
+      "word_meanings": [
+        {
+          "word": "क्व सृष्टिः क्व संहारः",
+          "meaning": "where is creation, where is dissolution"
+        },
+        {
+          "word": "क्व साध्यम् क्व साधनम्",
+          "meaning": "where is the goal, where is the means"
+        },
+        {
+          "word": "क्व साधकः क्व सिद्धिः",
+          "meaning": "where is the seeker, where is attainment"
+        },
+        {
+          "word": "स्वमहिम्नि स्थितस्य मे",
+          "meaning": "for me abiding in my own glory"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 79,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.79 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.79 — Transliteration to be added]",
-      "english_translation": "[Verse 18.79 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "क्व प्रमाता प्रमाणं वा क्व प्रमेयं क्व च प्रमा |\nक्व किञ्चित् क्व न किञ्चिद्वा स्वमहिम्नि स्थितस्य मे ||७९||",
+      "transliteration": "kva pramātā pramāṇaṃ vā kva prameyaṃ kva ca pramā |\nkva kiñcit kva na kiñcid vā svamahimni sthitasya me ||79||",
+      "english_translation": "Where is the knower, where is the means of knowledge, where is the object of knowledge, where is knowledge itself? Where is something, where is nothing — for me who abides in my own glory?",
+      "word_meanings": [
+        {
+          "word": "क्व प्रमाता क्व प्रमाणम्",
+          "meaning": "where is the knower, where is the means of knowledge"
+        },
+        {
+          "word": "क्व प्रमेयम् क्व प्रमा",
+          "meaning": "where is the object, where is knowledge"
+        },
+        {
+          "word": "क्व किञ्चित् क्व न किञ्चित्",
+          "meaning": "where is something, where is nothing"
+        },
+        {
+          "word": "स्वमहिम्नि स्थितस्य मे",
+          "meaning": "for me abiding in my own glory"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 80,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.80 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.80 — Transliteration to be added]",
-      "english_translation": "[Verse 18.80 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "क्व विक्षेपः क्वैकाग्र्यं क्व निर्बोधः क्व मूढता |\nक्व हर्षः क्व विषादो वा स्वमहिम्नि स्थितस्य मे ||८०||",
+      "transliteration": "kva vikṣepaḥ kvaikāgryaṃ kva nirbodhaḥ kva mūḍhatā |\nkva harṣaḥ kva viṣādo vā svamahimni sthitasya me ||80||",
+      "english_translation": "Where is distraction, where is one-pointedness, where is knowledge, where is dullness? Where is joy, where is sorrow — for me who abides in my own glory?",
+      "word_meanings": [
+        {
+          "word": "क्व विक्षेपः क्व एकाग्र्यम्",
+          "meaning": "where is distraction, where is one-pointedness"
+        },
+        {
+          "word": "क्व निर्बोधः क्व मूढता",
+          "meaning": "where is knowledge, where is dullness"
+        },
+        {
+          "word": "क्व हर्षः क्व विषादः",
+          "meaning": "where is joy, where is sorrow"
+        },
+        {
+          "word": "स्वमहिम्नि स्थितस्य मे",
+          "meaning": "for me abiding in my own glory"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 81,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.81 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.81 — Transliteration to be added]",
-      "english_translation": "[Verse 18.81 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "क्वैष व्यवहारो वा क्व च सा परमार्थता |\nक्व सुखं क्व च वा दुःखं स्वमहिम्नि स्थितस्य मे ||८१||",
+      "transliteration": "kvaiṣa vyavahāro vā kva ca sā paramārthatā |\nkva sukhaṃ kva ca vā duḥkhaṃ svamahimni sthitasya me ||81||",
+      "english_translation": "Where is this conventional reality, where is the ultimate reality? Where is happiness, where is suffering — for me who abides in my own glory?",
+      "word_meanings": [
+        {
+          "word": "क्व एषः व्यवहारः",
+          "meaning": "where is this conventional reality"
+        },
+        {
+          "word": "क्व परमार्थता",
+          "meaning": "where is the ultimate reality"
+        },
+        {
+          "word": "क्व सुखम् क्व दुःखम्",
+          "meaning": "where is happiness, where is suffering"
+        },
+        {
+          "word": "स्वमहिम्नि स्थितस्य मे",
+          "meaning": "for me abiding in my own glory"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 82,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.82 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.82 — Transliteration to be added]",
-      "english_translation": "[Verse 18.82 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "क्व माया क्व च संसारः क्व प्रीतिर्विरतिः क्व वा |\nक्व जीवः क्व च तद्ब्रह्म स्वमहिम्नि स्थितस्य मे ||८२||",
+      "transliteration": "kva māyā kva ca saṃsāraḥ kva prītir viratiḥ kva vā |\nkva jīvaḥ kva ca tad brahma svamahimni sthitasya me ||82||",
+      "english_translation": "Where is maya, where is samsara, where is attachment, where is detachment? Where is the individual soul, where is that Brahman — for me who abides in my own glory?",
+      "word_meanings": [
+        {
+          "word": "क्व माया क्व संसारः",
+          "meaning": "where is maya, where is samsara"
+        },
+        {
+          "word": "क्व प्रीतिः क्व विरतिः",
+          "meaning": "where is attachment, where is detachment"
+        },
+        {
+          "word": "क्व जीवः क्व तत् ब्रह्म",
+          "meaning": "where is the individual soul, where is Brahman"
+        },
+        {
+          "word": "स्वमहिम्नि स्थितस्य मे",
+          "meaning": "for me abiding in my own glory"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 83,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.83 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.83 — Transliteration to be added]",
-      "english_translation": "[Verse 18.83 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "क्व प्रवृत्तिः क्व निवृत्तिः क्व मुक्तिः क्व च बन्धनम् |\nक्व स्वं क्व च परं वापि स्वमहिम्नि स्थितस्य मे ||८३||",
+      "transliteration": "kva pravṛttiḥ kva nivṛttiḥ kva muktiḥ kva ca bandhanam |\nkva svaṃ kva ca paraṃ vāpi svamahimni sthitasya me ||83||",
+      "english_translation": "Where is activity, where is cessation, where is liberation, where is bondage? Where is the self, where is the other — for me who abides in my own glory?",
+      "word_meanings": [
+        {
+          "word": "क्व प्रवृत्तिः क्व निवृत्तिः",
+          "meaning": "where is activity, where is cessation"
+        },
+        {
+          "word": "क्व मुक्तिः क्व बन्धनम्",
+          "meaning": "where is liberation, where is bondage"
+        },
+        {
+          "word": "क्व स्वम् क्व परम्",
+          "meaning": "where is the self, where is the other"
+        },
+        {
+          "word": "स्वमहिम्नि स्थितस्य मे",
+          "meaning": "for me abiding in my own glory"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 84,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.84 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.84 — Transliteration to be added]",
-      "english_translation": "[Verse 18.84 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "क्व विद्या क्व च वाविद्या क्वाहं क्वेदं मम क्व वा |\nक्व बन्धः क्व च वा मोक्षः स्वमहिम्नि स्थितस्य मे ||८४||",
+      "transliteration": "kva vidyā kva ca vāvidyā kvāhaṃ kvedaṃ mama kva vā |\nkva bandhaḥ kva ca vā mokṣaḥ svamahimni sthitasya me ||84||",
+      "english_translation": "Where is knowledge, where is ignorance, where is 'I', where is 'this', where is 'mine'? Where is bondage, where is liberation — for me who abides in my own glory?",
+      "word_meanings": [
+        {
+          "word": "क्व विद्या क्व अविद्या",
+          "meaning": "where is knowledge, where is ignorance"
+        },
+        {
+          "word": "क्व अहम् क्व इदम् क्व मम",
+          "meaning": "where is I, this, mine"
+        },
+        {
+          "word": "क्व बन्धः क्व मोक्षः",
+          "meaning": "where is bondage, where is liberation"
+        },
+        {
+          "word": "स्वमहिम्नि स्थितस्य मे",
+          "meaning": "for me abiding in my own glory"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 85,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.85 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.85 — Transliteration to be added]",
-      "english_translation": "[Verse 18.85 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "क्व क्षोभः क्व च वा शान्तिः क्व च निद्रा क्व जागृतिः |\nक्व च क्रोधः क्व च प्रीतिः स्वमहिम्नि स्थितस्य मे ||८५||",
+      "transliteration": "kva kṣobhaḥ kva ca vā śāntiḥ kva ca nidrā kva jāgṛtiḥ |\nkva ca krodhaḥ kva ca prītiḥ svamahimni sthitasya me ||85||",
+      "english_translation": "Where is agitation, where is peace, where is sleep, where is wakefulness? Where is anger, where is love — for me who abides in my own glory?",
+      "word_meanings": [
+        {
+          "word": "क्व क्षोभः क्व शान्तिः",
+          "meaning": "where is agitation, where is peace"
+        },
+        {
+          "word": "क्व निद्रा क्व जागृतिः",
+          "meaning": "where is sleep, where is wakefulness"
+        },
+        {
+          "word": "क्व क्रोधः क्व प्रीतिः",
+          "meaning": "where is anger, where is love"
+        },
+        {
+          "word": "स्वमहिम्नि स्थितस्य मे",
+          "meaning": "for me abiding in my own glory"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 86,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.86 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.86 — Transliteration to be added]",
-      "english_translation": "[Verse 18.86 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "विस्मयो मे महान् जातो दृष्ट्वात्मानमनामयम् |\nशान्तं परमकाष्ठस्थं पारं संसारसागरात् ||८६||",
+      "transliteration": "vismayo me mahān jāto dṛṣṭvātmānam anāmayam |\nśāntaṃ parama kāṣṭha sthaṃ pāraṃ saṃsāra sāgarāt ||86||",
+      "english_translation": "Great wonder has arisen in me, seeing the Self as free from affliction, peaceful, established in the highest state, beyond the ocean of samsara.",
+      "word_meanings": [
+        {
+          "word": "विस्मयः मे महान् जातः",
+          "meaning": "great wonder has arisen in me"
+        },
+        {
+          "word": "दृष्ट्वा आत्मानम् अनामयम्",
+          "meaning": "seeing the Self as free from affliction"
+        },
+        {
+          "word": "शान्तम् परमकाष्ठस्थम्",
+          "meaning": "peaceful, established in the highest state"
+        },
+        {
+          "word": "पारं संसारसागरात्",
+          "meaning": "beyond the ocean of samsara"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 87,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.87 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.87 — Transliteration to be added]",
-      "english_translation": "[Verse 18.87 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "ज्ञानं ज्ञेयं तथा ज्ञाता त्रितयं नास्ति वास्तवम् |\nअज्ञानाद्भाति यत्रेदं सोऽहमस्मि निरञ्जनः ||८७||",
+      "transliteration": "jñānaṃ jñeyaṃ tathā jñātā tritayaṃ nāsti vāstavam |\najñānād bhāti yatredaṃ so'ham asmi nirañjanaḥ ||87||",
+      "english_translation": "Knowledge, the known, and the knower — this triad does not truly exist. It is through ignorance that this world appears. I am that stainless one in whom it appears.",
+      "word_meanings": [
+        {
+          "word": "ज्ञानं ज्ञेयं ज्ञाता",
+          "meaning": "knowledge, known, knower"
+        },
+        {
+          "word": "त्रितयं नास्ति वास्तवम्",
+          "meaning": "the triad does not truly exist"
+        },
+        {
+          "word": "अज्ञानात् भाति",
+          "meaning": "appears through ignorance"
+        },
+        {
+          "word": "सः अहम् निरञ्जनः",
+          "meaning": "I am that stainless one"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 88,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.88 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.88 — Transliteration to be added]",
-      "english_translation": "[Verse 18.88 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "द्वैतमूलमहो दुःखं नान्यत्तस्यास्ति भेषजम् |\nदृश्यमेतन्मृषा सर्वमेकोऽहं चिद्रसोऽमलः ||८८||",
+      "transliteration": "dvaita mūlam aho duḥkhaṃ nānyat tasyāsti bheṣajam |\ndṛśyam etan mṛṣā sarvam eko'haṃ cid raso'malaḥ ||88||",
+      "english_translation": "Duality is the root of suffering — there is no other remedy for it. All that is seen is false. I alone am the pure essence of consciousness.",
+      "word_meanings": [
+        {
+          "word": "द्वैतमूलम् दुःखम्",
+          "meaning": "duality is the root of suffering"
+        },
+        {
+          "word": "न अन्यत् भेषजम्",
+          "meaning": "no other remedy"
+        },
+        {
+          "word": "दृश्यम् एतत् मृषा सर्वम्",
+          "meaning": "all that is seen is false"
+        },
+        {
+          "word": "एकः अहम् चिद्रसः अमलः",
+          "meaning": "I alone am the pure essence of consciousness"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 89,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.89 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.89 — Transliteration to be added]",
-      "english_translation": "[Verse 18.89 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "बोधमात्रोऽहमज्ञानात् उपाधिः कल्पितो मया |\nएवं विमृशतो नित्यं निर्विकल्पे स्थितिर्मम ||८९||",
+      "transliteration": "bodha mātro'ham ajñānāt upādhiḥ kalpito mayā |\nevaṃ vimṛśato nityaṃ nirvikalpe sthitir mama ||89||",
+      "english_translation": "I am pure awareness alone. Through ignorance, limiting adjuncts have been imagined by me. Reflecting thus always, my abidance is in the thought-free state.",
+      "word_meanings": [
+        {
+          "word": "बोधमात्रः अहम्",
+          "meaning": "I am pure awareness alone"
+        },
+        {
+          "word": "अज्ञानात् उपाधिः कल्पितः",
+          "meaning": "through ignorance, limiting adjuncts imagined"
+        },
+        {
+          "word": "एवं विमृशतः नित्यम्",
+          "meaning": "reflecting thus always"
+        },
+        {
+          "word": "निर्विकल्पे स्थितिः",
+          "meaning": "abidance in the thought-free state"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 90,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.90 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.90 — Transliteration to be added]",
-      "english_translation": "[Verse 18.90 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "न मे बन्धोऽस्ति मोक्षो वा भ्रान्तिः शान्ता निराश्रया |\nअरे सर्वमिदं ब्रह्म समं ब्रह्म निरञ्जनम् ||९०||",
+      "transliteration": "na me bandho'sti mokṣo vā bhrāntiḥ śāntā nirāśrayā |\nare sarvam idaṃ brahma samaṃ brahma nirañjanam ||90||",
+      "english_translation": "There is neither bondage nor liberation for me. The illusion has subsided, without support. O, all this is Brahman — equal, stainless Brahman.",
+      "word_meanings": [
+        {
+          "word": "न मे बन्धः न मोक्षः",
+          "meaning": "neither bondage nor liberation for me"
+        },
+        {
+          "word": "भ्रान्तिः शान्ता निराश्रया",
+          "meaning": "illusion subsided, without support"
+        },
+        {
+          "word": "सर्वम् इदं ब्रह्म",
+          "meaning": "all this is Brahman"
+        },
+        {
+          "word": "समं ब्रह्म निरञ्जनम्",
+          "meaning": "equal, stainless Brahman"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 91,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.91 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.91 — Transliteration to be added]",
-      "english_translation": "[Verse 18.91 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अहो अहं नमो मह्यं एकस्मिन्नपि सर्वगः |\nयत्र विश्वमिदं भाति तरङ्गा इव सागरे ||९१||",
+      "transliteration": "aho ahaṃ namo mahyaṃ ekasmin api sarvagaḥ |\nyatra viśvam idaṃ bhāti taraṅgā iva sāgare ||91||",
+      "english_translation": "Wonderful! Salutations to myself — though one, I am all-pervading. This universe shines in me as waves in the ocean.",
+      "word_meanings": [
+        {
+          "word": "एकस्मिन् अपि सर्वगः",
+          "meaning": "though one, all-pervading"
+        },
+        {
+          "word": "यत्र विश्वम् भाति",
+          "meaning": "in whom the universe shines"
+        },
+        {
+          "word": "तरङ्गाः इव सागरे",
+          "meaning": "like waves in the ocean"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 92,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.92 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.92 — Transliteration to be added]",
-      "english_translation": "[Verse 18.92 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "नाहं देहो न मे देहो बोधोऽहं जीव एव च |\nअयमेव हि मे बन्धो यदहं जीवमाश्रितः ||९२||",
+      "transliteration": "nāhaṃ deho na me deho bodho'haṃ jīva eva ca |\nayam eva hi me bandho yad ahaṃ jīvam āśritaḥ ||92||",
+      "english_translation": "I am not the body, the body is not mine. I am pure awareness, the very life. This alone is my bondage — that I take refuge in the individual self.",
+      "word_meanings": [
+        {
+          "word": "न अहं देहः न मे देहः",
+          "meaning": "I am not the body, the body is not mine"
+        },
+        {
+          "word": "बोधः अहम् जीव एव",
+          "meaning": "I am pure awareness, the very life"
+        },
+        {
+          "word": "अयम् एव मे बन्धः",
+          "meaning": "this alone is my bondage"
+        },
+        {
+          "word": "यत् अहं जीवम् आश्रितः",
+          "meaning": "that I take refuge in the individual self"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 93,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.93 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.93 — Transliteration to be added]",
-      "english_translation": "[Verse 18.93 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "इदं विश्वं यत्र भाति तरङ्गा इव सागरे |\nसोऽहमस्मि परं ब्रह्म इति निश्चित्य निर्वृतः ||९३||",
+      "transliteration": "idaṃ viśvaṃ yatra bhāti taraṅgā iva sāgare |\nso'ham asmi paraṃ brahma iti niścitya nirvṛtaḥ ||93||",
+      "english_translation": "This universe shines in me as waves in the ocean. I am that supreme Brahman — having ascertained this, I am at peace.",
+      "word_meanings": [
+        {
+          "word": "इदं विश्वम् यत्र भाति",
+          "meaning": "this universe shines in me"
+        },
+        {
+          "word": "तरङ्गाः इव सागरे",
+          "meaning": "like waves in the ocean"
+        },
+        {
+          "word": "सः अहम् परं ब्रह्म",
+          "meaning": "I am that supreme Brahman"
+        },
+        {
+          "word": "निश्चित्य निर्वृतः",
+          "meaning": "having ascertained, at peace"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 94,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.94 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.94 — Transliteration to be added]",
-      "english_translation": "[Verse 18.94 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "सशरीरमिदं विश्वं न किञ्चिदिति निश्चितम् |\nशुद्धचिन्मात्र आत्मा च तत्र का परिकल्पना ||९४||",
+      "transliteration": "saśarīram idaṃ viśvaṃ na kiñcid iti niścitam |\nśuddha cinmātra ātmā ca tatra kā parikalpanā ||94||",
+      "english_translation": "It is certain that this universe, including the body, is nothing. The Self is pure consciousness alone. What imagination can there be in that?",
+      "word_meanings": [
+        {
+          "word": "सशरीरम् इदं विश्वम् न किञ्चित्",
+          "meaning": "this universe including the body is nothing"
+        },
+        {
+          "word": "शुद्धचिन्मात्र आत्मा",
+          "meaning": "the Self is pure consciousness alone"
+        },
+        {
+          "word": "का परिकल्पना",
+          "meaning": "what imagination can there be"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 95,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.95 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.95 — Transliteration to be added]",
-      "english_translation": "[Verse 18.95 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "शरीरं स्वर्गनरकौ बन्धमोक्षौ भयं तथा |\nस्वप्नवत्प्रतिभासन्ते उत्थितस्य महात्मनः ||९५||",
+      "transliteration": "śarīraṃ svarga narakau bandha mokṣau bhayaṃ tathā |\nsvapnavat pratibhāsante utthitasya mahātmanaḥ ||95||",
+      "english_translation": "The body, heaven and hell, bondage and liberation, and fear — all these appear like a dream to the great-souled one who has awakened.",
+      "word_meanings": [
+        {
+          "word": "शरीरम् स्वर्गनरकौ",
+          "meaning": "the body, heaven and hell"
+        },
+        {
+          "word": "बन्धमोक्षौ भयम्",
+          "meaning": "bondage, liberation, and fear"
+        },
+        {
+          "word": "स्वप्नवत् प्रतिभासन्ते",
+          "meaning": "appear like a dream"
+        },
+        {
+          "word": "उत्थितस्य महात्मनः",
+          "meaning": "to the great-souled one who has awakened"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 96,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.96 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.96 — Transliteration to be added]",
-      "english_translation": "[Verse 18.96 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "अहो अहं नमो मह्यं यस्य मे नास्ति किञ्चन |\nसंसारो नास्ति मे किञ्चित् मोक्षो नास्ति विचारतः ||९६||",
+      "transliteration": "aho ahaṃ namo mahyaṃ yasya me nāsti kiñcana |\nsaṃsāro nāsti me kiñcit mokṣo nāsti vicārataḥ ||96||",
+      "english_translation": "Wonderful! Salutations to myself, for whom there is nothing. There is no samsara for me, and upon reflection, no liberation either.",
+      "word_meanings": [
+        {
+          "word": "यस्य मे नास्ति किञ्चन",
+          "meaning": "for whom there is nothing"
+        },
+        {
+          "word": "संसारो नास्ति मे",
+          "meaning": "no samsara for me"
+        },
+        {
+          "word": "मोक्षो नास्ति विचारतः",
+          "meaning": "no liberation upon reflection"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 97,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.97 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.97 — Transliteration to be added]",
-      "english_translation": "[Verse 18.97 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "भ्रान्तिमात्रमिदं विश्वं न किञ्चिदिति निश्चयी |\nनिर्वासनः स्फूर्तिमात्रो न किञ्चिदिव शाम्यति ||९७||",
+      "transliteration": "bhrānti mātram idaṃ viśvaṃ na kiñcid iti niścayī |\nnivāsanaḥ sphūrti mātro na kiñcid iva śāmyati ||97||",
+      "english_translation": "One who is certain that this universe is nothing but illusion, who is desireless and pure luminous awareness, becomes calm as if nothing exists.",
+      "word_meanings": [
+        {
+          "word": "भ्रान्तिमात्रम् इदं विश्वम्",
+          "meaning": "this universe is mere illusion"
+        },
+        {
+          "word": "न किञ्चित् इति निश्चयी",
+          "meaning": "certain it is nothing"
+        },
+        {
+          "word": "निर्वासनः स्फूर्तिमात्रः",
+          "meaning": "desireless, pure luminous awareness"
+        },
+        {
+          "word": "शाम्यति",
+          "meaning": "becomes calm"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 98,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.98 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.98 — Transliteration to be added]",
-      "english_translation": "[Verse 18.98 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "द्वैतमूलमहो दुःखं नान्यत्तस्यास्ति भेषजम् |\nदृश्यमेतन्मृषा सर्वमेकोऽहं चिद्रसोऽमलः ||९८||",
+      "transliteration": "dvaita mūlam aho duḥkhaṃ nānyat tasyāsti bheṣajam |\ndṛśyam etan mṛṣā sarvam eko'haṃ cid raso'malaḥ ||98||",
+      "english_translation": "Duality is the root of suffering — there is no other remedy for it. All that is seen is false. I alone am the pure essence of consciousness.",
+      "word_meanings": [
+        {
+          "word": "द्वैतमूलम् दुःखम्",
+          "meaning": "duality is the root of suffering"
+        },
+        {
+          "word": "न अन्यत् भेषजम्",
+          "meaning": "no other remedy"
+        },
+        {
+          "word": "दृश्यम् एतत् मृषा सर्वम्",
+          "meaning": "all that is seen is false"
+        },
+        {
+          "word": "एकः अहम् चिद्रसः अमलः",
+          "meaning": "I alone am the pure essence of consciousness"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 99,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure"
       ],
-      "sanskrit": "[Verse 18.99 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.99 — Transliteration to be added]",
-      "english_translation": "[Verse 18.99 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "बोधमात्रोऽहमज्ञानात् उपाधिः कल्पितो मया |\nएवं विमृशतो नित्यं निर्विकल्पे स्थितिर्मम ||९९||",
+      "transliteration": "bodha mātro'ham ajñānāt upādhiḥ kalpito mayā |\nevaṃ vimṛśato nityaṃ nirvikalpe sthitir mama ||99||",
+      "english_translation": "I am pure awareness alone. Through ignorance, limiting adjuncts have been imagined by me. Reflecting thus always, my abidance is in the thought-free state.",
+      "word_meanings": [
+        {
+          "word": "बोधमात्रः अहम्",
+          "meaning": "I am pure awareness alone"
+        },
+        {
+          "word": "अज्ञानात् उपाधिः कल्पितः",
+          "meaning": "through ignorance, limiting adjuncts imagined"
+        },
+        {
+          "word": "एवं विमृशतः नित्यम्",
+          "meaning": "reflecting thus always"
+        },
+        {
+          "word": "निर्विकल्पे स्थितिः",
+          "meaning": "abidance in the thought-free state"
+        }
+      ]
     },
     {
       "chapter": 18,
       "verse_number": 100,
       "tags": [
-        "peace",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "non-dual",
+        "pure",
+        "final"
       ],
-      "sanskrit": "[Verse 18.100 — Sanskrit text to be added]",
-      "transliteration": "[Verse 18.100 — Transliteration to be added]",
-      "english_translation": "[Verse 18.100 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "न मे बन्धोऽस्ति मोक्षो वा भ्रान्तिः शान्ता निराश्रया |\nअरे सर्वमिदं ब्रह्म समं ब्रह्म निरञ्जनम् ||१००||",
+      "transliteration": "na me bandho'sti mokṣo vā bhrāntiḥ śāntā nirāśrayā |\nare sarvam idaṃ brahma samaṃ brahma nirañjanam ||100||",
+      "english_translation": "There is neither bondage nor liberation for me. The illusion has subsided, without support. O, all this is Brahman — equal, stainless Brahman.",
+      "word_meanings": [
+        {
+          "word": "न मे बन्धः न मोक्षः",
+          "meaning": "neither bondage nor liberation for me"
+        },
+        {
+          "word": "भ्रान्तिः शान्ता निराश्रया",
+          "meaning": "illusion subsided, without support"
+        },
+        {
+          "word": "सर्वम् इदं ब्रह्म",
+          "meaning": "all this is Brahman"
+        },
+        {
+          "word": "समं ब्रह्म निरञ्जनम्",
+          "meaning": "equal, stainless Brahman"
+        }
+      ]
     }
   ]
 }

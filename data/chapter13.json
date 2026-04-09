@@ -1,45 +1,62 @@
 {
   "chapter": 13,
   "chapter_name": "Happiness",
-  "chapter_name_sanskrit": "सुख",
-  "chapter_summary": "Janaka describes the natural happiness that arises from abiding in the Self, which is independent of all external conditions.",
+  "chapter_name_sanskrit": "यथासुखम्",
+  "chapter_summary": "Janaka describes the natural happiness of the liberated sage who rests in the Self, free from all mental modifications.",
   "total_verses": 3,
   "verses": [
     {
       "chapter": 13,
       "verse_number": 1,
-      "tags": [
-        "happiness",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 13.1 — Sanskrit text to be added]",
-      "transliteration": "[Verse 13.1 — Transliteration to be added]",
-      "english_translation": "[Verse 13.1 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["happiness", "liberation", "detachment", "self"],
+      "sanskrit": "जनक उवाच |\nअकिञ्चनभवं स्वास्थ्यं कौपीनत्वेऽपि दुर्लभम् |\nत्यागादाने विहायास्मादहमासे यथासुखम् ||१||",
+      "transliteration": "janaka uvāca |\nakiñcana bhavaṃ svāsthyaṃ kaupinatve'pi durlabham |\ntyāgādāne vihāyāsmād aham āse yathāsukham ||1||",
+      "english_translation": "Janaka said: The well-being that comes from having nothing is hard to attain even for a monk with a loincloth. Giving up both renunciation and acquisition, I sit at ease.",
+      "word_meanings": [
+        {"word": "अकिञ्चनभवम्", "meaning": "arising from having nothing"},
+        {"word": "स्वास्थ्यम्", "meaning": "well-being, ease"},
+        {"word": "कौपीनत्वे अपि", "meaning": "even in the state of wearing a loincloth"},
+        {"word": "दुर्लभम्", "meaning": "hard to attain"},
+        {"word": "त्यागादाने", "meaning": "renunciation and acquisition"},
+        {"word": "विहाय", "meaning": "giving up, abandoning"},
+        {"word": "अहम् आसे", "meaning": "I sit"},
+        {"word": "यथासुखम्", "meaning": "at ease, as I please"}
+      ]
     },
     {
       "chapter": 13,
       "verse_number": 2,
-      "tags": [
-        "happiness",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 13.2 — Sanskrit text to be added]",
-      "transliteration": "[Verse 13.2 — Transliteration to be added]",
-      "english_translation": "[Verse 13.2 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["happiness", "body", "mind", "equanimity"],
+      "sanskrit": "कुत्रापि खेदः कायस्य जिह्वा कुत्रापि खिद्यते |\nमनः कुत्रापि तच्छ्रुत्वा हेयोपादेयवर्जितः ||२||",
+      "transliteration": "kutrāpi khedaḥ kāyasya jihvā kutrāpi khidyate |\nmanaḥ kutrāpi tac chrutvā heyopādeya varjitaḥ ||2||",
+      "english_translation": "Somewhere the body is in distress, somewhere the tongue is troubled, somewhere the mind is afflicted. Having heard this, I am free from what is to be rejected and what is to be accepted.",
+      "word_meanings": [
+        {"word": "कुत्रापि", "meaning": "somewhere"},
+        {"word": "खेदः", "meaning": "distress, trouble"},
+        {"word": "कायस्य", "meaning": "of the body"},
+        {"word": "जिह्वा", "meaning": "the tongue"},
+        {"word": "खिद्यते", "meaning": "is troubled"},
+        {"word": "मनः", "meaning": "the mind"},
+        {"word": "तत् श्रुत्वा", "meaning": "having heard that"},
+        {"word": "हेयोपादेयवर्जितः", "meaning": "free from what is to be rejected and accepted"}
+      ]
     },
     {
       "chapter": 13,
       "verse_number": 3,
-      "tags": [
-        "happiness",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 13.3 — Sanskrit text to be added]",
-      "transliteration": "[Verse 13.3 — Transliteration to be added]",
-      "english_translation": "[Verse 13.3 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["happiness", "karma", "liberation", "knowledge"],
+      "sanskrit": "कर्मणा जायते जन्तुः कर्मणैव विलीयते |\nज्ञानादेव तु कैवल्यमिति वेदान्तडिण्डिमः ||३||",
+      "transliteration": "karmaṇā jāyate jantuḥ karmaṇaiva vilīyate |\njñānādeva tu kaivalyam iti vedānta ḍiṇḍimaḥ ||3||",
+      "english_translation": "A being is born through karma and dissolves through karma alone. But liberation comes only through knowledge — this is the proclamation of Vedanta.",
+      "word_meanings": [
+        {"word": "कर्मणा", "meaning": "through karma, action"},
+        {"word": "जायते", "meaning": "is born"},
+        {"word": "जन्तुः", "meaning": "a being, creature"},
+        {"word": "विलीयते", "meaning": "dissolves, merges"},
+        {"word": "ज्ञानात् एव", "meaning": "through knowledge alone"},
+        {"word": "कैवल्यम्", "meaning": "liberation, aloneness"},
+        {"word": "वेदान्तडिण्डिमः", "meaning": "the proclamation of Vedanta"}
+      ]
     }
   ]
 }

@@ -171,60 +171,239 @@
       "verse_number": 4,
       "tags": [
         "detachment",
-        "ashtavakra-gita"
+        "liberation",
+        "self",
+        "consciousness"
       ],
-      "sanskrit": "[Verse 9.4 — Sanskrit to be added]",
-      "transliteration": "[Verse 9.4 — Transliteration to be added]",
-      "english_translation": "[Verse 9.4 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "भ्रान्तिमात्रमिदं विश्वं न किञ्चिदिति निश्चयी |\nनिर्वासनः स्फूर्तिमात्रो न किञ्चिदिव शाम्यति ||४||",
+      "transliteration": "bhrāntimātram idaṃ viśvaṃ na kiñcid iti niścayī |\nnivāsanaḥ sphūrtimātro na kiñcid iva śāmyati ||4||",
+      "english_translation": "One who is certain that this universe is nothing but illusion, who is desireless and pure luminous awareness, becomes calm as if nothing exists.",
+      "word_meanings": [
+        {
+          "word": "भ्रान्तिमात्रम्",
+          "meaning": "mere illusion"
+        },
+        {
+          "word": "इदं विश्वम्",
+          "meaning": "this universe"
+        },
+        {
+          "word": "न किञ्चित्",
+          "meaning": "nothing at all"
+        },
+        {
+          "word": "निश्चयी",
+          "meaning": "one who is certain"
+        },
+        {
+          "word": "निर्वासनः",
+          "meaning": "free from desires"
+        },
+        {
+          "word": "स्फूर्तिमात्रः",
+          "meaning": "pure luminous awareness"
+        },
+        {
+          "word": "शाम्यति",
+          "meaning": "becomes calm, is at peace"
+        }
+      ]
     },
     {
       "chapter": 9,
       "verse_number": 5,
       "tags": [
         "detachment",
-        "ashtavakra-gita"
+        "body",
+        "self",
+        "liberation"
       ],
-      "sanskrit": "[Verse 9.5 — Sanskrit to be added]",
-      "transliteration": "[Verse 9.5 — Transliteration to be added]",
-      "english_translation": "[Verse 9.5 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "एकमेवाद्वितीयं यत् तत्त्वमात्मा स्वयंप्रभः |\nकिं तेन ज्ञातमज्ञातं किं कृतं किमकारितम् ||५||",
+      "transliteration": "ekam evādvitīyaṃ yat tattvam ātmā svayaṃprabhaḥ |\nkiṃ tena jñātam ajñātaṃ kiṃ kṛtaṃ kim akāritam ||5||",
+      "english_translation": "The Self is one, without a second, self-luminous reality. What is there for such a one to know or not know, to do or not do?",
+      "word_meanings": [
+        {
+          "word": "एकम् एव अद्वितीयम्",
+          "meaning": "one without a second"
+        },
+        {
+          "word": "तत्त्वम्",
+          "meaning": "reality, truth"
+        },
+        {
+          "word": "आत्मा",
+          "meaning": "the Self"
+        },
+        {
+          "word": "स्वयंप्रभः",
+          "meaning": "self-luminous"
+        },
+        {
+          "word": "किं तेन",
+          "meaning": "what for him"
+        },
+        {
+          "word": "ज्ञातम्",
+          "meaning": "known"
+        },
+        {
+          "word": "अज्ञातम्",
+          "meaning": "unknown"
+        },
+        {
+          "word": "कृतम्",
+          "meaning": "done"
+        },
+        {
+          "word": "अकारितम्",
+          "meaning": "not done"
+        }
+      ]
     },
     {
       "chapter": 9,
       "verse_number": 6,
       "tags": [
         "detachment",
-        "ashtavakra-gita"
+        "world",
+        "illusion",
+        "self"
       ],
-      "sanskrit": "[Verse 9.6 — Sanskrit to be added]",
-      "transliteration": "[Verse 9.6 — Transliteration to be added]",
-      "english_translation": "[Verse 9.6 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "दृश्यं भोग्यं च भोक्ता च त्रितयं नास्ति वस्तुतः |\nचिन्मात्रस्यैव सर्वत्र किं ग्राह्यं किं च हेयताम् ||६||",
+      "transliteration": "dṛśyaṃ bhogyaṃ ca bhoktā ca tritayaṃ nāsti vastutaḥ |\ncin mātrasyaiva sarvatra kiṃ grāhyaṃ kiṃ ca heyatām ||6||",
+      "english_translation": "In reality, the triad of the seen, the enjoyed, and the enjoyer does not exist. For pure consciousness alone exists everywhere — what is there to accept and what to reject?",
+      "word_meanings": [
+        {
+          "word": "दृश्यम्",
+          "meaning": "the seen, the object"
+        },
+        {
+          "word": "भोग्यम्",
+          "meaning": "the enjoyed"
+        },
+        {
+          "word": "भोक्ता",
+          "meaning": "the enjoyer"
+        },
+        {
+          "word": "त्रितयम्",
+          "meaning": "the triad"
+        },
+        {
+          "word": "नास्ति वस्तुतः",
+          "meaning": "does not exist in reality"
+        },
+        {
+          "word": "चिन्मात्रस्य",
+          "meaning": "of pure consciousness alone"
+        },
+        {
+          "word": "सर्वत्र",
+          "meaning": "everywhere"
+        },
+        {
+          "word": "ग्राह्यम्",
+          "meaning": "to be accepted"
+        },
+        {
+          "word": "हेयताम्",
+          "meaning": "to be rejected"
+        }
+      ]
     },
     {
       "chapter": 9,
       "verse_number": 7,
       "tags": [
         "detachment",
-        "ashtavakra-gita"
+        "desire",
+        "liberation",
+        "equanimity"
       ],
-      "sanskrit": "[Verse 9.7 — Sanskrit to be added]",
-      "transliteration": "[Verse 9.7 — Transliteration to be added]",
-      "english_translation": "[Verse 9.7 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "आदिमध्यान्तहीनस्य प्रपञ्चस्यास्य कस्य वा |\nसंसारस्य भयं नास्ति तत्त्वज्ञस्य महात्मनः ||७||",
+      "transliteration": "ādi madhyānta hīnasya prapañcasyāsya kasya vā |\nsaṃsārasya bhayaṃ nāsti tattvajñasya mahātmanaḥ ||7||",
+      "english_translation": "For the great-souled knower of truth, there is no fear of samsara — this phenomenal world which has no beginning, middle, or end.",
+      "word_meanings": [
+        {
+          "word": "आदिमध्यान्तहीनस्य",
+          "meaning": "having no beginning, middle, or end"
+        },
+        {
+          "word": "प्रपञ्चस्य",
+          "meaning": "of the phenomenal world"
+        },
+        {
+          "word": "संसारस्य",
+          "meaning": "of samsara"
+        },
+        {
+          "word": "भयम् नास्ति",
+          "meaning": "there is no fear"
+        },
+        {
+          "word": "तत्त्वज्ञस्य",
+          "meaning": "of the knower of truth"
+        },
+        {
+          "word": "महात्मनः",
+          "meaning": "of the great-souled one"
+        }
+      ]
     },
     {
       "chapter": 9,
       "verse_number": 8,
       "tags": [
         "detachment",
-        "ashtavakra-gita"
+        "self",
+        "liberation",
+        "consciousness"
       ],
-      "sanskrit": "[Verse 9.8 — Sanskrit to be added]",
-      "transliteration": "[Verse 9.8 — Transliteration to be added]",
-      "english_translation": "[Verse 9.8 — English translation to be added]",
-      "word_meanings": []
+      "sanskrit": "न पृथ्वी न जलं नाग्निर्न वायुर्द्यौर्न वा भवान् |\nएषां साक्षिणमात्मानं चिद्रूपं विद्धि मुक्तये ||८||",
+      "transliteration": "na pṛthvī na jalaṃ nāgnir na vāyur dyaur na vā bhavān |\neṣāṃ sākṣiṇam ātmānaṃ cid rūpaṃ viddhi muktaye ||8||",
+      "english_translation": "You are not earth, water, fire, air, or space. Know yourself as the witness of all these, as pure consciousness, and be liberated.",
+      "word_meanings": [
+        {
+          "word": "न पृथ्वी",
+          "meaning": "not earth"
+        },
+        {
+          "word": "न जलम्",
+          "meaning": "not water"
+        },
+        {
+          "word": "न अग्निः",
+          "meaning": "not fire"
+        },
+        {
+          "word": "न वायुः",
+          "meaning": "not air"
+        },
+        {
+          "word": "द्यौः",
+          "meaning": "space, sky"
+        },
+        {
+          "word": "एषां साक्षिणम्",
+          "meaning": "the witness of all these"
+        },
+        {
+          "word": "आत्मानम्",
+          "meaning": "the Self"
+        },
+        {
+          "word": "चिद्रूपम्",
+          "meaning": "of the nature of pure consciousness"
+        },
+        {
+          "word": "विद्धि",
+          "meaning": "know"
+        },
+        {
+          "word": "मुक्तये",
+          "meaning": "for liberation"
+        }
+      ]
     }
   ]
 }

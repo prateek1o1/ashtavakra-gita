@@ -1,69 +1,100 @@
 {
   "chapter": 16,
-  "chapter_name": "Instruction",
-  "chapter_name_sanskrit": "उपदेश",
-  "chapter_summary": "Ashtavakra gives final instructions on the nature of the Self and the means of abiding in it.",
+  "chapter_name": "The Special Teaching",
+  "chapter_name_sanskrit": "विशेषप्रकरण",
+  "chapter_summary": "Ashtavakra gives a special teaching on the nature of bondage and liberation, showing that both arise only from the mind's activity.",
   "total_verses": 5,
   "verses": [
     {
       "chapter": 16,
       "verse_number": 1,
-      "tags": [
-        "instruction",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 16.1 — Sanskrit text to be added]",
-      "transliteration": "[Verse 16.1 — Transliteration to be added]",
-      "english_translation": "[Verse 16.1 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["bondage", "mind", "desire", "liberation"],
+      "sanskrit": "अष्टावक्र उवाच |\nतदा बन्धो यदा चित्तं किञ्चिद्वाञ्छति शोचति |\nकिञ्चिन्मुञ्चति गृह्णाति किञ्चिद्धृष्यति कुप्यति ||१||",
+      "transliteration": "aṣṭāvakra uvāca |\ntadā bandho yadā cittaṃ kiñcid vāñchati śocati |\nkiñcin muñcati gṛhṇāti kiñcid dhṛṣyati kupyati ||1||",
+      "english_translation": "Ashtavakra said: Bondage is when the mind desires something, grieves over something, rejects something, grasps something, is pleased about something, or is angry about something.",
+      "word_meanings": [
+        {"word": "तदा बन्धः", "meaning": "then there is bondage"},
+        {"word": "यदा", "meaning": "when"},
+        {"word": "चित्तम्", "meaning": "the mind"},
+        {"word": "किञ्चित् वाञ्छति", "meaning": "desires something"},
+        {"word": "शोचति", "meaning": "grieves"},
+        {"word": "मुञ्चति", "meaning": "rejects, abandons"},
+        {"word": "गृह्णाति", "meaning": "grasps, accepts"},
+        {"word": "धृष्यति", "meaning": "is pleased"},
+        {"word": "कुप्यति", "meaning": "is angry"}
+      ]
     },
     {
       "chapter": 16,
       "verse_number": 2,
-      "tags": [
-        "instruction",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 16.2 — Sanskrit text to be added]",
-      "transliteration": "[Verse 16.2 — Transliteration to be added]",
-      "english_translation": "[Verse 16.2 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "mind", "freedom", "equanimity"],
+      "sanskrit": "तदा मुक्तिर्यदा चित्तं न वाञ्छति न शोचति |\nन मुञ्चति न गृह्णाति न हृष्यति न कुप्यति ||२||",
+      "transliteration": "tadā muktir yadā cittaṃ na vāñchati na śocati |\nna muñcati na gṛhṇāti na hṛṣyati na kupyati ||2||",
+      "english_translation": "Liberation is when the mind does not desire, does not grieve, does not reject, does not grasp, is not pleased, and is not angry.",
+      "word_meanings": [
+        {"word": "तदा मुक्तिः", "meaning": "then there is liberation"},
+        {"word": "यदा", "meaning": "when"},
+        {"word": "चित्तम्", "meaning": "the mind"},
+        {"word": "न वाञ्छति", "meaning": "does not desire"},
+        {"word": "न शोचति", "meaning": "does not grieve"},
+        {"word": "न मुञ्चति", "meaning": "does not reject"},
+        {"word": "न गृह्णाति", "meaning": "does not grasp"},
+        {"word": "न हृष्यति", "meaning": "is not pleased"},
+        {"word": "न कुप्यति", "meaning": "is not angry"}
+      ]
     },
     {
       "chapter": 16,
       "verse_number": 3,
-      "tags": [
-        "instruction",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 16.3 — Sanskrit text to be added]",
-      "transliteration": "[Verse 16.3 — Transliteration to be added]",
-      "english_translation": "[Verse 16.3 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["bondage", "liberation", "mind", "attachment"],
+      "sanskrit": "तदा बन्धो यदा चित्तं सक्तं काश्वपि दृष्टिषु |\nतदा मोक्षो यदा चित्तमसक्तं सर्वदृष्टिषु ||३||",
+      "transliteration": "tadā bandho yadā cittaṃ saktaṃ kāśv api dṛṣṭiṣu |\ntadā mokṣo yadā cittam asaktaṃ sarva dṛṣṭiṣu ||3||",
+      "english_translation": "Bondage is when the mind is attached to any perception. Liberation is when the mind is unattached to all perceptions.",
+      "word_meanings": [
+        {"word": "तदा बन्धः", "meaning": "then there is bondage"},
+        {"word": "यदा", "meaning": "when"},
+        {"word": "चित्तम्", "meaning": "the mind"},
+        {"word": "सक्तम्", "meaning": "attached"},
+        {"word": "काश्वपि दृष्टिषु", "meaning": "to any perception"},
+        {"word": "तदा मोक्षः", "meaning": "then there is liberation"},
+        {"word": "असक्तम्", "meaning": "unattached"},
+        {"word": "सर्वदृष्टिषु", "meaning": "to all perceptions"}
+      ]
     },
     {
       "chapter": 16,
       "verse_number": 4,
-      "tags": [
-        "instruction",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 16.4 — Sanskrit text to be added]",
-      "transliteration": "[Verse 16.4 — Transliteration to be added]",
-      "english_translation": "[Verse 16.4 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "ego", "bondage", "self"],
+      "sanskrit": "यदा नाहं तदा मोक्षो यदाहं बन्धनं तदा |\nमत्वेति हेलया किञ्चिन्मा गृहाण विमुञ्च मा ||४||",
+      "transliteration": "yadā nāhaṃ tadā mokṣo yadāhaṃ bandhanaṃ tadā |\nmatveti helayā kiñcin mā gṛhāṇa vimuñca mā ||4||",
+      "english_translation": "When there is no 'I', there is liberation; when there is 'I', there is bondage. Knowing this, neither grasp anything nor abandon anything — do so effortlessly.",
+      "word_meanings": [
+        {"word": "यदा न अहम्", "meaning": "when there is no 'I'"},
+        {"word": "तदा मोक्षः", "meaning": "then there is liberation"},
+        {"word": "यदा अहम्", "meaning": "when there is 'I'"},
+        {"word": "बन्धनम्", "meaning": "bondage"},
+        {"word": "मत्वा", "meaning": "knowing this"},
+        {"word": "हेलया", "meaning": "effortlessly, playfully"},
+        {"word": "मा गृहाण", "meaning": "do not grasp"},
+        {"word": "विमुञ्च मा", "meaning": "do not abandon"}
+      ]
     },
     {
       "chapter": 16,
       "verse_number": 5,
-      "tags": [
-        "instruction",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 16.5 — Sanskrit text to be added]",
-      "transliteration": "[Verse 16.5 — Transliteration to be added]",
-      "english_translation": "[Verse 16.5 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "mind", "language", "consciousness"],
+      "sanskrit": "भाषाभिलाषिण्यश्चेत्स्यात् तदा बन्धो न संशयः |\nनिर्भाषा निर्विकल्पा चेत् तदा मुक्तिर्न संशयः ||५||",
+      "transliteration": "bhāṣābhilāṣiṇyaś cet syāt tadā bandho na saṃśayaḥ |\nnir bhāṣā nirvikalpā cet tadā muktir na saṃśayaḥ ||5||",
+      "english_translation": "If the mind is desirous of language and concepts, there is bondage — without doubt. If it is free from language and free from thought-constructs, there is liberation — without doubt.",
+      "word_meanings": [
+        {"word": "भाषाभिलाषिणी", "meaning": "desirous of language, concepts"},
+        {"word": "चेत् स्यात्", "meaning": "if it is"},
+        {"word": "तदा बन्धः", "meaning": "then there is bondage"},
+        {"word": "न संशयः", "meaning": "without doubt"},
+        {"word": "निर्भाषा", "meaning": "free from language"},
+        {"word": "निर्विकल्पा", "meaning": "free from thought-constructs"},
+        {"word": "तदा मुक्तिः", "meaning": "then there is liberation"}
+      ]
     }
   ]
 }

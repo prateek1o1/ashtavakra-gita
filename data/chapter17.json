@@ -1,45 +1,63 @@
 {
   "chapter": 17,
-  "chapter_name": "The Knower of Truth",
-  "chapter_name_sanskrit": "तत्त्वज्ञ",
-  "chapter_summary": "Ashtavakra describes the characteristics of the one who knows the ultimate truth — the Self as pure, undivided awareness.",
+  "chapter_name": "The Natural State",
+  "chapter_name_sanskrit": "कैवल्यप्रकरण",
+  "chapter_summary": "Ashtavakra describes the natural state of the liberated sage who abides as pure awareness, beyond all effort and practice.",
   "total_verses": 3,
   "verses": [
     {
       "chapter": 17,
       "verse_number": 1,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 17.1 — Sanskrit text to be added]",
-      "transliteration": "[Verse 17.1 — Transliteration to be added]",
-      "english_translation": "[Verse 17.1 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "knowledge", "self", "teaching"],
+      "sanskrit": "अष्टावक्र उवाच |\nतत्त्वविज्ञानसन्दंशमादाय हृदयोदरात् |\nनानाविधपरामर्शशल्योद्धरणतत्परः ||१||",
+      "transliteration": "aṣṭāvakra uvāca |\ntattvavijñāna sandaṃśam ādāya hṛdayodarāt |\nnānāvidha parāmarśa śalyoddharaṇa tatparaḥ ||1||",
+      "english_translation": "Ashtavakra said: Taking up the tongs of the knowledge of truth from the depths of the heart, one should be intent on removing the thorns of the various kinds of deliberations.",
+      "word_meanings": [
+        {"word": "तत्त्वविज्ञानसन्दंशम्", "meaning": "the tongs of the knowledge of truth"},
+        {"word": "आदाय", "meaning": "taking up"},
+        {"word": "हृदयोदरात्", "meaning": "from the depths of the heart"},
+        {"word": "नानाविध", "meaning": "various kinds"},
+        {"word": "परामर्श", "meaning": "deliberations, reflections"},
+        {"word": "शल्योद्धरण", "meaning": "removing the thorns"},
+        {"word": "तत्परः", "meaning": "intent on, devoted to"}
+      ]
     },
     {
       "chapter": 17,
       "verse_number": 2,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 17.2 — Sanskrit text to be added]",
-      "transliteration": "[Verse 17.2 — Transliteration to be added]",
-      "english_translation": "[Verse 17.2 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "truth", "non-duality", "mind"],
+      "sanskrit": "एकमेव परं तत्त्वं नेति नेतीति वर्जयेत् |\nएतावदेव विज्ञानं यत्र यत्र मनो गतम् ||२||",
+      "transliteration": "ekam eva paraṃ tattvaṃ neti netīti varjayet |\netāvad eva vijñānaṃ yatra yatra mano gatam ||2||",
+      "english_translation": "The supreme reality is one alone — negate everything with 'not this, not this.' This alone is true knowledge: wherever the mind goes, it is not that.",
+      "word_meanings": [
+        {"word": "एकम् एव", "meaning": "one alone"},
+        {"word": "परं तत्त्वम्", "meaning": "the supreme reality"},
+        {"word": "नेति नेति", "meaning": "not this, not this"},
+        {"word": "वर्जयेत्", "meaning": "one should negate"},
+        {"word": "एतावत् एव", "meaning": "this alone"},
+        {"word": "विज्ञानम्", "meaning": "true knowledge"},
+        {"word": "यत्र यत्र", "meaning": "wherever"},
+        {"word": "मनः गतम्", "meaning": "the mind goes"}
+      ]
     },
     {
       "chapter": 17,
       "verse_number": 3,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 17.3 — Sanskrit text to be added]",
-      "transliteration": "[Verse 17.3 — Transliteration to be added]",
-      "english_translation": "[Verse 17.3 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "dispassion", "dharma", "indifference"],
+      "sanskrit": "विहाय वैरिणं कामं अर्थं चानर्थसंकुलम् |\nधर्मप्यपेतयोर्हेतुं सर्वत्रानादरं कुरु ||३||",
+      "transliteration": "vihāya vairiṇaṃ kāmaṃ arthaṃ cānarthasaṃkulam |\ndharmapy apetayor hetuṃ sarvatrānādaraṃ kuru ||3||",
+      "english_translation": "Give up desire, which is the enemy, and wealth, which is fraught with calamity. Give up even dharma, which is the cause of both of these. Be indifferent to everything.",
+      "word_meanings": [
+        {"word": "विहाय", "meaning": "giving up, abandoning"},
+        {"word": "वैरिणम्", "meaning": "the enemy"},
+        {"word": "कामम्", "meaning": "desire"},
+        {"word": "अर्थम्", "meaning": "wealth"},
+        {"word": "अनर्थसंकुलम्", "meaning": "fraught with calamity"},
+        {"word": "धर्मम् अपि", "meaning": "even dharma"},
+        {"word": "अपेतयोः हेतुम्", "meaning": "the cause of both"},
+        {"word": "सर्वत्र", "meaning": "everywhere, in everything"},
+        {"word": "अनादरम् कुरु", "meaning": "be indifferent"}
+      ]
     }
   ]
 }

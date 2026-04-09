@@ -1,177 +1,242 @@
 {
   "chapter": 20,
-  "chapter_name": "The Absolute",
-  "chapter_name_sanskrit": "परमार्थ",
-  "chapter_summary": "The final chapter in which Ashtavakra points to the Absolute — the ultimate reality beyond all description — as the very nature of the Self.",
+  "chapter_name": "The Liberated Sage",
+  "chapter_name_sanskrit": "अकिञ्चनप्रकरण",
+  "chapter_summary": "Ashtavakra gives the final teaching on the nature of the liberated sage who is beyond all descriptions and abides as pure awareness, having no need for anything.",
   "total_verses": 14,
   "verses": [
     {
       "chapter": 20,
       "verse_number": 1,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 20.1 — Sanskrit text to be added]",
-      "transliteration": "[Verse 20.1 — Transliteration to be added]",
-      "english_translation": "[Verse 20.1 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "self", "desirelessness", "wonder"],
+      "sanskrit": "अष्टावक्र उवाच |\nक्व धनानि क्व मित्राणि क्व मे विषयदस्यवः |\nक्व शास्त्रं क्व च विज्ञानं यदा मे गलिता स्पृहा ||१||",
+      "transliteration": "aṣṭāvakra uvāca |\nkva dhanāni kva mitrāṇi kva me viṣaya dasyavaḥ |\nkva śāstraṃ kva ca vijñānaṃ yadā me galitā spṛhā ||1||",
+      "english_translation": "Ashtavakra said: Where is wealth, where are friends, where are the robbers of sense objects for me? Where is scripture, where is knowledge — now that desire has melted away in me?",
+      "word_meanings": [
+        {"word": "क्व धनानि", "meaning": "where is wealth"},
+        {"word": "क्व मित्राणि", "meaning": "where are friends"},
+        {"word": "विषयदस्यवः", "meaning": "robbers of sense objects"},
+        {"word": "क्व शास्त्रम्", "meaning": "where is scripture"},
+        {"word": "क्व विज्ञानम्", "meaning": "where is knowledge"},
+        {"word": "यदा", "meaning": "now that"},
+        {"word": "मे गलिता स्पृहा", "meaning": "desire has melted away in me"}
+      ]
     },
     {
       "chapter": 20,
       "verse_number": 2,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 20.2 — Sanskrit text to be added]",
-      "transliteration": "[Verse 20.2 — Transliteration to be added]",
-      "english_translation": "[Verse 20.2 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "self", "non-duality", "glory"],
+      "sanskrit": "क्व धर्मः क्व च वा कामः क्वार्थः क्व विवेकिता |\nक्व द्वैतं क्व च वाद्वैतं स्वमहिम्नि स्थितस्य मे ||२||",
+      "transliteration": "kva dharmaḥ kva ca vā kāmaḥ kvārthaḥ kva vivekitā |\nkva dvaitaṃ kva ca vādvaitaṃ svamahimni sthitasya me ||2||",
+      "english_translation": "Where is dharma, where is desire, where is wealth, where is discrimination? Where is duality, where is non-duality — for me who abides in my own glory?",
+      "word_meanings": [
+        {"word": "क्व धर्मः", "meaning": "where is dharma"},
+        {"word": "क्व कामः", "meaning": "where is desire"},
+        {"word": "क्व अर्थः", "meaning": "where is wealth"},
+        {"word": "क्व विवेकिता", "meaning": "where is discrimination"},
+        {"word": "क्व द्वैतम्", "meaning": "where is duality"},
+        {"word": "क्व अद्वैतम्", "meaning": "where is non-duality"},
+        {"word": "स्वमहिम्नि स्थितस्य", "meaning": "for one abiding in one's own glory"}
+      ]
     },
     {
       "chapter": 20,
       "verse_number": 3,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 20.3 — Sanskrit text to be added]",
-      "transliteration": "[Verse 20.3 — Transliteration to be added]",
-      "english_translation": "[Verse 20.3 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "self", "time", "glory"],
+      "sanskrit": "क्व भूतं क्व भविष्यद्वा वर्तमानमपि क्व वा |\nक्व देशः क्व च वा नित्यं स्वमहिम्नि स्थितस्य मे ||३||",
+      "transliteration": "kva bhūtaṃ kva bhaviṣyad vā vartamānam api kva vā |\nkva deśaḥ kva ca vā nityaṃ svamahimni sthitasya me ||3||",
+      "english_translation": "Where is the past, where is the future, where even is the present? Where is space, where is eternity — for me who abides in my own glory?",
+      "word_meanings": [
+        {"word": "क्व भूतम्", "meaning": "where is the past"},
+        {"word": "क्व भविष्यत्", "meaning": "where is the future"},
+        {"word": "क्व वर्तमानम्", "meaning": "where is the present"},
+        {"word": "क्व देशः", "meaning": "where is space"},
+        {"word": "क्व नित्यम्", "meaning": "where is eternity"},
+        {"word": "स्वमहिम्नि स्थितस्य मे", "meaning": "for me abiding in my own glory"}
+      ]
     },
     {
       "chapter": 20,
       "verse_number": 4,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 20.4 — Sanskrit text to be added]",
-      "transliteration": "[Verse 20.4 — Transliteration to be added]",
-      "english_translation": "[Verse 20.4 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "self", "auspicious", "glory"],
+      "sanskrit": "क्वात्मा क्व च वानात्मा क्व शुभं क्वाशुभं तथा |\nक्व चिन्ता क्व च वाचिन्ता स्वमहिम्नि स्थितस्य मे ||४||",
+      "transliteration": "kvātmā kva ca vānātmā kva śubhaṃ kvāśubhaṃ tathā |\nkva cintā kva ca vācintā svamahimni sthitasya me ||4||",
+      "english_translation": "Where is the Self, where is the non-Self, where is the auspicious, where is the inauspicious? Where is thought, where is absence of thought — for me who abides in my own glory?",
+      "word_meanings": [
+        {"word": "क्व आत्मा", "meaning": "where is the Self"},
+        {"word": "क्व अनात्मा", "meaning": "where is the non-Self"},
+        {"word": "क्व शुभम्", "meaning": "where is the auspicious"},
+        {"word": "क्व अशुभम्", "meaning": "where is the inauspicious"},
+        {"word": "क्व चिन्ता", "meaning": "where is thought"},
+        {"word": "क्व अचिन्ता", "meaning": "where is absence of thought"},
+        {"word": "स्वमहिम्नि स्थितस्य मे", "meaning": "for me abiding in my own glory"}
+      ]
     },
     {
       "chapter": 20,
       "verse_number": 5,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 20.5 — Sanskrit text to be added]",
-      "transliteration": "[Verse 20.5 — Transliteration to be added]",
-      "english_translation": "[Verse 20.5 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "self", "sleep", "waking", "glory"],
+      "sanskrit": "क्व स्वप्नः क्व सुषुप्तिर्वा क्व च जागरणं तथा |\nक्व तुरीयं भयं वापि स्वमहिम्नि स्थितस्य मे ||५||",
+      "transliteration": "kva svapnaḥ kva suṣuptir vā kva ca jāgaraṇaṃ tathā |\nkva turīyaṃ bhayaṃ vāpi svamahimni sthitasya me ||5||",
+      "english_translation": "Where is dream, where is deep sleep, where is waking? Where is the fourth state, where is fear — for me who abides in my own glory?",
+      "word_meanings": [
+        {"word": "क्व स्वप्नः", "meaning": "where is dream"},
+        {"word": "क्व सुषुप्तिः", "meaning": "where is deep sleep"},
+        {"word": "क्व जागरणम्", "meaning": "where is waking"},
+        {"word": "क्व तुरीयम्", "meaning": "where is the fourth state"},
+        {"word": "क्व भयम्", "meaning": "where is fear"},
+        {"word": "स्वमहिम्नि स्थितस्य मे", "meaning": "for me abiding in my own glory"}
+      ]
     },
     {
       "chapter": 20,
       "verse_number": 6,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 20.6 — Sanskrit text to be added]",
-      "transliteration": "[Verse 20.6 — Transliteration to be added]",
-      "english_translation": "[Verse 20.6 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "self", "near", "far", "glory"],
+      "sanskrit": "क्व दूरं क्व समीपं वा क्व बाह्यं क्वाभ्यन्तरं तथा |\nक्व स्थूलं क्व च वा सूक्ष्मं स्वमहिम्नि स्थितस्य मे ||६||",
+      "transliteration": "kva dūraṃ kva samīpaṃ vā kva bāhyaṃ kvābhyantaraṃ tathā |\nkva sthūlaṃ kva ca vā sūkṣmaṃ svamahimni sthitasya me ||6||",
+      "english_translation": "Where is far, where is near, where is outside, where is inside? Where is gross, where is subtle — for me who abides in my own glory?",
+      "word_meanings": [
+        {"word": "क्व दूरम्", "meaning": "where is far"},
+        {"word": "क्व समीपम्", "meaning": "where is near"},
+        {"word": "क्व बाह्यम्", "meaning": "where is outside"},
+        {"word": "क्व अभ्यन्तरम्", "meaning": "where is inside"},
+        {"word": "क्व स्थूलम्", "meaning": "where is gross"},
+        {"word": "क्व सूक्ष्मम्", "meaning": "where is subtle"},
+        {"word": "स्वमहिम्नि स्थितस्य मे", "meaning": "for me abiding in my own glory"}
+      ]
     },
     {
       "chapter": 20,
       "verse_number": 7,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 20.7 — Sanskrit text to be added]",
-      "transliteration": "[Verse 20.7 — Transliteration to be added]",
-      "english_translation": "[Verse 20.7 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "self", "death", "life", "glory"],
+      "sanskrit": "क्व मृत्युर्जीवितं वापि क्व लोकाः क्व च लौकिकम् |\nक्व लयः क्व समाधिर्वा स्वमहिम्नि स्थितस्य मे ||७||",
+      "transliteration": "kva mṛtyur jīvitaṃ vāpi kva lokāḥ kva ca laukikam |\nkva layaḥ kva samādhir vā svamahimni sthitasya me ||7||",
+      "english_translation": "Where is death, where is life, where are the worlds, where is worldliness? Where is dissolution, where is samadhi — for me who abides in my own glory?",
+      "word_meanings": [
+        {"word": "क्व मृत्युः", "meaning": "where is death"},
+        {"word": "क्व जीवितम्", "meaning": "where is life"},
+        {"word": "क्व लोकाः", "meaning": "where are the worlds"},
+        {"word": "क्व लौकिकम्", "meaning": "where is worldliness"},
+        {"word": "क्व लयः", "meaning": "where is dissolution"},
+        {"word": "क्व समाधिः", "meaning": "where is samadhi"},
+        {"word": "स्वमहिम्नि स्थितस्य मे", "meaning": "for me abiding in my own glory"}
+      ]
     },
     {
       "chapter": 20,
       "verse_number": 8,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 20.8 — Sanskrit text to be added]",
-      "transliteration": "[Verse 20.8 — Transliteration to be added]",
-      "english_translation": "[Verse 20.8 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "self", "rest", "silence"],
+      "sanskrit": "अलं त्रिवर्गकथया योगस्य कथयापि वा |\nअलं विज्ञानकथया विश्रान्तस्य ममात्मनि ||८||",
+      "transliteration": "alaṃ trivarga kathayā yogasya kathayā pi vā |\nalaṃ vijñāna kathayā viśrāntasya mamātmani ||8||",
+      "english_translation": "Enough of talk about the three aims of life, enough of talk about yoga, enough of talk about knowledge — for me who rests in the Self.",
+      "word_meanings": [
+        {"word": "अलम्", "meaning": "enough"},
+        {"word": "त्रिवर्गकथया", "meaning": "talk about the three aims of life"},
+        {"word": "योगस्य कथया", "meaning": "talk about yoga"},
+        {"word": "विज्ञानकथया", "meaning": "talk about knowledge"},
+        {"word": "विश्रान्तस्य", "meaning": "for one who rests"},
+        {"word": "ममात्मनि", "meaning": "in my Self"}
+      ]
     },
     {
       "chapter": 20,
       "verse_number": 9,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 20.9 — Sanskrit text to be added]",
-      "transliteration": "[Verse 20.9 — Transliteration to be added]",
-      "english_translation": "[Verse 20.9 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "self", "seeker", "yogi"],
+      "sanskrit": "क्व लोकः क्व मुमुक्षुर्वा क्व योगी ज्ञानवानपि |\nक्व बद्धः क्व च वा मुक्तः स्वमहिम्नि स्थितस्य मे ||९||",
+      "transliteration": "kva lokaḥ kva mumukṣur vā kva yogī jñānavān api |\nkva baddhaḥ kva ca vā muktaḥ svamahimni sthitasya me ||9||",
+      "english_translation": "Where is the world, where is the seeker of liberation, where is the yogi, where is the knower? Where is the bound one, where is the liberated one — for me who abides in my own glory?",
+      "word_meanings": [
+        {"word": "क्व लोकः", "meaning": "where is the world"},
+        {"word": "क्व मुमुक्षुः", "meaning": "where is the seeker of liberation"},
+        {"word": "क्व योगी", "meaning": "where is the yogi"},
+        {"word": "क्व ज्ञानवान्", "meaning": "where is the knower"},
+        {"word": "क्व बद्धः", "meaning": "where is the bound one"},
+        {"word": "क्व मुक्तः", "meaning": "where is the liberated one"},
+        {"word": "स्वमहिम्नि स्थितस्य मे", "meaning": "for me abiding in my own glory"}
+      ]
     },
     {
       "chapter": 20,
       "verse_number": 10,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 20.10 — Sanskrit text to be added]",
-      "transliteration": "[Verse 20.10 — Transliteration to be added]",
-      "english_translation": "[Verse 20.10 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "self", "creation", "means", "glory"],
+      "sanskrit": "क्व सृष्टिः क्व च संहारः क्व साध्यं क्व च साधनम् |\nक्व साधकः क्व सिद्धिर्वा स्वमहिम्नि स्थितस्य मे ||१०||",
+      "transliteration": "kva sṛṣṭiḥ kva ca saṃhāraḥ kva sādhyaṃ kva ca sādhanam |\nkva sādhakaḥ kva siddhir vā svamahimni sthitasya me ||10||",
+      "english_translation": "Where is creation, where is dissolution, where is the goal, where is the means? Where is the seeker, where is attainment — for me who abides in my own glory?",
+      "word_meanings": [
+        {"word": "क्व सृष्टिः", "meaning": "where is creation"},
+        {"word": "क्व संहारः", "meaning": "where is dissolution"},
+        {"word": "क्व साध्यम्", "meaning": "where is the goal"},
+        {"word": "क्व साधनम्", "meaning": "where is the means"},
+        {"word": "क्व साधकः", "meaning": "where is the seeker"},
+        {"word": "क्व सिद्धिः", "meaning": "where is attainment"},
+        {"word": "स्वमहिम्नि स्थितस्य मे", "meaning": "for me abiding in my own glory"}
+      ]
     },
     {
       "chapter": 20,
       "verse_number": 11,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 20.11 — Sanskrit text to be added]",
-      "transliteration": "[Verse 20.11 — Transliteration to be added]",
-      "english_translation": "[Verse 20.11 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "self", "knower", "known", "glory"],
+      "sanskrit": "क्व प्रमाता प्रमाणं वा क्व प्रमेयं क्व च प्रमा |\nक्व किञ्चित् क्व न किञ्चिद्वा स्वमहिम्नि स्थितस्य मे ||११||",
+      "transliteration": "kva pramātā pramāṇaṃ vā kva prameyaṃ kva ca pramā |\nkva kiñcit kva na kiñcid vā svamahimni sthitasya me ||11||",
+      "english_translation": "Where is the knower, where is the means of knowledge, where is the object of knowledge, where is knowledge itself? Where is something, where is nothing — for me who abides in my own glory?",
+      "word_meanings": [
+        {"word": "क्व प्रमाता", "meaning": "where is the knower"},
+        {"word": "क्व प्रमाणम्", "meaning": "where is the means of knowledge"},
+        {"word": "क्व प्रमेयम्", "meaning": "where is the object of knowledge"},
+        {"word": "क्व प्रमा", "meaning": "where is knowledge"},
+        {"word": "क्व किञ्चित्", "meaning": "where is something"},
+        {"word": "क्व न किञ्चित्", "meaning": "where is nothing"},
+        {"word": "स्वमहिम्नि स्थितस्य मे", "meaning": "for me abiding in my own glory"}
+      ]
     },
     {
       "chapter": 20,
       "verse_number": 12,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 20.12 — Sanskrit text to be added]",
-      "transliteration": "[Verse 20.12 — Transliteration to be added]",
-      "english_translation": "[Verse 20.12 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "self", "distraction", "joy", "glory"],
+      "sanskrit": "क्व विक्षेपः क्वैकाग्र्यं क्व निर्बोधः क्व मूढता |\nक्व हर्षः क्व विषादो वा स्वमहिम्नि स्थितस्य मे ||१२||",
+      "transliteration": "kva vikṣepaḥ kvaikāgryaṃ kva nirbodhaḥ kva mūḍhatā |\nkva harṣaḥ kva viṣādo vā svamahimni sthitasya me ||12||",
+      "english_translation": "Where is distraction, where is one-pointedness, where is knowledge, where is dullness? Where is joy, where is sorrow — for me who abides in my own glory?",
+      "word_meanings": [
+        {"word": "क्व विक्षेपः", "meaning": "where is distraction"},
+        {"word": "क्व एकाग्र्यम्", "meaning": "where is one-pointedness"},
+        {"word": "क्व निर्बोधः", "meaning": "where is knowledge"},
+        {"word": "क्व मूढता", "meaning": "where is dullness"},
+        {"word": "क्व हर्षः", "meaning": "where is joy"},
+        {"word": "क्व विषादः", "meaning": "where is sorrow"},
+        {"word": "स्वमहिम्नि स्थितस्य मे", "meaning": "for me abiding in my own glory"}
+      ]
     },
     {
       "chapter": 20,
       "verse_number": 13,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 20.13 — Sanskrit text to be added]",
-      "transliteration": "[Verse 20.13 — Transliteration to be added]",
-      "english_translation": "[Verse 20.13 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "self", "convention", "ultimate", "glory"],
+      "sanskrit": "क्वैष व्यवहारो वा क्व च सा परमार्थता |\nक्व सुखं क्व च वा दुःखं स्वमहिम्नि स्थितस्य मे ||१३||",
+      "transliteration": "kvaiṣa vyavahāro vā kva ca sā paramārthatā |\nkva sukhaṃ kva ca vā duḥkhaṃ svamahimni sthitasya me ||13||",
+      "english_translation": "Where is this conventional reality, where is the ultimate reality? Where is happiness, where is suffering — for me who abides in my own glory?",
+      "word_meanings": [
+        {"word": "क्व एषः व्यवहारः", "meaning": "where is this conventional reality"},
+        {"word": "क्व परमार्थता", "meaning": "where is the ultimate reality"},
+        {"word": "क्व सुखम्", "meaning": "where is happiness"},
+        {"word": "क्व दुःखम्", "meaning": "where is suffering"},
+        {"word": "स्वमहिम्नि स्थितस्य मे", "meaning": "for me abiding in my own glory"}
+      ]
     },
     {
       "chapter": 20,
       "verse_number": 14,
-      "tags": [
-        "the",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 20.14 — Sanskrit text to be added]",
-      "transliteration": "[Verse 20.14 — Transliteration to be added]",
-      "english_translation": "[Verse 20.14 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["liberation", "self", "maya", "samsara", "final"],
+      "sanskrit": "क्व माया क्व च संसारः क्व प्रीतिर्विरतिः क्व वा |\nक्व जीवः क्व च तद्ब्रह्म स्वमहिम्नि स्थितस्य मे ||१४||",
+      "transliteration": "kva māyā kva ca saṃsāraḥ kva prītir viratiḥ kva vā |\nkva jīvaḥ kva ca tad brahma svamahimni sthitasya me ||14||",
+      "english_translation": "Where is maya, where is samsara, where is attachment, where is detachment? Where is the individual soul, where is that Brahman — for me who abides in my own glory?",
+      "word_meanings": [
+        {"word": "क्व माया", "meaning": "where is maya"},
+        {"word": "क्व संसारः", "meaning": "where is samsara"},
+        {"word": "क्व प्रीतिः", "meaning": "where is attachment"},
+        {"word": "क्व विरतिः", "meaning": "where is detachment"},
+        {"word": "क्व जीवः", "meaning": "where is the individual soul"},
+        {"word": "क्व तत् ब्रह्म", "meaning": "where is that Brahman"},
+        {"word": "स्वमहिम्नि स्थितस्य मे", "meaning": "for me abiding in my own glory"}
+      ]
     }
   ]
 }

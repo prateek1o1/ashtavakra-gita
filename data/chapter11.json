@@ -1,105 +1,151 @@
 {
   "chapter": 11,
-  "chapter_name": "Intelligence",
-  "chapter_name_sanskrit": "चित्त",
-  "chapter_summary": "Ashtavakra speaks of the nature of pure intelligence — the Self — which is beyond the modifications of the mind and the intellect.",
+  "chapter_name": "Consciousness",
+  "chapter_name_sanskrit": "चिदानन्द",
+  "chapter_summary": "Janaka rejoices in the recognition of his true nature as pure consciousness and bliss, beyond all phenomenal existence.",
   "total_verses": 8,
   "verses": [
     {
       "chapter": 11,
       "verse_number": 1,
-      "tags": [
-        "intelligence",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 11.1 — Sanskrit text to be added]",
-      "transliteration": "[Verse 11.1 — Transliteration to be added]",
-      "english_translation": "[Verse 11.1 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["consciousness", "self", "liberation", "wonder"],
+      "sanskrit": "जनक उवाच |\nअहो निरञ्जनः शान्तो बोधोऽहं प्रकृतेः परः |\nएतावन्तमहं कालं मोहेनैव विडम्बितः ||१||",
+      "transliteration": "janaka uvāca |\naho nirañjanaḥ śānto bodho'haṃ prakṛteḥ paraḥ |\netāvantam ahaṃ kālaṃ mohenai va viḍambitaḥ ||1||",
+      "english_translation": "Janaka said: How wonderful! I am stainless, peaceful, pure awareness, beyond nature. All this time I have been deceived by illusion.",
+      "word_meanings": [
+        {"word": "अहो", "meaning": "how wonderful"},
+        {"word": "निरञ्जनः", "meaning": "stainless, pure"},
+        {"word": "शान्तः", "meaning": "peaceful"},
+        {"word": "बोधः अहम्", "meaning": "I am pure awareness"},
+        {"word": "प्रकृतेः परः", "meaning": "beyond nature"},
+        {"word": "एतावन्तम् कालम्", "meaning": "all this time"},
+        {"word": "मोहेन", "meaning": "by illusion"},
+        {"word": "विडम्बितः", "meaning": "deceived, deluded"}
+      ]
     },
     {
       "chapter": 11,
       "verse_number": 2,
-      "tags": [
-        "intelligence",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 11.2 — Sanskrit text to be added]",
-      "transliteration": "[Verse 11.2 — Transliteration to be added]",
-      "english_translation": "[Verse 11.2 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["consciousness", "body", "self", "liberation"],
+      "sanskrit": "अहमेव शरीरेऽस्मिन् बोधरूपो निरञ्जनः |\nन मे बन्धो न मोक्षश्च किं करोमि महामते ||२||",
+      "transliteration": "aham eva śarīre'smin bodha rūpo nirañjanaḥ |\nna me bandho na mokṣaś ca kiṃ karomi mahāmate ||2||",
+      "english_translation": "I alone am in this body, of the nature of pure awareness, stainless. There is neither bondage nor liberation for me — what shall I do, O great sage?",
+      "word_meanings": [
+        {"word": "अहम् एव", "meaning": "I alone"},
+        {"word": "शरीरे अस्मिन्", "meaning": "in this body"},
+        {"word": "बोधरूपः", "meaning": "of the nature of pure awareness"},
+        {"word": "निरञ्जनः", "meaning": "stainless"},
+        {"word": "न मे बन्धः", "meaning": "there is no bondage for me"},
+        {"word": "न मोक्षः", "meaning": "nor liberation"},
+        {"word": "किं करोमि", "meaning": "what shall I do"},
+        {"word": "महामते", "meaning": "O great sage"}
+      ]
     },
     {
       "chapter": 11,
       "verse_number": 3,
-      "tags": [
-        "intelligence",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 11.3 — Sanskrit text to be added]",
-      "transliteration": "[Verse 11.3 — Transliteration to be added]",
-      "english_translation": "[Verse 11.3 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["consciousness", "world", "self", "maya"],
+      "sanskrit": "अहो मया जगत्सर्वं विचित्रं परिदृश्यते |\nआत्मन्येव स्थितं सर्वं मायया कल्पितं यथा ||३||",
+      "transliteration": "aho mayā jagat sarvaṃ vicitraṃ paridṛśyate |\nātmany eva sthitaṃ sarvaṃ māyayā kalpitaṃ yathā ||3||",
+      "english_translation": "How wonderful! The entire world appears to me as a marvel. Everything rests in the Self alone, projected by maya, as it were.",
+      "word_meanings": [
+        {"word": "अहो", "meaning": "how wonderful"},
+        {"word": "मया", "meaning": "by me"},
+        {"word": "जगत् सर्वम्", "meaning": "the entire world"},
+        {"word": "विचित्रम्", "meaning": "wonderful, strange"},
+        {"word": "परिदृश्यते", "meaning": "is seen"},
+        {"word": "आत्मनि एव", "meaning": "in the Self alone"},
+        {"word": "स्थितम् सर्वम्", "meaning": "everything rests"},
+        {"word": "मायया कल्पितम्", "meaning": "projected by maya"}
+      ]
     },
     {
       "chapter": 11,
       "verse_number": 4,
-      "tags": [
-        "intelligence",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 11.4 — Sanskrit text to be added]",
-      "transliteration": "[Verse 11.4 — Transliteration to be added]",
-      "english_translation": "[Verse 11.4 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["consciousness", "body", "liberation", "imagination"],
+      "sanskrit": "शरीरं स्वर्गनरकौ बन्धमोक्षौ भयं तथा |\nकल्पनामात्रमेवैतत् किं मे कार्यं चिदात्मनः ||४||",
+      "transliteration": "śarīraṃ svarga narakau bandha mokṣau bhayaṃ tathā |\nkalpanā mātram evai tat kiṃ me kāryaṃ cidātmanaḥ ||4||",
+      "english_translation": "The body, heaven and hell, bondage and liberation, and fear — all these are mere imagination. What concern are they to me, who am pure consciousness?",
+      "word_meanings": [
+        {"word": "शरीरम्", "meaning": "the body"},
+        {"word": "स्वर्गनरकौ", "meaning": "heaven and hell"},
+        {"word": "बन्धमोक्षौ", "meaning": "bondage and liberation"},
+        {"word": "भयम्", "meaning": "fear"},
+        {"word": "कल्पनामात्रम्", "meaning": "mere imagination"},
+        {"word": "एतत्", "meaning": "all this"},
+        {"word": "किं मे कार्यम्", "meaning": "what concern is it to me"},
+        {"word": "चिदात्मनः", "meaning": "of the one who is pure consciousness"}
+      ]
     },
     {
       "chapter": 11,
       "verse_number": 5,
-      "tags": [
-        "intelligence",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 11.5 — Sanskrit text to be added]",
-      "transliteration": "[Verse 11.5 — Transliteration to be added]",
-      "english_translation": "[Verse 11.5 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["consciousness", "crowd", "equanimity", "self"],
+      "sanskrit": "अहो जनसमाकीर्णे बाजारे च महाहवे |\nसमाः सर्वत्र पश्यामि न किञ्चिद्विशिषं क्वचित् ||५||",
+      "transliteration": "aho janasamākīrṇe bājāre ca mahāhave |\nsamāḥ sarvatra paśyāmi na kiñcid viśiṣaṃ kvacit ||5||",
+      "english_translation": "How wonderful! In a crowd of people, in the marketplace, in the midst of great activity, I see the same everywhere — nothing special anywhere.",
+      "word_meanings": [
+        {"word": "अहो", "meaning": "how wonderful"},
+        {"word": "जनसमाकीर्णे", "meaning": "in a crowd of people"},
+        {"word": "बाजारे", "meaning": "in the marketplace"},
+        {"word": "महाहवे", "meaning": "in great activity"},
+        {"word": "समाः", "meaning": "the same, equal"},
+        {"word": "सर्वत्र", "meaning": "everywhere"},
+        {"word": "पश्यामि", "meaning": "I see"},
+        {"word": "न किञ्चित् विशिषम्", "meaning": "nothing special"},
+        {"word": "क्वचित्", "meaning": "anywhere"}
+      ]
     },
     {
       "chapter": 11,
       "verse_number": 6,
-      "tags": [
-        "intelligence",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 11.6 — Sanskrit text to be added]",
-      "transliteration": "[Verse 11.6 — Transliteration to be added]",
-      "english_translation": "[Verse 11.6 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["consciousness", "universe", "desires", "wonder"],
+      "sanskrit": "अहो भुवनकोशेऽस्मिन् मनोरथमहाहवे |\nन किञ्चिद्विजयी नास्ति सर्वे सर्वत्र पराजिताः ||६||",
+      "transliteration": "aho bhuvanakośe'smin manoratha mahāhave |\nna kiñcid vijayī nāsti sarve sarvatra parājitāḥ ||6||",
+      "english_translation": "How wonderful! In this universe, in the great battle of desires, there is no victor anywhere — all are defeated everywhere.",
+      "word_meanings": [
+        {"word": "अहो", "meaning": "how wonderful"},
+        {"word": "भुवनकोशे", "meaning": "in the universe"},
+        {"word": "मनोरथ", "meaning": "desires, wishes"},
+        {"word": "महाहवे", "meaning": "in the great battle"},
+        {"word": "न किञ्चित् विजयी", "meaning": "no victor at all"},
+        {"word": "नास्ति", "meaning": "there is not"},
+        {"word": "सर्वे", "meaning": "all"},
+        {"word": "पराजिताः", "meaning": "defeated"}
+      ]
     },
     {
       "chapter": 11,
       "verse_number": 7,
-      "tags": [
-        "intelligence",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 11.7 — Sanskrit text to be added]",
-      "transliteration": "[Verse 11.7 — Transliteration to be added]",
-      "english_translation": "[Verse 11.7 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["consciousness", "world", "appearance", "wonder"],
+      "sanskrit": "अहो विचित्रं जगदेतदीदृशं न किञ्चिदस्ति न च किञ्चिदस्ति वा |\nइदं महाश्चर्यमहो विलोक्यते विभाति भूयो भवतीह नश्यति ||७||",
+      "transliteration": "aho vicitram jagad etad īdṛśaṃ na kiñcid asti na ca kiñcid asti vā |\nidaṃ mahāścaryam aho vilokyate vibhāti bhūyo bhavatīha naśyati ||7||",
+      "english_translation": "How wonderful is this strange world — nothing exists, and yet nothing does not exist either. This great marvel appears, shines again, and then vanishes here.",
+      "word_meanings": [
+        {"word": "अहो विचित्रम्", "meaning": "how wonderful, how strange"},
+        {"word": "जगत्", "meaning": "the world"},
+        {"word": "न किञ्चित् अस्ति", "meaning": "nothing exists"},
+        {"word": "महाश्चर्यम्", "meaning": "great wonder"},
+        {"word": "विभाति", "meaning": "shines, appears"},
+        {"word": "नश्यति", "meaning": "vanishes"}
+      ]
     },
     {
       "chapter": 11,
       "verse_number": 8,
-      "tags": [
-        "intelligence",
-        "ashtavakra-gita"
-      ],
-      "sanskrit": "[Verse 11.8 — Sanskrit text to be added]",
-      "transliteration": "[Verse 11.8 — Transliteration to be added]",
-      "english_translation": "[Verse 11.8 — English translation to be added]",
-      "word_meanings": []
+      "tags": ["consciousness", "body", "brahman", "self"],
+      "sanskrit": "दुःखं देहसमुत्थं मे सुखं देहसमुत्थं मे |\nअहो मम परं ब्रह्म देहो नाहमिति स्थितिः ||८||",
+      "transliteration": "duḥkhaṃ deha samutthaṃ me sukhaṃ deha samutthaṃ me |\naho mama paraṃ brahma deho nāham iti sthitiḥ ||8||",
+      "english_translation": "Pain arises from the body for me, pleasure arises from the body for me. How wonderful — my supreme reality is Brahman; the body is not I. This is my firm conviction.",
+      "word_meanings": [
+        {"word": "दुःखम्", "meaning": "pain, suffering"},
+        {"word": "देहसमुत्थम्", "meaning": "arising from the body"},
+        {"word": "सुखम्", "meaning": "pleasure, happiness"},
+        {"word": "अहो", "meaning": "how wonderful"},
+        {"word": "परं ब्रह्म", "meaning": "supreme Brahman"},
+        {"word": "देहः न अहम्", "meaning": "the body is not I"},
+        {"word": "स्थितिः", "meaning": "firm conviction, state"}
+      ]
     }
   ]
 }
